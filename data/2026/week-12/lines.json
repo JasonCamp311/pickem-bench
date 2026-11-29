@@ -49,102 +49,102 @@
     },
     "NO@CIN": {
       "homeLine": -9.5,
-      "homeMoneyline": -549,
+      "homeMoneyline": -548,
       "awayMoneyline": 417,
-      "total": 48.5,
+      "total": 47.5,
       "details": "CIN -9.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     },
     "NYG@IND": {
-      "homeLine": 5.5,
-      "homeMoneyline": 221,
-      "awayMoneyline": -267,
+      "homeLine": 4.5,
+      "homeMoneyline": 211,
+      "awayMoneyline": -255,
       "total": 41.5,
-      "details": "NYG -5.5",
+      "details": "NYG -4.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     },
     "NYJ@MIA": {
-      "homeLine": 5.5,
-      "homeMoneyline": 212,
-      "awayMoneyline": -258,
+      "homeLine": 6,
+      "homeMoneyline": 228,
+      "awayMoneyline": -279,
       "total": 39.5,
-      "details": "NYJ -5.5",
+      "details": "NYJ -6",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     },
     "ATL@MIN": {
-      "homeLine": -7,
-      "homeMoneyline": -310,
-      "awayMoneyline": 252,
+      "homeLine": -6.5,
+      "homeMoneyline": -303,
+      "awayMoneyline": 246,
       "total": 41.5,
-      "details": "MIN -7",
+      "details": "MIN -6.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     },
     "TEN@JAX": {
-      "homeLine": -14,
-      "homeMoneyline": -930,
-      "awayMoneyline": 630,
+      "homeLine": -13.5,
+      "homeMoneyline": -890,
+      "awayMoneyline": 600,
       "total": 48.5,
-      "details": "JAX -14",
+      "details": "JAX -13.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     },
     "BAL@HOU": {
       "homeLine": -6.5,
-      "homeMoneyline": -333,
-      "awayMoneyline": 267,
+      "homeMoneyline": -298,
+      "awayMoneyline": 243,
       "total": 47.5,
       "details": "HOU -6.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     },
     "NE@LAC": {
       "homeLine": 3,
-      "homeMoneyline": 127,
-      "awayMoneyline": -150,
-      "total": 34.5,
+      "homeMoneyline": 146,
+      "awayMoneyline": -174,
+      "total": 35.5,
       "details": "NE -3",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     },
     "WSH@ARI": {
       "homeLine": 6.5,
-      "homeMoneyline": 278,
-      "awayMoneyline": -345,
+      "homeMoneyline": 265,
+      "awayMoneyline": -327,
       "total": 41.5,
       "details": "WSH -6.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     },
     "SEA@SF": {
       "homeLine": 1.5,
-      "homeMoneyline": 103,
-      "awayMoneyline": -121,
-      "total": 42.5,
+      "homeMoneyline": 104,
+      "awayMoneyline": -123,
+      "total": 41.5,
       "details": "SEA -1.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     },
     "LV@CLE": {
-      "homeLine": -4.5,
-      "homeMoneyline": -241,
-      "awayMoneyline": 199,
+      "homeLine": -6,
+      "homeMoneyline": -254,
+      "awayMoneyline": 210,
       "total": 38.5,
-      "details": "CLE -4.5",
+      "details": "CLE -6",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     },
     "CAR@TB": {
       "homeLine": -3,
-      "homeMoneyline": -159,
-      "awayMoneyline": 134,
+      "homeMoneyline": -166,
+      "awayMoneyline": 140,
       "total": 43.5,
       "details": "TB -3",
       "provider": "DraftKings",
-      "fetchedAt": "2026-11-28T13:01:11.741Z"
+      "fetchedAt": "2026-11-29T13:01:16.507Z"
     }
   }
 }
