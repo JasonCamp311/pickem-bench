@@ -1,8 +1,16 @@
 {
   "season": 2026,
   "week": 12,
-  "gradedAt": "2026-11-28T13:01:12.058Z",
+  "gradedAt": "2026-11-30T13:00:21.705Z",
   "games": {
+    "CAR@TB": {
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null,
+      "awayHalf": null,
+      "homeHalf": null,
+      "line": null
+    },
     "GB@LAR": {
       "status": "final",
       "awayScore": 13,
@@ -84,92 +92,164 @@
       }
     },
     "NO@CIN": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
+      "status": "final",
+      "awayScore": 9,
+      "homeScore": 19,
+      "awayHalf": 0,
+      "homeHalf": 9,
+      "line": {
+        "homeLine": -8.5,
+        "homeMoneyline": -475,
+        "awayMoneyline": 369,
+        "total": 47.5,
+        "details": "CIN -8.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     },
     "NYG@IND": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
+      "status": "final",
+      "awayScore": 34,
+      "homeScore": 30,
+      "awayHalf": 20,
+      "homeHalf": 23,
+      "line": {
+        "homeLine": 3.5,
+        "homeMoneyline": 178,
+        "awayMoneyline": -213,
+        "total": 41.5,
+        "details": "NYG -3.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     },
     "NYJ@MIA": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
+      "status": "final",
+      "awayScore": 23,
+      "homeScore": 12,
+      "awayHalf": 17,
+      "homeHalf": 3,
+      "line": {
+        "homeLine": 6.5,
+        "homeMoneyline": 243,
+        "awayMoneyline": -300,
+        "total": 39.5,
+        "details": "NYJ -6.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     },
     "ATL@MIN": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
+      "status": "final",
+      "awayScore": 14,
+      "homeScore": 28,
+      "awayHalf": 7,
+      "homeHalf": 14,
+      "line": {
+        "homeLine": -6.5,
+        "homeMoneyline": -323,
+        "awayMoneyline": 261,
+        "total": 41.5,
+        "details": "MIN -6.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     },
     "TEN@JAX": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
+      "status": "final",
+      "awayScore": 20,
+      "homeScore": 37,
+      "awayHalf": 10,
+      "homeHalf": 28,
+      "line": {
+        "homeLine": -13.5,
+        "homeMoneyline": -980,
+        "awayMoneyline": 650,
+        "total": 47.5,
+        "details": "JAX -13.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     },
     "BAL@HOU": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
+      "status": "final",
+      "awayScore": 23,
+      "homeScore": 26,
+      "awayHalf": 13,
+      "homeHalf": 6,
+      "line": {
+        "homeLine": -6.5,
+        "homeMoneyline": -301,
+        "awayMoneyline": 245,
+        "total": 47.5,
+        "details": "HOU -6.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     },
     "NE@LAC": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
+      "status": "final",
+      "awayScore": 35,
+      "homeScore": 10,
+      "awayHalf": 21,
+      "homeHalf": 7,
+      "line": {
+        "homeLine": 3,
+        "homeMoneyline": 154,
+        "awayMoneyline": -183,
+        "total": 36.5,
+        "details": "NE -3",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     },
     "WSH@ARI": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
+      "status": "final",
+      "awayScore": 27,
+      "homeScore": 17,
+      "awayHalf": 7,
+      "homeHalf": 7,
+      "line": {
+        "homeLine": 6.5,
+        "homeMoneyline": 257,
+        "awayMoneyline": -317,
+        "total": 42.5,
+        "details": "WSH -6.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     },
     "SEA@SF": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
+      "status": "final",
+      "awayScore": 17,
+      "homeScore": 20,
+      "awayHalf": 17,
+      "homeHalf": 3,
+      "line": {
+        "homeLine": 1.5,
+        "homeMoneyline": -101,
+        "awayMoneyline": -117,
+        "total": 40.5,
+        "details": "SEA -1.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     },
     "LV@CLE": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
-    },
-    "CAR@TB": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
+      "status": "final",
+      "awayScore": 16,
+      "homeScore": 13,
+      "awayHalf": 3,
+      "homeHalf": 10,
+      "line": {
+        "homeLine": -6.5,
+        "homeMoneyline": -259,
+        "awayMoneyline": 214,
+        "total": 36.5,
+        "details": "CLE -6.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     }
   }
 }
