@@ -1,0 +1,222 @@
+{
+  "id": "llama",
+  "label": "Llama 4 Maverick",
+  "provider": "openrouter",
+  "model": "meta-llama/llama-4-maverick",
+  "track": "v1",
+  "modelReported": "meta-llama/llama-4-maverick",
+  "season": 2026,
+  "week": 13,
+  "pickedAt": "2026-12-01T15:03:47.033Z",
+  "promptSha256": "b8b2fd066a7ab16ef3d5192336cf7bf5c830feca8d14efa2cf5f5d153e2a8e39",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 5379,
+    "completion_tokens": 805,
+    "total_tokens": 6184,
+    "cost": 0.00268765,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00268765,
+      "upstream_inference_prompt_cost": 0.00188265,
+      "upstream_inference_completions_cost": 0.000805
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lock": "BUF@NE",
+  "upset": "LAC@TB",
+  "picks": [
+    {
+      "game": "KC@LAR",
+      "away_score": 27,
+      "home_score": 24,
+      "winner": "KC",
+      "confidence": 0.58,
+      "reason": "KC's offense is potent, LAR is struggling",
+      "first_half": "KC",
+      "factors": [
+        "KC's high-powered offense",
+        "LAR's defensive issues"
+      ]
+    },
+    {
+      "game": "CIN@CLE",
+      "away_score": 31,
+      "home_score": 20,
+      "winner": "CIN",
+      "confidence": 0.7,
+      "reason": "CIN has a strong offense, CLE is inconsistent",
+      "first_half": "CIN",
+      "factors": [
+        "CIN's offensive strength",
+        "CLE's defensive weaknesses"
+      ]
+    },
+    {
+      "game": "DET@ATL",
+      "away_score": 34,
+      "home_score": 20,
+      "winner": "DET",
+      "confidence": 0.85,
+      "reason": "DET is on a strong streak, ATL is struggling",
+      "first_half": "DET",
+      "factors": [
+        "DET's recent form",
+        "ATL's poor record"
+      ]
+    },
+    {
+      "game": "GB@NO",
+      "away_score": 20,
+      "home_score": 17,
+      "winner": "GB",
+      "confidence": 0.6,
+      "reason": "GB has a slight edge, NO is struggling at home",
+      "first_half": "GB",
+      "factors": [
+        "GB's defensive solidity",
+        "NO's home struggles"
+      ]
+    },
+    {
+      "game": "JAX@CHI",
+      "away_score": 24,
+      "home_score": 30,
+      "winner": "CHI",
+      "confidence": 0.55,
+      "reason": "CHI is on a winning streak, JAX is inconsistent",
+      "first_half": "CHI",
+      "factors": [
+        "CHI's current form",
+        "JAX's inconsistent performance"
+      ]
+    },
+    {
+      "game": "LAC@TB",
+      "away_score": 17,
+      "home_score": 20,
+      "winner": "TB",
+      "confidence": 0.52,
+      "reason": "TB has a slight edge at home, LAC is struggling",
+      "first_half": "TB",
+      "factors": [
+        "TB's home advantage",
+        "LAC's poor form"
+      ]
+    },
+    {
+      "game": "SF@NYG",
+      "away_score": 31,
+      "home_score": 24,
+      "winner": "SF",
+      "confidence": 0.8,
+      "reason": "SF is on a strong winning streak, NYG is inconsistent",
+      "first_half": "SF",
+      "factors": [
+        "SF's strong offense",
+        "NYG's inconsistent defense"
+      ]
+    },
+    {
+      "game": "WSH@TEN",
+      "away_score": 24,
+      "home_score": 17,
+      "winner": "WSH",
+      "confidence": 0.65,
+      "reason": "WSH is on a winning streak, TEN is struggling",
+      "first_half": "WSH",
+      "factors": [
+        "WSH's recent form",
+        "TEN's poor record"
+      ]
+    },
+    {
+      "game": "MIA@DEN",
+      "away_score": 13,
+      "home_score": 20,
+      "winner": "DEN",
+      "confidence": 0.6,
+      "reason": "DEN is strong at home, MIA is struggling",
+      "first_half": "DEN",
+      "factors": [
+        "DEN's home strength",
+        "MIA's poor form"
+      ]
+    },
+    {
+      "game": "PHI@ARI",
+      "away_score": 24,
+      "home_score": 17,
+      "winner": "PHI",
+      "confidence": 0.62,
+      "reason": "PHI has a slight edge, ARI is struggling at home",
+      "first_half": "PHI",
+      "factors": [
+        "PHI's offensive potential",
+        "ARI's home struggles"
+      ]
+    },
+    {
+      "game": "BUF@NE",
+      "away_score": 34,
+      "home_score": 20,
+      "winner": "BUF",
+      "confidence": 0.9,
+      "reason": "BUF is on a strong winning streak, NE is inconsistent",
+      "first_half": "BUF",
+      "factors": [
+        "BUF's strong offense",
+        "NE's inconsistent defense"
+      ]
+    },
+    {
+      "game": "CAR@MIN",
+      "away_score": 27,
+      "home_score": 24,
+      "winner": "CAR",
+      "confidence": 0.58,
+      "reason": "CAR has a slight edge, MIN is inconsistent",
+      "first_half": "CAR",
+      "factors": [
+        "CAR's recent form",
+        "MIN's inconsistent performance"
+      ]
+    },
+    {
+      "game": "HOU@PIT",
+      "away_score": 23,
+      "home_score": 26,
+      "winner": "PIT",
+      "confidence": 0.55,
+      "reason": "PIT is strong at home, HOU is inconsistent",
+      "first_half": "PIT",
+      "factors": [
+        "PIT's home strength",
+        "HOU's inconsistent form"
+      ]
+    },
+    {
+      "game": "DAL@SEA",
+      "away_score": 30,
+      "home_score": 24,
+      "winner": "DAL",
+      "confidence": 0.65,
+      "reason": "DAL has a high-powered offense, SEA is struggling",
+      "first_half": "DAL",
+      "factors": [
+        "DAL's offensive strength",
+        "SEA's defensive issues"
+      ]
+    }
+  ]
+}

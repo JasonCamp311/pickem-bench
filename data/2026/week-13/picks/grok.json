@@ -1,0 +1,236 @@
+{
+  "id": "grok",
+  "label": "Grok 4.7",
+  "provider": "openrouter",
+  "model": "x-ai/grok-4.7",
+  "track": "v1",
+  "modelReported": "x-ai/grok-4.7",
+  "season": 2026,
+  "week": 13,
+  "pickedAt": "2026-12-01T15:03:38.033Z",
+  "promptSha256": "b8b2fd066a7ab16ef3d5192336cf7bf5c830feca8d14efa2cf5f5d153e2a8e39",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 6666,
+    "completion_tokens": 13279,
+    "total_tokens": 19945,
+    "cost": 0.091278,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.091278,
+      "upstream_inference_prompt_cost": 0.011604,
+      "upstream_inference_completions_cost": 0.079674
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 12252,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lock": "MIA@DEN",
+  "upset": "JAX@CHI",
+  "picks": [
+    {
+      "game": "KC@LAR",
+      "away_score": 24,
+      "home_score": 20,
+      "winner": "KC",
+      "confidence": 0.58,
+      "reason": "Kansas City's defense and scoring margin still edge a hot Rams team.",
+      "first_half": "KC",
+      "factors": [
+        "Chiefs scoring margin",
+        "Elite Kansas City defense",
+        "Rams five-game heater"
+      ]
+    },
+    {
+      "game": "CIN@CLE",
+      "away_score": 27,
+      "home_score": 17,
+      "winner": "CIN",
+      "confidence": 0.66,
+      "reason": "Cincinnati's offense should control a low-scoring Browns team at home.",
+      "first_half": "CIN",
+      "factors": [
+        "Bengals offensive volume",
+        "Browns scoring drought",
+        "Cleveland home resilience"
+      ]
+    },
+    {
+      "game": "DET@ATL",
+      "away_score": 34,
+      "home_score": 17,
+      "winner": "DET",
+      "confidence": 0.79,
+      "reason": "Detroit's offense faces a Falcons team collapsing at home.",
+      "first_half": "DET",
+      "factors": [
+        "Falcons home record",
+        "Lions offensive edge",
+        "Atlanta four-game slide"
+      ]
+    },
+    {
+      "game": "GB@NO",
+      "away_score": 23,
+      "home_score": 16,
+      "winner": "GB",
+      "confidence": 0.63,
+      "reason": "Green Bay is steadier than a Saints team that cannot win at home.",
+      "first_half": "GB",
+      "factors": [
+        "Saints home losses",
+        "Packers extra rest",
+        "Modest offensive gap"
+      ]
+    },
+    {
+      "game": "JAX@CHI",
+      "away_score": 24,
+      "home_score": 21,
+      "winner": "JAX",
+      "confidence": 0.56,
+      "reason": "Jacksonville's defense and point differential narrowly top Chicago's record and streak.",
+      "first_half": "CHI",
+      "factors": [
+        "Jaguars point differential",
+        "Elite Jacksonville defense",
+        "Bears softer defense"
+      ]
+    },
+    {
+      "game": "LAC@TB",
+      "away_score": 13,
+      "home_score": 24,
+      "winner": "TB",
+      "confidence": 0.68,
+      "reason": "Tampa is slumping but still far more functional than the one-win Chargers.",
+      "first_half": "TB",
+      "factors": [
+        "Chargers offensive collapse",
+        "Bucs functional offense",
+        "Tampa shaky home form"
+      ]
+    },
+    {
+      "game": "SF@NYG",
+      "away_score": 28,
+      "home_score": 20,
+      "winner": "SF",
+      "confidence": 0.7,
+      "reason": "The 49ers' offense and form should handle a competitive Giants side.",
+      "first_half": "SF",
+      "factors": [
+        "49ers offensive form",
+        "Giants home competitiveness",
+        "San Francisco talent edge"
+      ]
+    },
+    {
+      "game": "WSH@TEN",
+      "away_score": 28,
+      "home_score": 14,
+      "winner": "WSH",
+      "confidence": 0.78,
+      "reason": "Washington is trending up against a Titans team winless at home.",
+      "first_half": "WSH",
+      "factors": [
+        "Titans winless at home",
+        "Commanders three-game streak",
+        "Tennessee defensive leaks"
+      ]
+    },
+    {
+      "game": "MIA@DEN",
+      "away_score": 10,
+      "home_score": 24,
+      "winner": "DEN",
+      "confidence": 0.85,
+      "reason": "Denver is unbeaten at home against a Dolphins team that cannot score.",
+      "first_half": "DEN",
+      "factors": [
+        "Broncos perfect home mark",
+        "Dolphins scoring drought",
+        "Miami five-game slide"
+      ]
+    },
+    {
+      "game": "PHI@ARI",
+      "away_score": 23,
+      "home_score": 16,
+      "winner": "PHI",
+      "confidence": 0.65,
+      "reason": "Arizona is winless at home and Philadelphia has found a little rhythm.",
+      "first_half": "PHI",
+      "factors": [
+        "Cardinals winless at home",
+        "Eagles modest momentum",
+        "Arizona defensive collapse"
+      ]
+    },
+    {
+      "game": "BUF@NE",
+      "away_score": 30,
+      "home_score": 20,
+      "winner": "BUF",
+      "confidence": 0.74,
+      "reason": "Buffalo is undefeated on the road and well past that September loss.",
+      "first_half": "BUF",
+      "factors": [
+        "Bills perfect road record",
+        "Seven-game Buffalo streak",
+        "Earlier Patriots win faded"
+      ]
+    },
+    {
+      "game": "CAR@MIN",
+      "away_score": 14,
+      "home_score": 20,
+      "winner": "MIN",
+      "confidence": 0.62,
+      "reason": "Minnesota's elite defense should keep Carolina's hot offense below its average.",
+      "first_half": "MIN",
+      "factors": [
+        "Vikings elite defense",
+        "Panthers road surge",
+        "Minnesota limited offense"
+      ]
+    },
+    {
+      "game": "HOU@PIT",
+      "away_score": 17,
+      "home_score": 20,
+      "winner": "PIT",
+      "confidence": 0.62,
+      "reason": "Pittsburgh's unbeaten home mark and defense should hold Houston's offense.",
+      "first_half": "PIT",
+      "factors": [
+        "Steelers perfect home record",
+        "Pittsburgh defensive edge",
+        "Texans offensive form"
+      ]
+    },
+    {
+      "game": "DAL@SEA",
+      "away_score": 24,
+      "home_score": 27,
+      "winner": "SEA",
+      "confidence": 0.57,
+      "reason": "Seattle's defense and Dallas's leaky unit tilt a shootout to the home side.",
+      "first_half": "SEA",
+      "factors": [
+        "Seahawks defensive edge",
+        "Dallas defensive leaks",
+        "Cowboys explosive offense"
+      ]
+    }
+  ]
+}

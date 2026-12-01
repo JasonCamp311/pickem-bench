@@ -1,0 +1,16 @@
+{
+  "files": {
+    "gemini.json": {
+      "sha256": "c5fdc0516811e3f45ceb72976a44d9b300385ac0081852da7a1118c472fecf8d",
+      "lockedAt": "2026-12-01T15:00:48.043Z"
+    },
+    "grok.json": {
+      "sha256": "1d67774c931c53b65a73dbebd7202f5d73c13bc591a50f61265f0d7c40c07474",
+      "lockedAt": "2026-12-01T15:03:38.033Z"
+    },
+    "llama.json": {
+      "sha256": "35fa618cc98169a3c27b67d15e5bcf97fbb87c1f5ced23c2e004b730be90514c",
+      "lockedAt": "2026-12-01T15:03:47.033Z"
+    }
+  }
+}

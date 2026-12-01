@@ -1,0 +1,236 @@
+{
+  "id": "gemini",
+  "label": "Gemini 3.8 Flash",
+  "provider": "openrouter",
+  "model": "google/gemini-3.8-flash",
+  "track": "v1",
+  "modelReported": "google/gemini-3.8-flash",
+  "season": 2026,
+  "week": 13,
+  "pickedAt": "2026-12-01T15:00:48.043Z",
+  "promptSha256": "b8b2fd066a7ab16ef3d5192336cf7bf5c830feca8d14efa2cf5f5d153e2a8e39",
+  "attempts": 2,
+  "usage": {
+    "prompt_tokens": 7398,
+    "completion_tokens": 1301,
+    "total_tokens": 8699,
+    "cost": 0.007704975,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 4033,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.007704975,
+      "upstream_inference_prompt_cost": 0.002826225,
+      "upstream_inference_completions_cost": 0.00487875
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 225,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lock": "MIA@DEN",
+  "upset": "DAL@SEA",
+  "picks": [
+    {
+      "game": "KC@LAR",
+      "away_score": 24,
+      "home_score": 21,
+      "winner": "KC",
+      "confidence": 0.54,
+      "reason": "Kansas City bounces back behind its elite defense to edge a red-hot Rams team.",
+      "first_half": "KC",
+      "factors": [
+        "Chiefs league-best scoring defense",
+        "Rams tough five-game win streak",
+        "Mahomes in bounce-back spots"
+      ]
+    },
+    {
+      "game": "CIN@CLE",
+      "away_score": 27,
+      "home_score": 17,
+      "winner": "CIN",
+      "confidence": 0.7,
+      "reason": "Cincinnati's explosive offense pulls away from Cleveland's low-scoring attack.",
+      "first_half": "CIN",
+      "factors": [
+        "Bengals elite passing efficiency",
+        "Browns limited offensive upside",
+        "Divisional familiarity"
+      ]
+    },
+    {
+      "game": "DET@ATL",
+      "away_score": 31,
+      "home_score": 21,
+      "winner": "DET",
+      "confidence": 0.76,
+      "reason": "Detroit's high-powered indoor offense rebounds strongly on extra rest against reeling Atlanta.",
+      "first_half": "DET",
+      "factors": [
+        "Lions rest advantage",
+        "Falcons four-game skid",
+        "Favorable dome environment"
+      ]
+    },
+    {
+      "game": "GB@NO",
+      "away_score": 24,
+      "home_score": 17,
+      "winner": "GB",
+      "confidence": 0.67,
+      "reason": "Green Bay capitalizes on extended rest to handle a sliding New Orleans squad.",
+      "first_half": "GB",
+      "factors": [
+        "Packers eleven days rest",
+        "Saints three-game losing streak",
+        "Defensive efficiency mismatch"
+      ]
+    },
+    {
+      "game": "JAX@CHI",
+      "away_score": 23,
+      "home_score": 26,
+      "winner": "CHI",
+      "confidence": 0.58,
+      "reason": "Chicago's well-rounded squad protects home turf in a fierce battle between top contenders.",
+      "first_half": "CHI",
+      "factors": [
+        "Bears dominant home form",
+        "Bears six-game win streak",
+        "Jacksonville road defensive tests"
+      ]
+    },
+    {
+      "game": "LAC@TB",
+      "away_score": 16,
+      "home_score": 23,
+      "winner": "TB",
+      "confidence": 0.68,
+      "reason": "Tampa Bay takes advantage of a dysfunctional Chargers team in freefall.",
+      "first_half": "TB",
+      "factors": [
+        "Chargers offensive ineptitude",
+        "Chargers 1-10 record",
+        "Buccaneers talent edge"
+      ]
+    },
+    {
+      "game": "SF@NYG",
+      "away_score": 27,
+      "home_score": 20,
+      "winner": "SF",
+      "confidence": 0.69,
+      "reason": "San Francisco's high-octane offense creates too much separation for New York to match.",
+      "first_half": "SF",
+      "factors": [
+        "49ers 30.5 points per game",
+        "Talent gap across rosters",
+        "Giants pass protection concerns"
+      ]
+    },
+    {
+      "game": "WSH@TEN",
+      "away_score": 28,
+      "home_score": 17,
+      "winner": "WSH",
+      "confidence": 0.77,
+      "reason": "Washington extends its winning run against Tennessee's leaky defense.",
+      "first_half": "WSH",
+      "factors": [
+        "Commanders three-game win streak",
+        "Titans allowing 29.7 per game",
+        "Titans winless at home"
+      ]
+    },
+    {
+      "game": "MIA@DEN",
+      "away_score": 13,
+      "home_score": 27,
+      "winner": "DEN",
+      "confidence": 0.85,
+      "reason": "Denver rebounds at altitude against an overmatched one-win Miami roster.",
+      "first_half": "DEN",
+      "factors": [
+        "Broncos undefeated at home",
+        "Dolphins five-game losing streak",
+        "Mile High altitude advantage"
+      ]
+    },
+    {
+      "game": "PHI@ARI",
+      "away_score": 27,
+      "home_score": 20,
+      "winner": "PHI",
+      "confidence": 0.68,
+      "reason": "Philadelphia continues its mid-season surge against Arizona's winless home defense.",
+      "first_half": "PHI",
+      "factors": [
+        "Cardinals 0-5 at home",
+        "Eagles offense trending up",
+        "Cardinals porous secondary"
+      ]
+    },
+    {
+      "game": "BUF@NE",
+      "away_score": 27,
+      "home_score": 21,
+      "winner": "BUF",
+      "confidence": 0.66,
+      "reason": "Buffalo avenges its earlier defeat on extra rest to stay perfect away from home.",
+      "first_half": "BUF",
+      "factors": [
+        "Bills 5-0 on the road",
+        "Buffalo ten days rest",
+        "Revenge angle from week four"
+      ]
+    },
+    {
+      "game": "CAR@MIN",
+      "away_score": 20,
+      "home_score": 23,
+      "winner": "MIN",
+      "confidence": 0.59,
+      "reason": "Minnesota's suffocating home defense slows down Carolina's hot streak just enough.",
+      "first_half": "MIN",
+      "factors": [
+        "Vikings allowing 15.9 points",
+        "Vikings 4-1 at home",
+        "Panthers short-week road trip"
+      ]
+    },
+    {
+      "game": "HOU@PIT",
+      "away_score": 19,
+      "home_score": 23,
+      "winner": "PIT",
+      "confidence": 0.62,
+      "reason": "Pittsburgh's dominant home defense stifles Houston in a physical late-season tilt.",
+      "first_half": "PIT",
+      "factors": [
+        "Steelers undefeated at home",
+        "Steelers nine days rest",
+        "Texans road offensive volatility"
+      ]
+    },
+    {
+      "game": "DAL@SEA",
+      "away_score": 27,
+      "home_score": 24,
+      "winner": "DAL",
+      "confidence": 0.53,
+      "reason": "Dallas leans on its prolific scoring and significant rest edge to surprise Seattle.",
+      "first_half": "DAL",
+      "factors": [
+        "Cowboys 11 days rest",
+        "Cowboys scoring 31.3 per game",
+        "Seahawks quick turnaround"
+      ]
+    }
+  ]
+}
