@@ -1,0 +1,318 @@
+{
+  "id": "llama-v5",
+  "label": "Llama 4 Maverick",
+  "provider": "openrouter",
+  "model": "meta-llama/llama-4-maverick",
+  "track": "v5",
+  "modelReported": "meta-llama/llama-4-maverick",
+  "season": 2026,
+  "week": 13,
+  "pickedAt": "2026-12-02T15:02:08.546Z",
+  "promptSha256": "ab9298370de1afc0504bc0a600ef4792397f15367a79cdd4afcc5b6d076ed69c",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 9210,
+    "completion_tokens": 925,
+    "total_tokens": 10135,
+    "cost": 0.0041485,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0041485,
+      "upstream_inference_prompt_cost": 0.0032235,
+      "upstream_inference_completions_cost": 0.000925
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lock": "MIA@DEN",
+  "upset": "JAX@CHI",
+  "picks": [
+    {
+      "game": "KC@LAR",
+      "away_score": 20,
+      "home_score": 23,
+      "winner": "LAR",
+      "confidence": 0.58,
+      "reason": "KC's recent wins and LAR's injuries",
+      "first_half": "LAR",
+      "factors": [
+        "KC's +4.1 rating",
+        "LAR's injury report"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "CIN@CLE",
+      "away_score": 28,
+      "home_score": 21,
+      "winner": "CIN",
+      "confidence": 0.68,
+      "reason": "CIN's strong offense and +3.9 rating",
+      "first_half": "CIN",
+      "factors": [
+        "CIN's +3.9 rating",
+        "CLE's -2.7 rating"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "DET@ATL",
+      "away_score": 31,
+      "home_score": 24,
+      "winner": "DET",
+      "confidence": 0.71,
+      "reason": "DET's +4 rating and consistent wins",
+      "first_half": "DET",
+      "factors": [
+        "DET's +4 rating",
+        "ATL's -3.5 rating"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "GB@NO",
+      "away_score": 24,
+      "home_score": 20,
+      "winner": "GB",
+      "confidence": 0.61,
+      "reason": "GB's +0.8 rating and solid defense",
+      "first_half": "GB",
+      "factors": [
+        "GB's +0.8 rating",
+        "NO's -3.8 rating"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "JAX@CHI",
+      "away_score": 25,
+      "home_score": 26,
+      "winner": "CHI",
+      "confidence": 0.5,
+      "reason": "CHI's +4.6 rating and home advantage",
+      "first_half": "CHI",
+      "factors": [
+        "CHI's +4.6 rating",
+        "JAX's +6 rating"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "LAC@TB",
+      "away_score": 19,
+      "home_score": 25,
+      "winner": "TB",
+      "confidence": 0.71,
+      "reason": "TB's home advantage and better rating",
+      "first_half": "TB",
+      "factors": [
+        "TB's -1.1 rating",
+        "LAC's -5.7 rating"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "SF@NYG",
+      "away_score": 30,
+      "home_score": 25,
+      "winner": "SF",
+      "confidence": 0.68,
+      "reason": "SF's +6.5 rating and strong performance",
+      "first_half": "SF",
+      "factors": [
+        "SF's +6.5 rating",
+        "NYG's -0.1 rating"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "WSH@TEN",
+      "away_score": 27,
+      "home_score": 22,
+      "winner": "WSH",
+      "confidence": 0.67,
+      "reason": "WSH's -1.2 rating better than TEN's -7.6",
+      "first_half": "WSH",
+      "factors": [
+        "WSH's -1.2 rating",
+        "TEN's -7.6 rating"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "MIA@DEN",
+      "away_score": 15,
+      "home_score": 28,
+      "winner": "DEN",
+      "confidence": 0.83,
+      "reason": "DEN's +3 rating and strong defense",
+      "first_half": "DEN",
+      "factors": [
+        "DEN's +3 rating",
+        "MIA's -6.1 rating"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "PHI@ARI",
+      "away_score": 24,
+      "home_score": 21,
+      "winner": "PHI",
+      "confidence": 0.57,
+      "reason": "PHI's -3 rating better than ARI's -6.3",
+      "first_half": "PHI",
+      "factors": [
+        "PHI's -3 rating",
+        "ARI's -6.3 rating"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "BUF@NE",
+      "away_score": 30,
+      "home_score": 24,
+      "winner": "BUF",
+      "confidence": 0.64,
+      "reason": "BUF's +7.1 rating and consistent wins",
+      "first_half": "BUF",
+      "factors": [
+        "BUF's +7.1 rating",
+        "NE's +1.6 rating"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "CAR@MIN",
+      "away_score": 20,
+      "home_score": 24,
+      "winner": "MIN",
+      "confidence": 0.69,
+      "reason": "MIN's +3.2 rating and strong defense",
+      "first_half": "MIN",
+      "factors": [
+        "MIN's +3.2 rating",
+        "CAR's -0.6 rating"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "HOU@PIT",
+      "away_score": 22,
+      "home_score": 23,
+      "winner": "PIT",
+      "confidence": 0.56,
+      "reason": "PIT's stronger defense with +2.1 rating",
+      "first_half": "PIT",
+      "factors": [
+        "PIT's +2.2 rating",
+        "HOU's +2 rating"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "DAL@SEA",
+      "away_score": 24,
+      "home_score": 30,
+      "winner": "SEA",
+      "confidence": 0.72,
+      "reason": "SEA's +4 rating and strong defense",
+      "first_half": "SEA",
+      "factors": [
+        "SEA's +4 rating",
+        "DAL's -1 rating"
+      ],
+      "spread": "home"
+    }
+  ],
+  "debate": {
+    "home": {
+      "KC@LAR": "LAR covers with 2.2 points according to model and has a strong defense with a +2.9 rating.",
+      "CIN@CLE": "CIN is favored by 6.5 points and has a +3.9 rating, indicating a strong overall team performance.",
+      "DET@ATL": "DET is favored by 5.5 points and has a +4 rating, showing a strong team performance.",
+      "GB@NO": "GB is favored by 6.5 points and has a +0.8 rating, indicating a slight overall advantage.",
+      "JAX@CHI": "CHI is favored by 3.5 points and has a +4.6 rating, indicating a strong overall team performance.",
+      "LAC@TB": "TB is favored by 7 points and has a -1.1 rating, which is better than LAC's -5.7 rating.",
+      "SF@NYG": "SF is favored by 6.5 points and has a +6.5 rating, indicating a very strong overall team performance.",
+      "WSH@TEN": "WSH is favored by 4.5 points and has a -1.2 rating, which is better than TEN's -7.6 rating.",
+      "MIA@DEN": "DEN is favored by 16.5 points and has a +3 rating, indicating a strong overall team performance.",
+      "PHI@ARI": "PHI is favored by 4.5 points and has a -3 rating, which is better than ARI's -6.3 rating.",
+      "BUF@NE": "BUF is favored by 9.5 points and has a +7.1 rating, indicating a very strong overall team performance.",
+      "CAR@MIN": "MIN is favored by 6.5 points and has a +3.2 rating, indicating a strong overall team performance.",
+      "HOU@PIT": "PIT covers as HOU is favored by 2.5 points but PIT has a stronger defense with a +2.1 rating.",
+      "DAL@SEA": "SEA is favored by 6.5 points and has a +4 rating, indicating a strong overall team performance."
+    },
+    "away": {
+      "KC@LAR": "KC's +4.1 rating and recent wins versus strong teams support covering -2.5 spread.",
+      "CIN@CLE": "CIN's +3.9 rating and strong offense indicate they can cover -6.5 spread.",
+      "DET@ATL": "DET's +4 rating and consistent wins versus ATL's struggles suggest DET covers -5.5 spread.",
+      "GB@NO": "GB's +0.8 rating and solid defense support covering -6.5 spread against struggling NO.",
+      "JAX@CHI": "JAX's +6 rating and strong offense make them competitive, but CHI's +4.6 rating suggests CHI covers -3.5.",
+      "LAC@TB": "TB's -1.1 rating is still better than LAC's -5.7, and TB's home advantage supports covering -7 spread.",
+      "SF@NYG": "SF's +6.5 rating and strong recent performances indicate they can cover -6.5 spread.",
+      "WSH@TEN": "WSH's -1.2 rating is better than TEN's -7.6, and WSH's recent wins support covering -4.5 spread.",
+      "MIA@DEN": "DEN's +3 rating and strong defense suggest they can cover -16.5 spread against struggling MIA.",
+      "PHI@ARI": "PHI's -3 rating is better than ARI's -6.3, and PHI's recent wins support covering -4.5 spread.",
+      "BUF@NE": "BUF's +7.1 rating and consistent wins indicate they can cover -9.5 spread.",
+      "CAR@MIN": "MIN's +3.2 rating and strong defense support covering -6.5 spread against CAR.",
+      "HOU@PIT": "HOU's +2 rating and recent wins make them competitive, supporting covering -2.5 spread.",
+      "DAL@SEA": "SEA's +4 rating and strong defense suggest they can cover -6.5 spread against DAL."
+    },
+    "usage": [
+      {
+        "prompt_tokens": 8251,
+        "completion_tokens": 514,
+        "total_tokens": 8765,
+        "cost": 0.00192729,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 8192,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00192729,
+          "upstream_inference_prompt_cost": 0.00141329,
+          "upstream_inference_completions_cost": 0.000514
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      {
+        "prompt_tokens": 7711,
+        "completion_tokens": 481,
+        "total_tokens": 8192,
+        "cost": 0.00317985,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00317985,
+          "upstream_inference_prompt_cost": 0.00269885,
+          "upstream_inference_completions_cost": 0.000481
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    ]
+  }
+}

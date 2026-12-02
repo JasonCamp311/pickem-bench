@@ -22,39 +22,39 @@
     },
     "JAX@CHI": {
       "homeLine": -3.5,
-      "homeMoneyline": -181,
-      "awayMoneyline": 152,
+      "homeMoneyline": -185,
+      "awayMoneyline": 156,
       "total": 45.5,
       "details": "CHI -3.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-02T13:00:06.411Z"
+      "fetchedAt": "2026-12-02T15:02:19.602Z"
     },
     "CIN@CLE": {
       "homeLine": 6.5,
-      "homeMoneyline": 250,
-      "awayMoneyline": -308,
+      "homeMoneyline": 241,
+      "awayMoneyline": -296,
       "total": 42.5,
       "details": "CIN -6.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-02T13:00:06.411Z"
+      "fetchedAt": "2026-12-02T15:02:19.602Z"
     },
     "WSH@TEN": {
       "homeLine": 4.5,
-      "homeMoneyline": 184,
-      "awayMoneyline": -222,
-      "total": 45.5,
+      "homeMoneyline": 187,
+      "awayMoneyline": -224,
+      "total": 44.5,
       "details": "WSH -4.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-02T13:00:06.411Z"
+      "fetchedAt": "2026-12-02T15:02:19.602Z"
     },
     "GB@NO": {
       "homeLine": 6.5,
-      "homeMoneyline": 246,
+      "homeMoneyline": 247,
       "awayMoneyline": -303,
       "total": 43.5,
       "details": "GB -6.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-02T13:00:06.411Z"
+      "fetchedAt": "2026-12-02T15:02:19.602Z"
     },
     "SF@NYG": {
       "homeLine": 6.5,
@@ -76,12 +76,12 @@
     },
     "MIA@DEN": {
       "homeLine": -16.5,
-      "homeMoneyline": -2500,
-      "awayMoneyline": 1160,
+      "homeMoneyline": -1520,
+      "awayMoneyline": 870,
       "total": 36.5,
       "details": "DEN -16.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-02T13:00:06.411Z"
+      "fetchedAt": "2026-12-02T15:02:19.602Z"
     },
     "PHI@ARI": {
       "homeLine": 4.5,
@@ -103,12 +103,12 @@
     },
     "BUF@NE": {
       "homeLine": 9.5,
-      "homeMoneyline": 373,
-      "awayMoneyline": -484,
+      "homeMoneyline": 428,
+      "awayMoneyline": -573,
       "total": 42.5,
       "details": "BUF -9.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-02T13:00:06.411Z"
+      "fetchedAt": "2026-12-02T15:02:19.602Z"
     },
     "HOU@PIT": {
       "homeLine": 2.5,
@@ -121,12 +121,12 @@
     },
     "DAL@SEA": {
       "homeLine": -6.5,
-      "homeMoneyline": -299,
-      "awayMoneyline": 243,
+      "homeMoneyline": -300,
+      "awayMoneyline": 244,
       "total": 51.5,
       "details": "SEA -6.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-02T13:00:06.411Z"
+      "fetchedAt": "2026-12-02T15:02:19.602Z"
     }
   }
 }

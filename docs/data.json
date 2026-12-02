@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-02T13:00:06.474Z",
+  "generatedAt": "2026-12-02T15:02:19.636Z",
   "contestants": [
     {
       "id": "gpt",
@@ -110513,6 +110513,60 @@
               ],
               "first_half": "KC"
             },
+            "llama-v2": {
+              "away_score": 20,
+              "home_score": 24,
+              "winner": "LAR",
+              "confidence": 0.58,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "LAR home edge",
+                "KC injury concerns"
+              ],
+              "first_half": "LAR"
+            },
+            "llama-v3": {
+              "away_score": 20,
+              "home_score": 24,
+              "winner": "LAR",
+              "confidence": 0.62,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "LAR home edge",
+                "KC injury concerns"
+              ],
+              "first_half": "LAR"
+            },
+            "llama-v4": {
+              "away_score": 20,
+              "home_score": 21,
+              "winner": "LAR",
+              "confidence": 0.58,
+              "reason": "Model and injury report align",
+              "factors": [
+                "LAR favored by MODEL",
+                "KC injuries"
+              ],
+              "first_half": "LAR",
+              "spread": "home"
+            },
+            "llama-v5": {
+              "away_score": 20,
+              "home_score": 23,
+              "winner": "LAR",
+              "confidence": 0.58,
+              "reason": "KC's recent wins and LAR's injuries",
+              "factors": [
+                "KC's +4.1 rating",
+                "LAR's injury report"
+              ],
+              "first_half": "LAR",
+              "spread": "away",
+              "debate": {
+                "home": "LAR covers with 2.2 points according to model and has a strong defense with a +2.9 rating.",
+                "away": "KC's +4.1 rating and recent wins versus strong teams support covering -2.5 spread."
+              }
+            },
             "llama": {
               "away_score": 27,
               "home_score": 24,
@@ -110524,6 +110578,44 @@
                 "LAR's defensive issues"
               ],
               "first_half": "KC"
+            },
+            "math-v2": {
+              "away_score": 19.8,
+              "home_score": 22,
+              "winner": "LAR",
+              "confidence": 0.58,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 19.8,
+              "home_score": 22,
+              "winner": "LAR",
+              "confidence": 0.58,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 19.8,
+              "home_score": 22,
+              "winner": "LAR",
+              "confidence": 0.58,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
+            },
+            "math-v5": {
+              "away_score": 19.8,
+              "home_score": 22,
+              "winner": "LAR",
+              "confidence": 0.58,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
             },
             "consensus": {
               "away_score": 25,
@@ -110543,6 +110635,140 @@
               "confidence": 0.65,
               "winner": "KC"
             }
+          },
+          "v2": {
+            "away": {
+              "abbr": "KC",
+              "record": "8-3",
+              "pointsFor": 25.5,
+              "pointsAgainst": 16,
+              "results": [
+                "W1 W 31-10 vs DEN",
+                "W2 W 33-30 vs IND",
+                "W3 W 24-10 @ MIA",
+                "W4 W 30-27 @ LV",
+                "W6 W 22-6 vs LAC",
+                "W7 L 3-20 @ SEA",
+                "W8 L 24-28 @ DEN",
+                "W9 W 35-12 vs NYJ",
+                "W10 W 35-13 @ ATL",
+                "W11 W 34-7 vs ARI",
+                "W12 L 10-13 @ BUF"
+              ],
+              "lastSeason": {
+                "record": "6-11",
+                "pointsFor": 21.3,
+                "pointsAgainst": 19.3
+              },
+              "rating": {
+                "power": 4.1,
+                "offense": 0.9,
+                "defense": 3.9,
+                "rank": 6,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Jalen Royals",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Jaylon Moore",
+                  "pos": "OT",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Joshua Ezeudu",
+                  "pos": "G",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Omarr Norman-Lott",
+                  "pos": "DT",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Peter Woods",
+                  "pos": "DT",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "LAR",
+              "record": "7-4",
+              "pointsFor": 24.9,
+              "pointsAgainst": 18.2,
+              "results": [
+                "W1 L 7-27 vs SF (neutral)",
+                "W2 W 28-6 vs NYG",
+                "W3 L 26-30 @ DEN",
+                "W4 W 24-20 @ PHI",
+                "W5 L 34-37 vs BUF",
+                "W6 L 16-18 vs ARI",
+                "W7 W 35-21 @ LV",
+                "W8 W 24-9 vs LAC",
+                "W9 W 20-13 @ WSH",
+                "W10 W 34-6 @ ARI",
+                "W12 W 26-13 vs GB"
+              ],
+              "lastSeason": {
+                "record": "12-5",
+                "pointsFor": 30.5,
+                "pointsAgainst": 20.4
+              },
+              "rating": {
+                "power": 4.8,
+                "offense": 1.7,
+                "defense": 2.9,
+                "rank": 4,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Coleman Shelton",
+                  "pos": "C",
+                  "status": "Out"
+                },
+                {
+                  "name": "Kam Curl",
+                  "pos": "S",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Kyren Williams",
+                  "pos": "RB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Myles Garrett",
+                  "pos": "DE",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Tyler Higbee",
+                  "pos": "TE",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": 2.2,
+              "total": 41.8,
+              "homePoints": 22,
+              "awayPoints": 19.8,
+              "homeWin": 0.58
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": 2.5,
+              "total": 42.5,
+              "details": "KC -2.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
+            }
           }
         },
         {
@@ -110559,8 +110785,8 @@
           "line": {
             "homeLine": 6.5,
             "total": 42.5,
-            "homeMoneyline": 250,
-            "awayMoneyline": -308,
+            "homeMoneyline": 241,
+            "awayMoneyline": -296,
             "details": "CIN -6.5",
             "provider": "DraftKings",
             "closing": false
@@ -110640,6 +110866,60 @@
               ],
               "first_half": "CIN"
             },
+            "llama-v2": {
+              "away_score": 26,
+              "home_score": 20,
+              "winner": "CIN",
+              "confidence": 0.68,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "CIN strong offense",
+                "CLE quarterback injury"
+              ],
+              "first_half": "CIN"
+            },
+            "llama-v3": {
+              "away_score": 26,
+              "home_score": 20,
+              "winner": "CIN",
+              "confidence": 0.68,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "CIN strong offense",
+                "CLE injury concerns"
+              ],
+              "first_half": "CIN"
+            },
+            "llama-v4": {
+              "away_score": 25,
+              "home_score": 20,
+              "winner": "CIN",
+              "confidence": 0.68,
+              "reason": "CIN's strong offense and defense edge",
+              "factors": [
+                "CIN favored by MODEL",
+                "CLE injuries"
+              ],
+              "first_half": "CIN",
+              "spread": "away"
+            },
+            "llama-v5": {
+              "away_score": 28,
+              "home_score": 21,
+              "winner": "CIN",
+              "confidence": 0.68,
+              "reason": "CIN's strong offense and +3.9 rating",
+              "factors": [
+                "CIN's +3.9 rating",
+                "CLE's -2.7 rating"
+              ],
+              "first_half": "CIN",
+              "spread": "away",
+              "debate": {
+                "home": "CIN is favored by 6.5 points and has a +3.9 rating, indicating a strong overall team performance.",
+                "away": "CIN's +3.9 rating and strong offense indicate they can cover -6.5 spread."
+              }
+            },
             "llama": {
               "away_score": 31,
               "home_score": 20,
@@ -110651,6 +110931,44 @@
                 "CLE's defensive weaknesses"
               ],
               "first_half": "CIN"
+            },
+            "math-v2": {
+              "away_score": 24.9,
+              "home_score": 19.8,
+              "winner": "CIN",
+              "confidence": 0.68,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 24.9,
+              "home_score": 19.8,
+              "winner": "CIN",
+              "confidence": 0.68,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 24.9,
+              "home_score": 19.8,
+              "winner": "CIN",
+              "confidence": 0.68,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
+            },
+            "math-v5": {
+              "away_score": 24.9,
+              "home_score": 19.8,
+              "winner": "CIN",
+              "confidence": 0.68,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
             },
             "consensus": {
               "away_score": 28.3,
@@ -110669,6 +110987,140 @@
               "home_score": 20,
               "confidence": 0.65,
               "winner": "CIN"
+            }
+          },
+          "v2": {
+            "away": {
+              "abbr": "CIN",
+              "record": "8-3",
+              "pointsFor": 28.8,
+              "pointsAgainst": 20.4,
+              "results": [
+                "W1 W 33-27 vs TB",
+                "W2 W 20-6 @ HOU",
+                "W3 L 27-30 @ PIT",
+                "W4 L 17-22 vs JAX",
+                "W5 W 31-24 @ MIA",
+                "W7 W 35-13 @ BAL",
+                "W8 W 43-36 vs TEN",
+                "W9 W 34-17 vs ATL (neutral)",
+                "W10 W 38-18 vs PIT",
+                "W11 L 20-22 @ WSH",
+                "W12 W 19-9 vs NO"
+              ],
+              "lastSeason": {
+                "record": "6-11",
+                "pointsFor": 24.4,
+                "pointsAgainst": 28.9
+              },
+              "rating": {
+                "power": 3.9,
+                "offense": 3.5,
+                "defense": 0.1,
+                "rank": 9,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Joe Burrow",
+                  "pos": "QB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Jalen Davis",
+                  "pos": "CB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Oren Burks",
+                  "pos": "LB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Dalton Risner",
+                  "pos": "G",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Tee Higgins",
+                  "pos": "WR",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "CLE",
+              "record": "6-5",
+              "pointsFor": 18.3,
+              "pointsAgainst": 21.5,
+              "results": [
+                "W1 L 10-34 @ JAX",
+                "W2 W 23-19 @ TB",
+                "W3 W 21-18 vs CAR",
+                "W4 W 27-24 vs PIT",
+                "W5 L 12-17 @ NYJ",
+                "W6 W 13-10 vs BAL",
+                "W7 W 27-24 @ TEN",
+                "W8 L 6-27 @ PIT",
+                "W9 L 22-23 @ NO",
+                "W10 W 27-24 vs HOU",
+                "W12 L 13-16 vs LV"
+              ],
+              "lastSeason": {
+                "record": "5-12",
+                "pointsFor": 16.4,
+                "pointsAgainst": 22.3
+              },
+              "rating": {
+                "power": -2.7,
+                "offense": -3.9,
+                "defense": 0.8,
+                "rank": 22,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Deshaun Watson",
+                  "pos": "QB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Michael Burton",
+                  "pos": "FB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Denzel Boston",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Derek Barnett",
+                  "pos": "DE",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Malachi Corley",
+                  "pos": "WR",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": -5.1,
+              "total": 44.7,
+              "homePoints": 19.8,
+              "awayPoints": 24.9,
+              "homeWin": 0.322
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": 6.5,
+              "total": 42.5,
+              "details": "CIN -6.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
             }
           }
         },
@@ -110767,6 +111219,60 @@
               ],
               "first_half": "DET"
             },
+            "llama-v2": {
+              "away_score": 30,
+              "home_score": 23,
+              "winner": "DET",
+              "confidence": 0.71,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "DET strong offense",
+                "ATL poor defense"
+              ],
+              "first_half": "DET"
+            },
+            "llama-v3": {
+              "away_score": 28,
+              "home_score": 24,
+              "winner": "DET",
+              "confidence": 0.71,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "DET strong offense",
+                "ATL weak defense"
+              ],
+              "first_half": "DET"
+            },
+            "llama-v4": {
+              "away_score": 29,
+              "home_score": 23,
+              "winner": "DET",
+              "confidence": 0.71,
+              "reason": "DET's strong performance and ATL's struggles",
+              "factors": [
+                "DET favored by MODEL",
+                "ATL's recent losses"
+              ],
+              "first_half": "DET",
+              "spread": "away"
+            },
+            "llama-v5": {
+              "away_score": 31,
+              "home_score": 24,
+              "winner": "DET",
+              "confidence": 0.71,
+              "reason": "DET's +4 rating and consistent wins",
+              "factors": [
+                "DET's +4 rating",
+                "ATL's -3.5 rating"
+              ],
+              "first_half": "DET",
+              "spread": "away",
+              "debate": {
+                "home": "DET is favored by 5.5 points and has a +4 rating, showing a strong team performance.",
+                "away": "DET's +4 rating and consistent wins versus ATL's struggles suggest DET covers -5.5 spread."
+              }
+            },
             "llama": {
               "away_score": 34,
               "home_score": 20,
@@ -110778,6 +111284,44 @@
                 "ATL's poor record"
               ],
               "first_half": "DET"
+            },
+            "math-v2": {
+              "away_score": 28.5,
+              "home_score": 22.5,
+              "winner": "DET",
+              "confidence": 0.71,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 28.5,
+              "home_score": 22.5,
+              "winner": "DET",
+              "confidence": 0.71,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 28.5,
+              "home_score": 22.5,
+              "winner": "DET",
+              "confidence": 0.71,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "pass"
+            },
+            "math-v5": {
+              "away_score": 28.5,
+              "home_score": 22.5,
+              "winner": "DET",
+              "confidence": 0.71,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "pass"
             },
             "consensus": {
               "away_score": 33,
@@ -110797,6 +111341,140 @@
               "confidence": 0.65,
               "winner": "DET"
             }
+          },
+          "v2": {
+            "away": {
+              "abbr": "DET",
+              "record": "8-3",
+              "pointsFor": 29.4,
+              "pointsAgainst": 23.5,
+              "results": [
+                "W1 W 31-30 vs NO",
+                "W2 L 31-41 @ BUF",
+                "W3 W 31-24 vs NYJ",
+                "W4 L 26-32 @ CAR",
+                "W5 W 45-21 @ ARI",
+                "W7 W 20-17 vs GB",
+                "W8 W 19-15 vs MIN",
+                "W9 W 19-9 @ MIA",
+                "W10 W 35-10 vs NE (neutral)",
+                "W11 W 31-21 vs TB",
+                "W12 L 35-39 vs CHI"
+              ],
+              "lastSeason": {
+                "record": "9-8",
+                "pointsFor": 28.3,
+                "pointsAgainst": 24.3
+              },
+              "rating": {
+                "power": 4,
+                "offense": 4.4,
+                "defense": -0.8,
+                "rank": 7,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Jack Campbell",
+                  "pos": "LB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Chuck Clark",
+                  "pos": "S",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Devin White",
+                  "pos": "LB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "DJ Wonnum",
+                  "pos": "LB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Ennis Rakestraw Jr.",
+                  "pos": "CB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "ATL",
+              "record": "3-8",
+              "pointsFor": 19.5,
+              "pointsAgainst": 26,
+              "results": [
+                "W1 L 13-20 @ PIT",
+                "W2 L 3-34 vs CAR",
+                "W3 W 35-14 @ GB",
+                "W4 W 45-24 @ NO",
+                "W5 L 23-30 vs BAL",
+                "W6 L 23-31 vs CHI",
+                "W7 W 29-20 vs SF",
+                "W8 L 0-16 @ TB",
+                "W9 L 17-34 vs CIN (neutral)",
+                "W10 L 13-35 vs KC",
+                "W12 L 14-28 @ MIN"
+              ],
+              "lastSeason": {
+                "record": "8-9",
+                "pointsFor": 20.8,
+                "pointsAgainst": 23.6
+              },
+              "rating": {
+                "power": -3.5,
+                "offense": -1.8,
+                "defense": -1.5,
+                "rank": 25,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Billy Bowman Jr.",
+                  "pos": "CB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "DeMarcco Hellams",
+                  "pos": "S",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Jahan Dotson",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Matthew Bergeron",
+                  "pos": "G",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Zachariah Branch",
+                  "pos": "WR",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": -6,
+              "total": 50.9,
+              "homePoints": 22.5,
+              "awayPoints": 28.5,
+              "homeWin": 0.293
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": 5.5,
+              "total": 54.5,
+              "details": "DET -5.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
+            }
           }
         },
         {
@@ -110813,7 +111491,7 @@
           "line": {
             "homeLine": 6.5,
             "total": 43.5,
-            "homeMoneyline": 246,
+            "homeMoneyline": 247,
             "awayMoneyline": -303,
             "details": "GB -6.5",
             "provider": "DraftKings",
@@ -110894,6 +111572,60 @@
               ],
               "first_half": "GB"
             },
+            "llama-v2": {
+              "away_score": 24,
+              "home_score": 21,
+              "winner": "GB",
+              "confidence": 0.61,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "GB solid defense",
+                "NO injuries"
+              ],
+              "first_half": "GB"
+            },
+            "llama-v3": {
+              "away_score": 23,
+              "home_score": 21,
+              "winner": "GB",
+              "confidence": 0.61,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "GB solid defense",
+                "NO injury concerns"
+              ],
+              "first_half": "GB"
+            },
+            "llama-v4": {
+              "away_score": 23,
+              "home_score": 21,
+              "winner": "GB",
+              "confidence": 0.61,
+              "reason": "GB's recent form and NO's injuries",
+              "factors": [
+                "GB favored by MODEL",
+                "NO's QB out"
+              ],
+              "first_half": "GB",
+              "spread": "away"
+            },
+            "llama-v5": {
+              "away_score": 24,
+              "home_score": 20,
+              "winner": "GB",
+              "confidence": 0.61,
+              "reason": "GB's +0.8 rating and solid defense",
+              "factors": [
+                "GB's +0.8 rating",
+                "NO's -3.8 rating"
+              ],
+              "first_half": "GB",
+              "spread": "away",
+              "debate": {
+                "home": "GB is favored by 6.5 points and has a +0.8 rating, indicating a slight overall advantage.",
+                "away": "GB's +0.8 rating and solid defense support covering -6.5 spread against struggling NO."
+              }
+            },
             "llama": {
               "away_score": 20,
               "home_score": 17,
@@ -110905,6 +111637,44 @@
                 "NO's home struggles"
               ],
               "first_half": "GB"
+            },
+            "math-v2": {
+              "away_score": 23.2,
+              "home_score": 20.1,
+              "winner": "GB",
+              "confidence": 0.61,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 23.2,
+              "home_score": 20.1,
+              "winner": "GB",
+              "confidence": 0.61,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 23.2,
+              "home_score": 20.1,
+              "winner": "GB",
+              "confidence": 0.61,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
+            },
+            "math-v5": {
+              "away_score": 23.2,
+              "home_score": 20.1,
+              "winner": "GB",
+              "confidence": 0.61,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
             },
             "consensus": {
               "away_score": 22.3,
@@ -110924,6 +111694,140 @@
               "confidence": 0.65,
               "winner": "GB"
             }
+          },
+          "v2": {
+            "away": {
+              "abbr": "GB",
+              "record": "6-5",
+              "pointsFor": 21.7,
+              "pointsAgainst": 22.5,
+              "results": [
+                "W1 L 22-39 @ MIN",
+                "W2 W 20-17 @ NYJ",
+                "W3 L 14-35 vs ATL",
+                "W4 W 17-14 @ TB",
+                "W5 W 31-7 vs CHI",
+                "W6 W 23-13 vs DAL",
+                "W7 L 17-20 @ DET",
+                "W8 W 27-19 vs CAR",
+                "W9 W 45-27 @ NE",
+                "W10 L 10-30 vs MIN",
+                "W12 L 13-26 @ LAR"
+              ],
+              "lastSeason": {
+                "record": "9-7-1",
+                "pointsFor": 23,
+                "pointsAgainst": 21.2
+              },
+              "rating": {
+                "power": 0.8,
+                "offense": -0.5,
+                "defense": 1,
+                "rank": 15,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Luke Musgrave",
+                  "pos": "TE",
+                  "status": "Out"
+                },
+                {
+                  "name": "Barryn Sorrell",
+                  "pos": "DE",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Christian Watson",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Josh Jacobs",
+                  "pos": "RB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Zaire Franklin",
+                  "pos": "LB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "NO",
+              "record": "3-8",
+              "pointsFor": 20.4,
+              "pointsAgainst": 25.1,
+              "results": [
+                "W1 L 30-31 @ DET",
+                "W2 W 24-17 @ BAL",
+                "W3 L 27-35 vs LV",
+                "W4 L 24-45 vs ATL",
+                "W5 L 13-23 vs MIN",
+                "W6 W 34-27 @ NYG",
+                "W7 L 10-16 vs PIT (neutral)",
+                "W9 W 23-22 vs CLE",
+                "W10 L 17-20 vs CAR",
+                "W11 L 13-21 @ CHI",
+                "W12 L 9-19 @ CIN"
+              ],
+              "lastSeason": {
+                "record": "6-11",
+                "pointsFor": 18,
+                "pointsAgainst": 22.5
+              },
+              "rating": {
+                "power": -3.8,
+                "offense": -2.3,
+                "defense": -1,
+                "rank": 26,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Tyler Shough",
+                  "pos": "QB",
+                  "status": "Out"
+                },
+                {
+                  "name": "Asim Richards",
+                  "pos": "OT",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Juwan Johnson",
+                  "pos": "TE",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Quincy Riley",
+                  "pos": "CB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Taliese Fuaga",
+                  "pos": "OT",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": -3.1,
+              "total": 43.3,
+              "homePoints": 20.1,
+              "awayPoints": 23.2,
+              "homeWin": 0.388
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": 6.5,
+              "total": 43.5,
+              "details": "GB -6.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
+            }
           }
         },
         {
@@ -110940,8 +111844,8 @@
           "line": {
             "homeLine": -3.5,
             "total": 45.5,
-            "homeMoneyline": -181,
-            "awayMoneyline": 152,
+            "homeMoneyline": -185,
+            "awayMoneyline": 156,
             "details": "CHI -3.5",
             "provider": "DraftKings",
             "closing": false
@@ -111021,6 +111925,60 @@
               ],
               "first_half": "CHI"
             },
+            "llama-v2": {
+              "away_score": 25,
+              "home_score": 26,
+              "winner": "CHI",
+              "confidence": 0.55,
+              "reason": "CHI slight edge due to home field",
+              "factors": [
+                "CHI strong record",
+                "JAX injury concerns"
+              ],
+              "first_half": "CHI"
+            },
+            "llama-v3": {
+              "away_score": 24,
+              "home_score": 25,
+              "winner": "CHI",
+              "confidence": 0.51,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "CHI strong home edge",
+                "JAX injury concerns"
+              ],
+              "first_half": "CHI"
+            },
+            "llama-v4": {
+              "away_score": 24,
+              "home_score": 25,
+              "winner": "CHI",
+              "confidence": 0.5,
+              "reason": "Toss-up with slight edge to CHI",
+              "factors": [
+                "CHI home edge",
+                "JAX injuries"
+              ],
+              "first_half": "CHI",
+              "spread": "home"
+            },
+            "llama-v5": {
+              "away_score": 25,
+              "home_score": 26,
+              "winner": "CHI",
+              "confidence": 0.5,
+              "reason": "CHI's +4.6 rating and home advantage",
+              "factors": [
+                "CHI's +4.6 rating",
+                "JAX's +6 rating"
+              ],
+              "first_half": "CHI",
+              "spread": "home",
+              "debate": {
+                "home": "CHI is favored by 3.5 points and has a +4.6 rating, indicating a strong overall team performance.",
+                "away": "JAX's +6 rating and strong offense make them competitive, but CHI's +4.6 rating suggests CHI covers -3.5."
+              }
+            },
             "llama": {
               "away_score": 24,
               "home_score": 30,
@@ -111032,6 +111990,44 @@
                 "JAX's inconsistent performance"
               ],
               "first_half": "CHI"
+            },
+            "math-v2": {
+              "away_score": 24.4,
+              "home_score": 24.5,
+              "winner": "CHI",
+              "confidence": 0.5,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 24.4,
+              "home_score": 24.5,
+              "winner": "CHI",
+              "confidence": 0.5,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 24.4,
+              "home_score": 24.5,
+              "winner": "CHI",
+              "confidence": 0.5,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "away"
+            },
+            "math-v5": {
+              "away_score": 24.4,
+              "home_score": 24.5,
+              "winner": "CHI",
+              "confidence": 0.5,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "away"
             },
             "consensus": {
               "away_score": 23.7,
@@ -111050,6 +112046,140 @@
               "home_score": 23,
               "confidence": 0.65,
               "winner": "CHI"
+            }
+          },
+          "v2": {
+            "away": {
+              "abbr": "JAX",
+              "record": "8-3",
+              "pointsFor": 29.5,
+              "pointsAgainst": 17,
+              "results": [
+                "W1 W 34-10 vs CLE",
+                "W2 L 13-20 @ DEN",
+                "W3 W 35-6 vs NE",
+                "W4 W 22-17 @ CIN",
+                "W5 W 19-17 vs PHI (neutral)",
+                "W6 L 31-34 vs HOU (neutral)",
+                "W8 W 42-7 vs IND",
+                "W9 W 33-10 @ BAL",
+                "W10 W 40-23 @ TEN",
+                "W11 L 18-23 @ NYG",
+                "W12 W 37-20 vs TEN"
+              ],
+              "lastSeason": {
+                "record": "13-4",
+                "pointsFor": 27.9,
+                "pointsAgainst": 19.8
+              },
+              "rating": {
+                "power": 6,
+                "offense": 3.8,
+                "defense": 3.2,
+                "rank": 3,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Jarrian Jones",
+                  "pos": "CB",
+                  "status": "Out"
+                },
+                {
+                  "name": "Walker Little",
+                  "pos": "OT",
+                  "status": "Out"
+                },
+                {
+                  "name": "Bhayshul Tuten",
+                  "pos": "RB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Brenton Strange",
+                  "pos": "TE",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Parker Washington",
+                  "pos": "WR",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "CHI",
+              "record": "9-2",
+              "pointsFor": 27.4,
+              "pointsAgainst": 21.1,
+              "results": [
+                "W1 W 59-37 @ CAR",
+                "W2 L 3-9 vs MIN",
+                "W3 W 27-7 vs PHI",
+                "W4 W 23-12 vs NYJ",
+                "W5 L 7-31 @ GB",
+                "W6 W 31-23 @ ATL",
+                "W7 W 30-24 vs NE",
+                "W8 W 34-17 @ SEA",
+                "W9 W 27-24 vs TB",
+                "W11 W 21-13 vs NO",
+                "W12 W 39-35 @ DET"
+              ],
+              "lastSeason": {
+                "record": "11-6",
+                "pointsFor": 25.9,
+                "pointsAgainst": 24.4
+              },
+              "rating": {
+                "power": 4.6,
+                "offense": 2.8,
+                "defense": 0.5,
+                "rank": 5,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Coby Bryant",
+                  "pos": "S",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Hayden Large",
+                  "pos": "TE",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Elijah Hicks",
+                  "pos": "S",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Kyler Gordon",
+                  "pos": "CB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Roschon Johnson",
+                  "pos": "RB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": 0.1,
+              "total": 48.9,
+              "homePoints": 24.5,
+              "awayPoints": 24.4,
+              "homeWin": 0.502
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": -3.5,
+              "total": 45.5,
+              "details": "CHI -3.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
             }
           }
         },
@@ -111148,6 +112278,60 @@
               ],
               "first_half": "TB"
             },
+            "llama-v2": {
+              "away_score": 19,
+              "home_score": 25,
+              "winner": "TB",
+              "confidence": 0.71,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "TB home edge",
+                "LATE strong defense"
+              ],
+              "first_half": "TB"
+            },
+            "llama-v3": {
+              "away_score": 19,
+              "home_score": 25,
+              "winner": "TB",
+              "confidence": 0.71,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "TB strong defense",
+                "LAC weak offense"
+              ],
+              "first_half": "TB"
+            },
+            "llama-v4": {
+              "away_score": 19,
+              "home_score": 25,
+              "winner": "TB",
+              "confidence": 0.71,
+              "reason": "TB's strong defense and LAC's weaknesses",
+              "factors": [
+                "TB favored by MODEL",
+                "LAC's poor form"
+              ],
+              "first_half": "TB",
+              "spread": "home"
+            },
+            "llama-v5": {
+              "away_score": 19,
+              "home_score": 25,
+              "winner": "TB",
+              "confidence": 0.71,
+              "reason": "TB's home advantage and better rating",
+              "factors": [
+                "TB's -1.1 rating",
+                "LAC's -5.7 rating"
+              ],
+              "first_half": "TB",
+              "spread": "home",
+              "debate": {
+                "home": "TB is favored by 7 points and has a -1.1 rating, which is better than LAC's -5.7 rating.",
+                "away": "TB's -1.1 rating is still better than LAC's -5.7, and TB's home advantage supports covering -7 spread."
+              }
+            },
             "llama": {
               "away_score": 17,
               "home_score": 20,
@@ -111159,6 +112343,44 @@
                 "LAC's poor form"
               ],
               "first_half": "TB"
+            },
+            "math-v2": {
+              "away_score": 18.6,
+              "home_score": 24.6,
+              "winner": "TB",
+              "confidence": 0.71,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 18.6,
+              "home_score": 24.6,
+              "winner": "TB",
+              "confidence": 0.71,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 18.6,
+              "home_score": 24.6,
+              "winner": "TB",
+              "confidence": 0.71,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "pass"
+            },
+            "math-v5": {
+              "away_score": 18.6,
+              "home_score": 24.6,
+              "winner": "TB",
+              "confidence": 0.71,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "pass"
             },
             "consensus": {
               "away_score": 15.3,
@@ -111177,6 +112399,140 @@
               "home_score": 23,
               "confidence": 0.65,
               "winner": "TB"
+            }
+          },
+          "v2": {
+            "away": {
+              "abbr": "LAC",
+              "record": "1-10",
+              "pointsFor": 16.2,
+              "pointsAgainst": 27.4,
+              "results": [
+                "W1 L 14-26 vs ARI",
+                "W2 L 14-26 vs LV",
+                "W3 L 16-24 @ BUF",
+                "W4 L 23-30 @ SEA",
+                "W5 L 17-23 vs DEN",
+                "W6 L 6-22 @ KC",
+                "W8 L 9-24 @ LAR",
+                "W9 L 22-44 vs HOU",
+                "W10 W 23-20 @ BAL",
+                "W11 L 24-27 vs NYJ",
+                "W12 L 10-35 vs NE"
+              ],
+              "lastSeason": {
+                "record": "11-6",
+                "pointsFor": 21.6,
+                "pointsAgainst": 20
+              },
+              "rating": {
+                "power": -5.7,
+                "offense": -3.6,
+                "defense": -1.9,
+                "rank": 29,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Akheem Mesidor",
+                  "pos": "LB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Brenen Thompson",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Daiyan Henley",
+                  "pos": "LB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Keaton Mitchell",
+                  "pos": "RB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Tarheeb Still",
+                  "pos": "CB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "TB",
+              "record": "3-8",
+              "pointsFor": 22.1,
+              "pointsAgainst": 22.5,
+              "results": [
+                "W1 L 27-33 @ CIN",
+                "W2 L 19-23 vs CLE",
+                "W3 L 16-23 vs MIN",
+                "W4 L 14-17 vs GB",
+                "W5 W 24-16 @ DAL",
+                "W6 L 19-26 vs PIT",
+                "W7 W 43-13 @ CAR",
+                "W8 W 16-0 vs ATL",
+                "W9 L 24-27 @ CHI",
+                "W11 L 21-31 @ DET",
+                "W12 L 20-38 vs CAR"
+              ],
+              "lastSeason": {
+                "record": "8-9",
+                "pointsFor": 22.4,
+                "pointsAgainst": 24.2
+              },
+              "rating": {
+                "power": -1.1,
+                "offense": -0.6,
+                "defense": 0.5,
+                "rank": 19,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Jalen McMillan",
+                  "pos": "WR",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Josh Hayes",
+                  "pos": "CB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Antoine Winfield Jr.",
+                  "pos": "S",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Kenny Gainwell",
+                  "pos": "RB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "SirVocea Dennis",
+                  "pos": "LB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": 6.1,
+              "total": 43.2,
+              "homePoints": 24.6,
+              "awayPoints": 18.6,
+              "homeWin": 0.709
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": -7,
+              "total": 40.5,
+              "details": "TB -7",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
             }
           }
         },
@@ -111275,6 +112631,60 @@
               ],
               "first_half": "SF"
             },
+            "llama-v2": {
+              "away_score": 29,
+              "home_score": 25,
+              "winner": "SF",
+              "confidence": 0.68,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "SF strong offense",
+                "NYG injury concerns"
+              ],
+              "first_half": "SF"
+            },
+            "llama-v3": {
+              "away_score": 28,
+              "home_score": 23,
+              "winner": "SF",
+              "confidence": 0.68,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "SF strong offense",
+                "NYG solid defense"
+              ],
+              "first_half": "SF"
+            },
+            "llama-v4": {
+              "away_score": 28,
+              "home_score": 23,
+              "winner": "SF",
+              "confidence": 0.68,
+              "reason": "SF's strong offense and NYG's defensive issues",
+              "factors": [
+                "SF favored by MODEL",
+                "NYG injuries"
+              ],
+              "first_half": "SF",
+              "spread": "away"
+            },
+            "llama-v5": {
+              "away_score": 30,
+              "home_score": 25,
+              "winner": "SF",
+              "confidence": 0.68,
+              "reason": "SF's +6.5 rating and strong performance",
+              "factors": [
+                "SF's +6.5 rating",
+                "NYG's -0.1 rating"
+              ],
+              "first_half": "SF",
+              "spread": "away",
+              "debate": {
+                "home": "SF is favored by 6.5 points and has a +6.5 rating, indicating a very strong overall team performance.",
+                "away": "SF's +6.5 rating and strong recent performances indicate they can cover -6.5 spread."
+              }
+            },
             "llama": {
               "away_score": 31,
               "home_score": 24,
@@ -111286,6 +112696,44 @@
                 "NYG's inconsistent defense"
               ],
               "first_half": "SF"
+            },
+            "math-v2": {
+              "away_score": 27,
+              "home_score": 22,
+              "winner": "SF",
+              "confidence": 0.68,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 27,
+              "home_score": 22,
+              "winner": "SF",
+              "confidence": 0.68,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 27,
+              "home_score": 22,
+              "winner": "SF",
+              "confidence": 0.68,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
+            },
+            "math-v5": {
+              "away_score": 27,
+              "home_score": 22,
+              "winner": "SF",
+              "confidence": 0.68,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
             },
             "consensus": {
               "away_score": 28.7,
@@ -111305,6 +112753,140 @@
               "confidence": 0.65,
               "winner": "SF"
             }
+          },
+          "v2": {
+            "away": {
+              "abbr": "SF",
+              "record": "10-1",
+              "pointsFor": 30.5,
+              "pointsAgainst": 20.3,
+              "results": [
+                "W1 W 27-7 vs LAR (neutral)",
+                "W2 W 35-13 vs MIA",
+                "W3 W 36-30 vs ARI",
+                "W4 W 24-14 vs DEN",
+                "W5 W 32-29 @ SEA",
+                "W6 W 23-17 vs WSH",
+                "W7 L 20-29 @ ATL",
+                "W9 W 38-17 vs LV",
+                "W10 W 46-40 @ DAL",
+                "W11 W 35-10 vs MIN (neutral)",
+                "W12 W 20-17 vs SEA"
+              ],
+              "lastSeason": {
+                "record": "12-5",
+                "pointsFor": 25.7,
+                "pointsAgainst": 21.8
+              },
+              "rating": {
+                "power": 6.5,
+                "offense": 4.6,
+                "defense": 1.3,
+                "rank": 2,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Brock Purdy",
+                  "pos": "QB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Dominick Puni",
+                  "pos": "G",
+                  "status": "Doubtful"
+                },
+                {
+                  "name": "Deebo Samuel Sr.",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Jordan Watkins",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Renardo Green",
+                  "pos": "CB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "NYG",
+              "record": "7-3-1",
+              "pointsFor": 23.6,
+              "pointsAgainst": 22.2,
+              "results": [
+                "W1 W 28-20 vs DAL",
+                "W2 L 6-28 @ LAR",
+                "W3 W 12-7 vs TEN",
+                "W4 W 36-24 vs ARI",
+                "W5 T 27-27 @ WSH",
+                "W6 L 27-34 vs NO",
+                "W7 W 27-21 @ HOU",
+                "W9 W 19-11 @ PHI",
+                "W10 L 21-24 vs WSH",
+                "W11 W 23-18 vs JAX",
+                "W12 W 34-30 @ IND"
+              ],
+              "lastSeason": {
+                "record": "4-13",
+                "pointsFor": 22.4,
+                "pointsAgainst": 25.8
+              },
+              "rating": {
+                "power": -0.1,
+                "offense": -0.4,
+                "defense": -0.1,
+                "rank": 16,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Jameis Winston",
+                  "pos": "QB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Dru Phillips",
+                  "pos": "CB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Elijah Campbell",
+                  "pos": "S",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Francis Mauigoa",
+                  "pos": "OT",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Shelby Harris",
+                  "pos": "DT",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": -5.1,
+              "total": 49,
+              "homePoints": 22,
+              "awayPoints": 27,
+              "homeWin": 0.322
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": 6.5,
+              "total": 45.5,
+              "details": "SF -6.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
+            }
           }
         },
         {
@@ -111320,9 +112902,9 @@
           "homeHalf": null,
           "line": {
             "homeLine": 4.5,
-            "total": 45.5,
-            "homeMoneyline": 184,
-            "awayMoneyline": -222,
+            "total": 44.5,
+            "homeMoneyline": 187,
+            "awayMoneyline": -224,
             "details": "WSH -4.5",
             "provider": "DraftKings",
             "closing": false
@@ -111402,6 +112984,60 @@
               ],
               "first_half": "WSH"
             },
+            "llama-v2": {
+              "away_score": 24,
+              "home_score": 19,
+              "winner": "WSH",
+              "confidence": 0.67,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "WSH solid offense",
+                "TEN poor defense"
+              ],
+              "first_half": "WSH"
+            },
+            "llama-v3": {
+              "away_score": 27,
+              "home_score": 22,
+              "winner": "WSH",
+              "confidence": 0.67,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "WSH solid offense",
+                "TEN weak defense"
+              ],
+              "first_half": "WSH"
+            },
+            "llama-v4": {
+              "away_score": 27,
+              "home_score": 22,
+              "winner": "WSH",
+              "confidence": 0.67,
+              "reason": "WSH's recent form and TEN's struggles",
+              "factors": [
+                "WSH favored by MODEL",
+                "TEN's poor record"
+              ],
+              "first_half": "WSH",
+              "spread": "away"
+            },
+            "llama-v5": {
+              "away_score": 27,
+              "home_score": 22,
+              "winner": "WSH",
+              "confidence": 0.67,
+              "reason": "WSH's -1.2 rating better than TEN's -7.6",
+              "factors": [
+                "WSH's -1.2 rating",
+                "TEN's -7.6 rating"
+              ],
+              "first_half": "WSH",
+              "spread": "away",
+              "debate": {
+                "home": "WSH is favored by 4.5 points and has a -1.2 rating, which is better than TEN's -7.6 rating.",
+                "away": "WSH's -1.2 rating is better than TEN's -7.6, and WSH's recent wins support covering -4.5 spread."
+              }
+            },
             "llama": {
               "away_score": 24,
               "home_score": 17,
@@ -111413,6 +113049,44 @@
                 "TEN's poor record"
               ],
               "first_half": "WSH"
+            },
+            "math-v2": {
+              "away_score": 26.2,
+              "home_score": 21.2,
+              "winner": "WSH",
+              "confidence": 0.67,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 26.2,
+              "home_score": 21.2,
+              "winner": "WSH",
+              "confidence": 0.67,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 26.2,
+              "home_score": 21.2,
+              "winner": "WSH",
+              "confidence": 0.67,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "pass"
+            },
+            "math-v5": {
+              "away_score": 26.2,
+              "home_score": 21.2,
+              "winner": "WSH",
+              "confidence": 0.67,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "pass"
             },
             "consensus": {
               "away_score": 26.7,
@@ -111432,6 +113106,140 @@
               "confidence": 0.65,
               "winner": "WSH"
             }
+          },
+          "v2": {
+            "away": {
+              "abbr": "WSH",
+              "record": "5-5-1",
+              "pointsFor": 22.3,
+              "pointsAgainst": 23.6,
+              "results": [
+                "W1 L 22-24 @ PHI",
+                "W2 L 20-37 @ DAL",
+                "W3 W 33-31 vs SEA",
+                "W4 L 13-30 vs IND (neutral)",
+                "W5 T 27-27 vs NYG",
+                "W6 L 17-23 @ SF",
+                "W8 W 27-10 vs PHI",
+                "W9 L 13-20 vs LAR",
+                "W10 W 24-21 @ NYG",
+                "W11 W 22-20 vs CIN",
+                "W12 W 27-17 @ ARI"
+              ],
+              "lastSeason": {
+                "record": "5-12",
+                "pointsFor": 20.9,
+                "pointsAgainst": 26.5
+              },
+              "rating": {
+                "power": -1.2,
+                "offense": -0.7,
+                "defense": -0.7,
+                "rank": 20,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Dyami Brown",
+                  "pos": "WR",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Antonio Williams",
+                  "pos": "WR",
+                  "status": "Doubtful"
+                },
+                {
+                  "name": "Amik Robertson",
+                  "pos": "CB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Luke McCaffrey",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Treylon Burks",
+                  "pos": "WR",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "TEN",
+              "record": "1-10",
+              "pointsFor": 19.7,
+              "pointsAgainst": 29.7,
+              "results": [
+                "W1 L 10-23 vs NYJ",
+                "W2 L 20-24 vs PHI",
+                "W3 L 7-12 @ NYG",
+                "W4 L 18-24 @ BAL",
+                "W5 L 3-26 vs HOU",
+                "W6 W 26-20 @ IND",
+                "W7 L 24-27 vs CLE",
+                "W8 L 36-43 @ CIN",
+                "W10 L 23-40 vs JAX",
+                "W11 L 30-51 @ DAL",
+                "W12 L 20-37 @ JAX"
+              ],
+              "lastSeason": {
+                "record": "3-14",
+                "pointsFor": 16.7,
+                "pointsAgainst": 28.1
+              },
+              "rating": {
+                "power": -7.6,
+                "offense": -2.7,
+                "defense": -4.1,
+                "rank": 32,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Fernando Carmona",
+                  "pos": "G",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Alontae Taylor",
+                  "pos": "CB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Chandler Zavala",
+                  "pos": "G",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Cor'Dale Flott",
+                  "pos": "CB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Terrell Burgess",
+                  "pos": "S",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": -4.9,
+              "total": 47.4,
+              "homePoints": 21.2,
+              "awayPoints": 26.2,
+              "homeWin": 0.327
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": 4.5,
+              "total": 44.5,
+              "details": "WSH -4.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
+            }
           }
         },
         {
@@ -111448,8 +113256,8 @@
           "line": {
             "homeLine": -16.5,
             "total": 36.5,
-            "homeMoneyline": -2500,
-            "awayMoneyline": 1160,
+            "homeMoneyline": -1520,
+            "awayMoneyline": 870,
             "details": "DEN -16.5",
             "provider": "DraftKings",
             "closing": false
@@ -111529,6 +113337,60 @@
               ],
               "first_half": "DEN"
             },
+            "llama-v2": {
+              "away_score": 16,
+              "home_score": 22,
+              "winner": "DEN",
+              "confidence": 0.83,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "DEN strong defense",
+                "MIA poor offense"
+              ],
+              "first_half": "DEN"
+            },
+            "llama-v3": {
+              "away_score": 15,
+              "home_score": 26,
+              "winner": "DEN",
+              "confidence": 0.83,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "DEN strong defense",
+                "MIA weak offense"
+              ],
+              "first_half": "DEN"
+            },
+            "llama-v4": {
+              "away_score": 16,
+              "home_score": 26,
+              "winner": "DEN",
+              "confidence": 0.83,
+              "reason": "DEN's strong defense and MIA's weaknesses",
+              "factors": [
+                "DEN favored by MODEL",
+                "MIA's poor offense"
+              ],
+              "first_half": "DEN",
+              "spread": "home"
+            },
+            "llama-v5": {
+              "away_score": 15,
+              "home_score": 28,
+              "winner": "DEN",
+              "confidence": 0.83,
+              "reason": "DEN's +3 rating and strong defense",
+              "factors": [
+                "DEN's +3 rating",
+                "MIA's -6.1 rating"
+              ],
+              "first_half": "DEN",
+              "spread": "home",
+              "debate": {
+                "home": "DEN is favored by 16.5 points and has a +3 rating, indicating a strong overall team performance.",
+                "away": "DEN's +3 rating and strong defense suggest they can cover -16.5 spread against struggling MIA."
+              }
+            },
             "llama": {
               "away_score": 13,
               "home_score": 20,
@@ -111540,6 +113402,44 @@
                 "MIA's poor form"
               ],
               "first_half": "DEN"
+            },
+            "math-v2": {
+              "away_score": 14.9,
+              "home_score": 25.6,
+              "winner": "DEN",
+              "confidence": 0.83,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 14.9,
+              "home_score": 25.6,
+              "winner": "DEN",
+              "confidence": 0.83,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 14.9,
+              "home_score": 25.6,
+              "winner": "DEN",
+              "confidence": 0.83,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "away"
+            },
+            "math-v5": {
+              "away_score": 14.9,
+              "home_score": 25.6,
+              "winner": "DEN",
+              "confidence": 0.83,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "away"
             },
             "consensus": {
               "away_score": 12,
@@ -111558,6 +113458,140 @@
               "home_score": 23,
               "confidence": 0.65,
               "winner": "DEN"
+            }
+          },
+          "v2": {
+            "away": {
+              "abbr": "MIA",
+              "record": "1-10",
+              "pointsFor": 15.4,
+              "pointsAgainst": 24.8,
+              "results": [
+                "W1 L 13-27 @ LV",
+                "W2 L 13-35 @ SF",
+                "W3 L 10-24 vs KC",
+                "W4 L 10-15 @ MIN",
+                "W5 L 24-31 vs CIN",
+                "W7 W 28-25 @ NYJ",
+                "W8 L 19-24 vs NE",
+                "W9 L 9-19 vs DET",
+                "W10 L 22-24 @ IND",
+                "W11 L 9-26 @ BUF",
+                "W12 L 12-23 vs NYJ"
+              ],
+              "lastSeason": {
+                "record": "7-10",
+                "pointsFor": 20.4,
+                "pointsAgainst": 24.9
+              },
+              "rating": {
+                "power": -6.1,
+                "offense": -4.5,
+                "defense": -0.7,
+                "rank": 30,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Malik Washington",
+                  "pos": "WR",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Ronnie Harrison Jr.",
+                  "pos": "LB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Bradley Pinion",
+                  "pos": "P",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Jared Wayne",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "JuJu Brents",
+                  "pos": "CB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "DEN",
+              "record": "8-3",
+              "pointsFor": 21.9,
+              "pointsAgainst": 21.5,
+              "results": [
+                "W1 L 10-31 @ KC",
+                "W2 W 20-13 vs JAX",
+                "W3 W 30-26 vs LAR",
+                "W4 L 14-24 @ SF",
+                "W5 W 23-17 @ LAC",
+                "W6 W 17-14 vs SEA",
+                "W7 W 30-16 @ ARI",
+                "W8 W 28-24 vs KC",
+                "W9 W 26-21 @ CAR",
+                "W11 W 38-24 vs LV",
+                "W12 L 5-27 @ PIT"
+              ],
+              "lastSeason": {
+                "record": "14-3",
+                "pointsFor": 23.6,
+                "pointsAgainst": 18.3
+              },
+              "rating": {
+                "power": 3,
+                "offense": 0,
+                "defense": 1.7,
+                "rank": 11,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Caleb Lohner",
+                  "pos": "TE",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Eyioma Uwazurike",
+                  "pos": "DE",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Jonah Elliss",
+                  "pos": "LB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Sai'vion Jones",
+                  "pos": "DE",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Taylor Rapp",
+                  "pos": "S",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": 10.6,
+              "total": 40.5,
+              "homePoints": 25.6,
+              "awayPoints": 14.9,
+              "homeWin": 0.833
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": -16.5,
+              "total": 36.5,
+              "details": "DEN -16.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
             }
           }
         },
@@ -111657,6 +113691,60 @@
               ],
               "first_half": "PHI"
             },
+            "llama-v2": {
+              "away_score": 23,
+              "home_score": 20,
+              "winner": "PHI",
+              "confidence": 0.57,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "PHI slight edge",
+                "ARI injuries"
+              ],
+              "first_half": "PHI"
+            },
+            "llama-v3": {
+              "away_score": 23,
+              "home_score": 21,
+              "winner": "PHI",
+              "confidence": 0.57,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "PHI solid offense",
+                "ARI weak defense"
+              ],
+              "first_half": "PHI"
+            },
+            "llama-v4": {
+              "away_score": 23,
+              "home_score": 21,
+              "winner": "PHI",
+              "confidence": 0.57,
+              "reason": "PHI's edge in MODEL and ARI's injuries",
+              "factors": [
+                "PHI favored by MODEL",
+                "ARI injuries"
+              ],
+              "first_half": "PHI",
+              "spread": "away"
+            },
+            "llama-v5": {
+              "away_score": 24,
+              "home_score": 21,
+              "winner": "PHI",
+              "confidence": 0.57,
+              "reason": "PHI's -3 rating better than ARI's -6.3",
+              "factors": [
+                "PHI's -3 rating",
+                "ARI's -6.3 rating"
+              ],
+              "first_half": "PHI",
+              "spread": "away",
+              "debate": {
+                "home": "PHI is favored by 4.5 points and has a -3 rating, which is better than ARI's -6.3 rating.",
+                "away": "PHI's -3 rating is better than ARI's -6.3, and PHI's recent wins support covering -4.5 spread."
+              }
+            },
             "llama": {
               "away_score": 24,
               "home_score": 17,
@@ -111668,6 +113756,44 @@
                 "ARI's home struggles"
               ],
               "first_half": "PHI"
+            },
+            "math-v2": {
+              "away_score": 22.6,
+              "home_score": 20.8,
+              "winner": "PHI",
+              "confidence": 0.57,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 22.6,
+              "home_score": 20.8,
+              "winner": "PHI",
+              "confidence": 0.57,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 22.6,
+              "home_score": 20.8,
+              "winner": "PHI",
+              "confidence": 0.57,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
+            },
+            "math-v5": {
+              "away_score": 22.6,
+              "home_score": 20.8,
+              "winner": "PHI",
+              "confidence": 0.57,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
             },
             "consensus": {
               "away_score": 24.7,
@@ -111687,6 +113813,141 @@
               "confidence": 0.65,
               "winner": "PHI"
             }
+          },
+          "v2": {
+            "away": {
+              "abbr": "PHI",
+              "record": "4-7",
+              "pointsFor": 18.7,
+              "pointsAgainst": 25,
+              "results": [
+                "W1 W 24-22 vs WSH",
+                "W2 W 24-20 @ TEN",
+                "W3 L 7-27 @ CHI",
+                "W4 L 20-24 vs LAR",
+                "W5 L 17-19 vs JAX (neutral)",
+                "W6 L 14-25 vs CAR",
+                "W7 L 21-38 vs DAL",
+                "W8 L 10-27 @ WSH",
+                "W9 L 11-19 vs NYG",
+                "W11 W 19-16 vs PIT",
+                "W12 W 39-38 @ DAL"
+              ],
+              "lastSeason": {
+                "record": "11-6",
+                "pointsFor": 22.3,
+                "pointsAgainst": 19.1
+              },
+              "rating": {
+                "power": -3,
+                "offense": -2.9,
+                "defense": 0.2,
+                "rank": 23,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Arnold Ebiketie",
+                  "pos": "LB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Dallas Goedert",
+                  "pos": "TE",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "DeVonta Smith",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Gabe Hall",
+                  "pos": "DT",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Jonathan Jones",
+                  "pos": "CB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "ARI",
+              "record": "3-9",
+              "pointsFor": 17.3,
+              "pointsAgainst": 29.2,
+              "results": [
+                "W1 W 26-14 @ LAC",
+                "W2 L 7-31 vs SEA",
+                "W3 L 30-36 @ SF",
+                "W4 L 24-36 @ NYG",
+                "W5 L 21-45 vs DET",
+                "W6 W 18-16 @ LAR",
+                "W7 L 16-30 vs DEN",
+                "W8 W 33-30 @ DAL",
+                "W9 L 3-17 @ SEA",
+                "W10 L 6-34 vs LAR",
+                "W11 L 7-34 @ KC",
+                "W12 L 17-27 vs WSH"
+              ],
+              "lastSeason": {
+                "record": "3-14",
+                "pointsFor": 20.9,
+                "pointsAgainst": 28.7
+              },
+              "rating": {
+                "power": -6.3,
+                "offense": -2.8,
+                "defense": -3.4,
+                "rank": 31,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Cody Simon",
+                  "pos": "LB",
+                  "status": "Out"
+                },
+                {
+                  "name": "Bam Knight",
+                  "pos": "RB",
+                  "status": "Doubtful"
+                },
+                {
+                  "name": "Harrison Wallace III",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Jon Gaines II",
+                  "pos": "G",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Zaven Collins",
+                  "pos": "LB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": -1.8,
+              "total": 43.5,
+              "homePoints": 20.8,
+              "awayPoints": 22.6,
+              "homeWin": 0.434
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": 4.5,
+              "total": 38.5,
+              "details": "PHI -4.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
+            }
           }
         },
         {
@@ -111703,8 +113964,8 @@
           "line": {
             "homeLine": 9.5,
             "total": 42.5,
-            "homeMoneyline": 373,
-            "awayMoneyline": -484,
+            "homeMoneyline": 428,
+            "awayMoneyline": -573,
             "details": "BUF -9.5",
             "provider": "DraftKings",
             "closing": false
@@ -111784,6 +114045,60 @@
               ],
               "first_half": "BUF"
             },
+            "llama-v2": {
+              "away_score": 28,
+              "home_score": 24,
+              "winner": "BUF",
+              "confidence": 0.64,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "BUF strong offense",
+                "NE quarterback injury"
+              ],
+              "first_half": "BUF"
+            },
+            "llama-v3": {
+              "away_score": 27,
+              "home_score": 23,
+              "winner": "BUF",
+              "confidence": 0.64,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "BUF strong offense",
+                "NE injury concerns"
+              ],
+              "first_half": "BUF"
+            },
+            "llama-v4": {
+              "away_score": 27,
+              "home_score": 23,
+              "winner": "BUF",
+              "confidence": 0.64,
+              "reason": "BUF's strong performance and NE's QB out",
+              "factors": [
+                "BUF favored by MODEL",
+                "NE's QB injury"
+              ],
+              "first_half": "BUF",
+              "spread": "away"
+            },
+            "llama-v5": {
+              "away_score": 30,
+              "home_score": 24,
+              "winner": "BUF",
+              "confidence": 0.64,
+              "reason": "BUF's +7.1 rating and consistent wins",
+              "factors": [
+                "BUF's +7.1 rating",
+                "NE's +1.6 rating"
+              ],
+              "first_half": "BUF",
+              "spread": "away",
+              "debate": {
+                "home": "BUF is favored by 9.5 points and has a +7.1 rating, indicating a very strong overall team performance.",
+                "away": "BUF's +7.1 rating and consistent wins indicate they can cover -9.5 spread."
+              }
+            },
             "llama": {
               "away_score": 34,
               "home_score": 20,
@@ -111795,6 +114110,44 @@
                 "NE's inconsistent defense"
               ],
               "first_half": "BUF"
+            },
+            "math-v2": {
+              "away_score": 26.7,
+              "home_score": 22.6,
+              "winner": "BUF",
+              "confidence": 0.64,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 26.7,
+              "home_score": 22.6,
+              "winner": "BUF",
+              "confidence": 0.64,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 26.7,
+              "home_score": 22.6,
+              "winner": "BUF",
+              "confidence": 0.64,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
+            },
+            "math-v5": {
+              "away_score": 26.7,
+              "home_score": 22.6,
+              "winner": "BUF",
+              "confidence": 0.64,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
             },
             "consensus": {
               "away_score": 30.3,
@@ -111813,6 +114166,140 @@
               "home_score": 20,
               "confidence": 0.65,
               "winner": "BUF"
+            }
+          },
+          "v2": {
+            "away": {
+              "abbr": "BUF",
+              "record": "10-1",
+              "pointsFor": 29.6,
+              "pointsAgainst": 19.8,
+              "results": [
+                "W1 W 36-31 @ HOU",
+                "W2 W 41-31 vs DET",
+                "W3 W 24-16 vs LAC",
+                "W4 L 26-29 vs NE",
+                "W5 W 37-34 @ LAR",
+                "W6 W 33-30 @ LV",
+                "W8 W 36-10 vs BAL",
+                "W9 W 23-6 @ MIN",
+                "W10 W 31-12 @ NYJ",
+                "W11 W 26-9 vs MIA",
+                "W12 W 13-10 vs KC"
+              ],
+              "lastSeason": {
+                "record": "12-5",
+                "pointsFor": 28.3,
+                "pointsAgainst": 21.5
+              },
+              "rating": {
+                "power": 7.1,
+                "offense": 4.6,
+                "defense": 1.5,
+                "rank": 1,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Dorian Strong",
+                  "pos": "CB",
+                  "status": "Out"
+                },
+                {
+                  "name": "Ar'maj Reed-Adams",
+                  "pos": "G",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Joshua Palmer",
+                  "pos": "WR",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Zane Durant",
+                  "pos": "DT",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Christian Benford",
+                  "pos": "CB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "NE",
+              "record": "6-5",
+              "pointsFor": 23.3,
+              "pointsAgainst": 22.9,
+              "results": [
+                "W1 L 10-13 @ SEA",
+                "W2 W 20-3 vs PIT",
+                "W3 L 6-35 @ JAX",
+                "W4 W 29-26 @ BUF",
+                "W5 W 45-17 vs LV",
+                "W6 W 26-19 vs NYJ",
+                "W7 L 24-30 @ CHI",
+                "W8 W 24-19 @ MIA",
+                "W9 L 27-45 vs GB",
+                "W10 L 10-35 vs DET (neutral)",
+                "W12 W 35-10 @ LAC"
+              ],
+              "lastSeason": {
+                "record": "14-3",
+                "pointsFor": 28.8,
+                "pointsAgainst": 18.8
+              },
+              "rating": {
+                "power": 1.6,
+                "offense": 0.9,
+                "defense": 0.6,
+                "rank": 14,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Drake Maye",
+                  "pos": "QB",
+                  "status": "Out"
+                },
+                {
+                  "name": "A.J. Brown",
+                  "pos": "WR",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Carlton Davis III",
+                  "pos": "CB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Mack Hollins",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Walter Rouse",
+                  "pos": "OL",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": -4,
+              "total": 49.3,
+              "homePoints": 22.6,
+              "awayPoints": 26.7,
+              "homeWin": 0.357
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": 9.5,
+              "total": 42.5,
+              "details": "BUF -9.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
             }
           }
         },
@@ -111911,6 +114398,60 @@
               ],
               "first_half": "MIN"
             },
+            "llama-v2": {
+              "away_score": 21,
+              "home_score": 26,
+              "winner": "MIN",
+              "confidence": 0.69,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "MIN strong defense",
+                "CAR injuries"
+              ],
+              "first_half": "MIN"
+            },
+            "llama-v3": {
+              "away_score": 19,
+              "home_score": 24,
+              "winner": "MIN",
+              "confidence": 0.69,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "MIN strong defense",
+                "CAR injury concerns"
+              ],
+              "first_half": "MIN"
+            },
+            "llama-v4": {
+              "away_score": 19,
+              "home_score": 24,
+              "winner": "MIN",
+              "confidence": 0.69,
+              "reason": "MIN's strong defense and CAR's injuries",
+              "factors": [
+                "MIN favored by MODEL",
+                "CAR injuries"
+              ],
+              "first_half": "MIN",
+              "spread": "home"
+            },
+            "llama-v5": {
+              "away_score": 20,
+              "home_score": 24,
+              "winner": "MIN",
+              "confidence": 0.69,
+              "reason": "MIN's +3.2 rating and strong defense",
+              "factors": [
+                "MIN's +3.2 rating",
+                "CAR's -0.6 rating"
+              ],
+              "first_half": "MIN",
+              "spread": "home",
+              "debate": {
+                "home": "MIN is favored by 6.5 points and has a +3.2 rating, indicating a strong overall team performance.",
+                "away": "MIN's +3.2 rating and strong defense support covering -6.5 spread against CAR."
+              }
+            },
             "llama": {
               "away_score": 27,
               "home_score": 24,
@@ -111922,6 +114463,44 @@
                 "MIN's inconsistent performance"
               ],
               "first_half": "CAR"
+            },
+            "math-v2": {
+              "away_score": 18.5,
+              "home_score": 23.8,
+              "winner": "MIN",
+              "confidence": 0.69,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 18.5,
+              "home_score": 23.8,
+              "winner": "MIN",
+              "confidence": 0.69,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 18.5,
+              "home_score": 23.8,
+              "winner": "MIN",
+              "confidence": 0.69,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "away"
+            },
+            "math-v5": {
+              "away_score": 18.5,
+              "home_score": 23.8,
+              "winner": "MIN",
+              "confidence": 0.69,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "away"
             },
             "consensus": {
               "away_score": 20.3,
@@ -111940,6 +114519,140 @@
               "home_score": 23,
               "confidence": 0.65,
               "winner": "MIN"
+            }
+          },
+          "v2": {
+            "away": {
+              "abbr": "CAR",
+              "record": "6-5",
+              "pointsFor": 26.5,
+              "pointsAgainst": 26.3,
+              "results": [
+                "W1 L 37-59 vs CHI",
+                "W2 W 34-3 @ ATL",
+                "W3 L 18-21 @ CLE",
+                "W4 W 32-26 vs DET",
+                "W6 W 25-14 @ PHI",
+                "W7 L 13-43 vs TB",
+                "W8 L 19-27 @ GB",
+                "W9 L 21-26 vs DEN",
+                "W10 W 20-17 @ NO",
+                "W11 W 35-33 vs BAL",
+                "W12 W 38-20 @ TB"
+              ],
+              "lastSeason": {
+                "record": "8-9",
+                "pointsFor": 18.3,
+                "pointsAgainst": 22.4
+              },
+              "rating": {
+                "power": -0.6,
+                "offense": 1.3,
+                "defense": -2.1,
+                "rank": 17,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Brady Christensen",
+                  "pos": "G",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Jaycee Horn",
+                  "pos": "CB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Jonathon Brooks",
+                  "pos": "RB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Bobby Okereke",
+                  "pos": "LB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Patrick Jones II",
+                  "pos": "LB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "MIN",
+              "record": "8-3",
+              "pointsFor": 19.5,
+              "pointsAgainst": 15.9,
+              "results": [
+                "W1 W 39-22 vs GB",
+                "W2 W 9-3 @ CHI",
+                "W3 W 23-16 @ TB",
+                "W4 W 15-10 vs MIA",
+                "W5 W 23-13 @ NO",
+                "W7 W 16-10 vs IND",
+                "W8 L 15-19 @ DET",
+                "W9 L 6-23 vs BUF",
+                "W10 W 30-10 @ GB",
+                "W11 L 10-35 vs SF (neutral)",
+                "W12 W 28-14 vs ATL"
+              ],
+              "lastSeason": {
+                "record": "9-8",
+                "pointsFor": 20.2,
+                "pointsAgainst": 19.6
+              },
+              "rating": {
+                "power": 3.2,
+                "offense": -2.3,
+                "defense": 4.8,
+                "rank": 10,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Bo Richter",
+                  "pos": "LB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Blake Cashman",
+                  "pos": "LB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Christian Darrisaw",
+                  "pos": "OT",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Isaiah Rodgers",
+                  "pos": "CB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Jordan Addison",
+                  "pos": "WR",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": 5.3,
+              "total": 42.3,
+              "homePoints": 23.8,
+              "awayPoints": 18.5,
+              "homeWin": 0.685
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": -6.5,
+              "total": 43.5,
+              "details": "MIN -6.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
             }
           }
         },
@@ -112038,6 +114751,60 @@
               ],
               "first_half": "PIT"
             },
+            "llama-v2": {
+              "away_score": 21,
+              "home_score": 23,
+              "winner": "PIT",
+              "confidence": 0.56,
+              "reason": "PIT slight edge due to home field",
+              "factors": [
+                "PIT solid defense",
+                "HOU injury concerns"
+              ],
+              "first_half": "PIT"
+            },
+            "llama-v3": {
+              "away_score": 21,
+              "home_score": 23,
+              "winner": "PIT",
+              "confidence": 0.56,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "PIT solid defense",
+                "HOU injury concerns"
+              ],
+              "first_half": "PIT"
+            },
+            "llama-v4": {
+              "away_score": 21,
+              "home_score": 23,
+              "winner": "PIT",
+              "confidence": 0.56,
+              "reason": "PIT's defensive edge and HOU's injuries",
+              "factors": [
+                "PIT favored by MODEL",
+                "HOU injuries"
+              ],
+              "first_half": "PIT",
+              "spread": "home"
+            },
+            "llama-v5": {
+              "away_score": 22,
+              "home_score": 23,
+              "winner": "PIT",
+              "confidence": 0.56,
+              "reason": "PIT's stronger defense with +2.1 rating",
+              "factors": [
+                "PIT's +2.2 rating",
+                "HOU's +2 rating"
+              ],
+              "first_half": "PIT",
+              "spread": "home",
+              "debate": {
+                "home": "PIT covers as HOU is favored by 2.5 points but PIT has a stronger defense with a +2.1 rating.",
+                "away": "HOU's +2 rating and recent wins make them competitive, supporting covering -2.5 spread."
+              }
+            },
             "llama": {
               "away_score": 23,
               "home_score": 26,
@@ -112049,6 +114816,44 @@
                 "HOU's inconsistent form"
               ],
               "first_half": "PIT"
+            },
+            "math-v2": {
+              "away_score": 20.6,
+              "home_score": 22.3,
+              "winner": "PIT",
+              "confidence": 0.56,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 20.6,
+              "home_score": 22.3,
+              "winner": "PIT",
+              "confidence": 0.56,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 20.6,
+              "home_score": 22.3,
+              "winner": "PIT",
+              "confidence": 0.56,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
+            },
+            "math-v5": {
+              "away_score": 20.6,
+              "home_score": 22.3,
+              "winner": "PIT",
+              "confidence": 0.56,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "home"
             },
             "consensus": {
               "away_score": 19.7,
@@ -112068,6 +114873,140 @@
               "confidence": 0.65,
               "winner": "HOU"
             }
+          },
+          "v2": {
+            "away": {
+              "abbr": "HOU",
+              "record": "5-6",
+              "pointsFor": 25.9,
+              "pointsAgainst": 22.3,
+              "results": [
+                "W1 L 31-36 vs BUF",
+                "W2 L 6-20 vs CIN",
+                "W3 L 17-19 @ IND",
+                "W4 L 30-34 vs DAL",
+                "W5 W 26-3 @ TEN",
+                "W6 W 34-31 vs JAX (neutral)",
+                "W7 L 21-27 vs NYG",
+                "W9 W 44-22 @ LAC",
+                "W10 L 24-27 @ CLE",
+                "W11 W 26-3 vs IND",
+                "W12 W 26-23 vs BAL"
+              ],
+              "lastSeason": {
+                "record": "12-5",
+                "pointsFor": 23.8,
+                "pointsAgainst": 17.4
+              },
+              "rating": {
+                "power": 2,
+                "offense": 1,
+                "defense": 1.4,
+                "rank": 13,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Azeez Al-Shaair",
+                  "pos": "LB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Brevin Jordan",
+                  "pos": "TE",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Danielle Hunter",
+                  "pos": "DE",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Kayshon Boutte",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Keylan Rutledge",
+                  "pos": "G",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "PIT",
+              "record": "7-4",
+              "pointsFor": 21.9,
+              "pointsAgainst": 18.7,
+              "results": [
+                "W1 W 20-13 vs ATL",
+                "W2 L 3-20 @ NE",
+                "W3 W 30-27 vs CIN",
+                "W4 L 24-27 @ CLE",
+                "W5 W 34-22 vs IND",
+                "W6 W 26-19 @ TB",
+                "W7 W 16-10 vs NO (neutral)",
+                "W8 W 27-6 vs CLE",
+                "W10 L 18-38 @ CIN",
+                "W11 L 16-19 @ PHI",
+                "W12 W 27-5 vs DEN"
+              ],
+              "lastSeason": {
+                "record": "10-7",
+                "pointsFor": 23.4,
+                "pointsAgainst": 22.8
+              },
+              "rating": {
+                "power": 2.2,
+                "offense": -0.6,
+                "defense": 2.1,
+                "rank": 12,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Derrick Harmon",
+                  "pos": "DT",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Alex Highsmith",
+                  "pos": "LB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Brandin Echols",
+                  "pos": "CB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Cole Holcomb",
+                  "pos": "LB",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Jack Sawyer",
+                  "pos": "LB",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": 1.7,
+              "total": 42.9,
+              "homePoints": 22.3,
+              "awayPoints": 20.6,
+              "homeWin": 0.563
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": 2.5,
+              "total": 39.5,
+              "details": "HOU -2.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
+            }
           }
         },
         {
@@ -112084,8 +115023,8 @@
           "line": {
             "homeLine": -6.5,
             "total": 51.5,
-            "homeMoneyline": -299,
-            "awayMoneyline": 243,
+            "homeMoneyline": -300,
+            "awayMoneyline": 244,
             "details": "SEA -6.5",
             "provider": "DraftKings",
             "closing": false
@@ -112166,6 +115105,60 @@
               ],
               "first_half": "SEA"
             },
+            "llama-v2": {
+              "away_score": 24,
+              "home_score": 30,
+              "winner": "SEA",
+              "confidence": 0.72,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "SEA strong defense",
+                "DAL injuries"
+              ],
+              "first_half": "SEA"
+            },
+            "llama-v3": {
+              "away_score": 23,
+              "home_score": 30,
+              "winner": "SEA",
+              "confidence": 0.72,
+              "reason": "agree with MODEL line",
+              "factors": [
+                "SEA strong defense",
+                "DAL injury concerns"
+              ],
+              "first_half": "SEA"
+            },
+            "llama-v4": {
+              "away_score": 23,
+              "home_score": 30,
+              "winner": "SEA",
+              "confidence": 0.72,
+              "reason": "SEA's strong defense and DAL's offensive struggles",
+              "factors": [
+                "SEA favored by MODEL",
+                "DAL injuries"
+              ],
+              "first_half": "SEA",
+              "spread": "home"
+            },
+            "llama-v5": {
+              "away_score": 24,
+              "home_score": 30,
+              "winner": "SEA",
+              "confidence": 0.72,
+              "reason": "SEA's +4 rating and strong defense",
+              "factors": [
+                "SEA's +4 rating",
+                "DAL's -1 rating"
+              ],
+              "first_half": "SEA",
+              "spread": "home",
+              "debate": {
+                "home": "SEA is favored by 6.5 points and has a +4 rating, indicating a strong overall team performance.",
+                "away": "SEA's +4 rating and strong defense suggest they can cover -6.5 spread against DAL."
+              }
+            },
             "llama": {
               "away_score": 30,
               "home_score": 24,
@@ -112177,6 +115170,44 @@
                 "SEA's defensive issues"
               ],
               "first_half": "DAL"
+            },
+            "math-v2": {
+              "away_score": 22.8,
+              "home_score": 29.2,
+              "winner": "SEA",
+              "confidence": 0.72,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v3": {
+              "away_score": 22.8,
+              "home_score": 29.2,
+              "winner": "SEA",
+              "confidence": 0.72,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null
+            },
+            "math-v4": {
+              "away_score": 22.8,
+              "home_score": 29.2,
+              "winner": "SEA",
+              "confidence": 0.72,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "pass"
+            },
+            "math-v5": {
+              "away_score": 22.8,
+              "home_score": 29.2,
+              "winner": "SEA",
+              "confidence": 0.72,
+              "reason": "The score the ratings imply, with nothing added.",
+              "factors": [],
+              "first_half": null,
+              "spread": "pass"
             },
             "consensus": {
               "away_score": 27,
@@ -112195,6 +115226,141 @@
               "home_score": 23,
               "confidence": 0.65,
               "winner": "SEA"
+            }
+          },
+          "v2": {
+            "away": {
+              "abbr": "DAL",
+              "record": "5-7",
+              "pointsFor": 31.3,
+              "pointsAgainst": 29.3,
+              "results": [
+                "W1 L 20-28 @ NYG",
+                "W2 W 37-20 vs WSH",
+                "W3 L 31-34 vs BAL (neutral)",
+                "W4 W 34-30 @ HOU",
+                "W5 L 16-24 vs TB",
+                "W6 L 13-23 @ GB",
+                "W7 W 38-21 @ PHI",
+                "W8 L 30-33 vs ARI",
+                "W9 W 27-23 @ IND",
+                "W10 L 40-46 vs SF",
+                "W11 W 51-30 vs TEN",
+                "W12 L 38-39 vs PHI"
+              ],
+              "lastSeason": {
+                "record": "7-9-1",
+                "pointsFor": 27.7,
+                "pointsAgainst": 30.1
+              },
+              "rating": {
+                "power": -1,
+                "offense": 4.9,
+                "defense": -5.1,
+                "rank": 18,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Malachi Lawrence",
+                  "pos": "LB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "T.J. Bass",
+                  "pos": "G",
+                  "status": "Doubtful"
+                },
+                {
+                  "name": "Jonathan Mingo",
+                  "pos": "WR",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "P.J. Locke",
+                  "pos": "S",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Tyler Booker",
+                  "pos": "G",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "home": {
+              "abbr": "SEA",
+              "record": "6-5",
+              "pointsFor": 21.8,
+              "pointsAgainst": 17.7,
+              "results": [
+                "W1 W 13-10 vs NE",
+                "W2 W 31-7 @ ARI",
+                "W3 L 31-33 @ WSH",
+                "W4 W 30-23 vs LAC",
+                "W5 L 29-32 vs SF",
+                "W6 L 14-17 @ DEN",
+                "W7 W 20-3 vs KC",
+                "W8 L 17-34 vs CHI",
+                "W9 W 17-3 vs ARI",
+                "W10 W 21-13 @ LV",
+                "W12 L 17-20 @ SF"
+              ],
+              "lastSeason": {
+                "record": "14-3",
+                "pointsFor": 28.4,
+                "pointsAgainst": 17.2
+              },
+              "rating": {
+                "power": 4,
+                "offense": -0.1,
+                "defense": 3.9,
+                "rank": 8,
+                "of": 32
+              },
+              "injuries": [
+                {
+                  "name": "Drew Lock",
+                  "pos": "QB",
+                  "status": "Injured Reserve"
+                },
+                {
+                  "name": "Abraham Lucas",
+                  "pos": "OT",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Chris Stoll",
+                  "pos": "LS",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Jarran Reed",
+                  "pos": "DT",
+                  "status": "Questionable"
+                },
+                {
+                  "name": "Quenton Nelson",
+                  "pos": "G",
+                  "status": "Questionable"
+                }
+              ]
+            },
+            "math": {
+              "margin": 6.5,
+              "total": 52,
+              "homePoints": 29.2,
+              "awayPoints": 22.8,
+              "homeWin": 0.722
+            }
+          },
+          "v4": {
+            "market": {
+              "homeLine": -6.5,
+              "total": 51.5,
+              "details": "SEA -6.5",
+              "provider": "DraftKings",
+              "fetchedAt": "2026-12-02T15:01:12.495Z"
             }
           }
         }
@@ -112237,6 +115403,78 @@
             "result": null
           }
         },
+        "llama-v2": {
+          "pickedAt": "2026-12-02T15:00:42.584Z",
+          "model": "meta-llama/llama-4-maverick",
+          "modelReported": "meta-llama/llama-4-maverick",
+          "promptSha256": "d776c362f7dc2931beb5ca61ea5846cb9b3ad7707d60ddadfe12dd07bfef1241",
+          "sha256": "6077597a7778d48047017105a0182c5bcb574aca00aa582bf9042392402a0f90",
+          "intact": true,
+          "lock": {
+            "game": "BUF@NE",
+            "winner": "BUF",
+            "result": null
+          },
+          "upset": {
+            "game": "JAX@CHI",
+            "winner": "CHI",
+            "result": null
+          }
+        },
+        "llama-v3": {
+          "pickedAt": "2026-12-02T15:01:01.714Z",
+          "model": "meta-llama/llama-4-maverick",
+          "modelReported": "meta-llama/llama-4-maverick",
+          "promptSha256": "377bc327c9f82d4e5debabe0d6354dc3a99c41717a2965ac84d8606840809a6b",
+          "sha256": "cf4bcdb6bdc9221aecdef02de0fa793f790031e1b513d06f7008daa561c3c6cb",
+          "intact": true,
+          "lock": {
+            "game": "MIA@DEN",
+            "winner": "DEN",
+            "result": null
+          },
+          "upset": {
+            "game": "CAR@MIN",
+            "winner": "MIN",
+            "result": null
+          }
+        },
+        "llama-v4": {
+          "pickedAt": "2026-12-02T15:01:20.662Z",
+          "model": "meta-llama/llama-4-maverick",
+          "modelReported": "meta-llama/llama-4-maverick",
+          "promptSha256": "143556da4fadb1653a33fb88bd800e109dcf8f02fa28eafc60ad3980cb6b550e",
+          "sha256": "cdd52c7df40c29fa3c7ff98b6d721c064ba0b7dc74ca209bc904164d96af55e1",
+          "intact": true,
+          "lock": {
+            "game": "MIA@DEN",
+            "winner": "DEN",
+            "result": null
+          },
+          "upset": {
+            "game": "JAX@CHI",
+            "winner": "CHI",
+            "result": null
+          }
+        },
+        "llama-v5": {
+          "pickedAt": "2026-12-02T15:02:08.546Z",
+          "model": "meta-llama/llama-4-maverick",
+          "modelReported": "meta-llama/llama-4-maverick",
+          "promptSha256": "ab9298370de1afc0504bc0a600ef4792397f15367a79cdd4afcc5b6d076ed69c",
+          "sha256": "5661887731ceefbd3a90aa7e2ab0ecea047953d48a49bb3e3f1a3436ff736632",
+          "intact": true,
+          "lock": {
+            "game": "MIA@DEN",
+            "winner": "DEN",
+            "result": null
+          },
+          "upset": {
+            "game": "JAX@CHI",
+            "winner": "CHI",
+            "result": null
+          }
+        },
         "llama": {
           "pickedAt": "2026-12-01T15:03:47.033Z",
           "model": "meta-llama/llama-4-maverick",
@@ -112254,9 +115492,87 @@
             "winner": "TB",
             "result": null
           }
+        },
+        "math-v2": {
+          "pickedAt": "2026-12-02T15:00:33.514Z",
+          "model": "src/ratings.js",
+          "promptSha256": "d776c362f7dc2931beb5ca61ea5846cb9b3ad7707d60ddadfe12dd07bfef1241",
+          "sha256": "15188b7a71c0af6ffb0a36ee12c0568ca8311c7022e316ba0e0bf14356b10aea",
+          "intact": true,
+          "lock": {
+            "game": "MIA@DEN",
+            "winner": "DEN",
+            "result": null
+          },
+          "upset": null
+        },
+        "math-v3": {
+          "pickedAt": "2026-12-02T15:00:53.383Z",
+          "model": "src/ratings.js",
+          "promptSha256": "7e768faf394afa659c8f9ac4d4437a6fd437025f78cfcc4b886ac092e985e831",
+          "sha256": "2509095ef35391cefbeacffc12e099498b0a15d894e526244cf10c0c4ac9ce6e",
+          "intact": true,
+          "lock": {
+            "game": "MIA@DEN",
+            "winner": "DEN",
+            "result": null
+          },
+          "upset": null
+        },
+        "math-v4": {
+          "pickedAt": "2026-12-02T15:01:12.496Z",
+          "model": "src/ratings.js",
+          "promptSha256": "143556da4fadb1653a33fb88bd800e109dcf8f02fa28eafc60ad3980cb6b550e",
+          "sha256": "c1340dd0c708a0cca449df7e2195bafddba1f81729f2a0f55aa7e08bb94c653f",
+          "intact": true,
+          "lock": {
+            "game": "MIA@DEN",
+            "winner": "DEN",
+            "result": null
+          },
+          "upset": null
+        },
+        "math-v5": {
+          "pickedAt": "2026-12-02T15:01:31.440Z",
+          "model": "src/ratings.js",
+          "promptSha256": "dc8f5d5352bc421ef9359d94e8252ae15bd4373aff1c90857fea90ed15f6f267",
+          "sha256": "78516dc951de62ad83abd26b54a2e6a924c94b7a9446ed71573790d99ee3d3b6",
+          "intact": true,
+          "lock": {
+            "game": "MIA@DEN",
+            "winner": "DEN",
+            "result": null
+          },
+          "upset": null
         }
       },
-      "checker": null
+      "checker": null,
+      "cards": {
+        "gpt-v3": {
+          "games": 115,
+          "text": "YOUR SCORECARD (115 graded games, weeks 5 to 12)\n  Record: 76-38 straight up, 50-60-1 against the spread, 58-57 on totals.\n  Margin miss: 9.7 points a game. The MODEL line on its own missed by 9.5 on the same games.\n  Confidence: 50-59%: you averaged 55% and won 63% (30 picks); 60-69%: you averaged 64% and won 58% (50 picks); 70-79%: you averaged 75% and won 78% (27 picks); 80% and up: you averaged 85% and won 100% (7 picks).\n  MODEL line: you picked the same winner as it in 102 of 115 games. In the 40 games where you moved 2 or more points off its margin, you missed by 11.1 and it missed by 10.7.\n  Home teams: you picked the home team in 63 of 115 games; the home team won 55.\n  Totals: your predicted totals averaged 46.0 points; the real totals averaged 46.2.\n  Margins: you had your winners ahead by 5.6 on average; those teams finished 5.3 ahead on average."
+        },
+        "claude-v3": {
+          "games": 115,
+          "text": "YOUR SCORECARD (115 graded games, weeks 5 to 12)\n  Record: 79-35 straight up, 54-56-1 against the spread, 51-64 on totals.\n  Margin miss: 9.5 points a game. The MODEL line on its own missed by 9.5 on the same games.\n  Confidence: 50-59%: you averaged 55% and won 66% (32 picks); 60-69%: you averaged 64% and won 62% (52 picks); 70-79%: you averaged 74% and won 81% (21 picks); 80% and up: you averaged 83% and won 100% (9 picks).\n  MODEL line: you picked the same winner as it in 109 of 115 games. In the 17 games where you moved 2 or more points off its margin, you missed by 10.8 and it missed by 10.3.\n  Home teams: you picked the home team in 70 of 115 games; the home team won 55.\n  Totals: your predicted totals averaged 45.4 points; the real totals averaged 46.2.\n  Margins: you had your winners ahead by 5.1 on average; those teams finished 6.2 ahead on average."
+        },
+        "gemini-v3": {
+          "games": 115,
+          "text": "YOUR SCORECARD (115 graded games, weeks 5 to 12)\n  Record: 80-34 straight up, 60-49-1 against the spread, 51-64 on totals.\n  Margin miss: 9.4 points a game. The MODEL line on its own missed by 9.5 on the same games.\n  Confidence: 50-59%: you averaged 56% and won 58% (31 picks); 60-69%: you averaged 65% and won 73% (48 picks); 70-79%: you averaged 74% and won 71% (28 picks); 80% and up: you averaged 85% and won 100% (7 picks).\n  MODEL line: you picked the same winner as it in 104 of 115 games. In the 68 games where you moved 2 or more points off its margin, you missed by 9.3 and it missed by 9.4.\n  Home teams: you picked the home team in 63 of 115 games; the home team won 55.\n  Totals: your predicted totals averaged 44.8 points; the real totals averaged 46.2.\n  Margins: you had your winners ahead by 6.4 on average; those teams finished 6.2 ahead on average."
+        },
+        "grok-v3": {
+          "games": 115,
+          "text": "YOUR SCORECARD (115 graded games, weeks 5 to 12)\n  Record: 76-38 straight up, 52-53-1 against the spread, 47-68 on totals.\n  Margin miss: 9.7 points a game. The MODEL line on its own missed by 9.5 on the same games.\n  Confidence: 50-59%: you averaged 55% and won 55% (38 picks); 60-69%: you averaged 64% and won 65% (46 picks); 70-79%: you averaged 74% and won 79% (24 picks); 80% and up: you averaged 85% and won 100% (6 picks).\n  MODEL line: you picked the same winner as it in 108 of 115 games. In the 33 games where you moved 2 or more points off its margin, you missed by 11.4 and it missed by 10.7.\n  Home teams: you picked the home team in 67 of 115 games; the home team won 55.\n  Totals: your predicted totals averaged 45.3 points; the real totals averaged 46.2.\n  Margins: you had your winners ahead by 5.6 on average; those teams finished 5.7 ahead on average."
+        },
+        "llama-v3": {
+          "games": 115,
+          "text": "YOUR SCORECARD (115 graded games, weeks 5 to 12)\n  Record: 77-37 straight up, 54-54-1 against the spread, 53-62 on totals.\n  Margin miss: 9.7 points a game. The MODEL line on its own missed by 9.5 on the same games.\n  Confidence: 50-59%: you averaged 55% and won 64% (33 picks); 60-69%: you averaged 64% and won 58% (50 picks); 70-79%: you averaged 74% and won 89% (18 picks); 80% and up: you averaged 83% and won 85% (13 picks).\n  MODEL line: you picked the same winner as it in 111 of 115 games. In the 31 games where you moved 2 or more points off its margin, you missed by 8.5 and it missed by 7.9.\n  Home teams: you picked the home team in 68 of 115 games; the home team won 55.\n  Totals: your predicted totals averaged 46.3 points; the real totals averaged 46.2.\n  Margins: you had your winners ahead by 5.4 on average; those teams finished 5.4 ahead on average."
+        },
+        "local-v3": {
+          "games": 57,
+          "text": "YOUR SCORECARD (57 graded games, weeks 5 to 8)\n  Record: 35-21 straight up, 28-25 against the spread, 29-28 on totals.\n  Margin miss: 10.1 points a game. The MODEL line on its own missed by 9.7 on the same games.\n  Confidence: 50-59%: you averaged 57% and won 56% (16 picks); 60-69%: you averaged 64% and won 65% (37 picks); 70-79%: too few picks to say (3); 80% and up: too few picks to say (0).\n  MODEL line: you picked the same winner as it in 52 of 57 games. In the 9 games where you moved 2 or more points off its margin, you missed by 15.1 and it missed by 12.6.\n  Home teams: you picked the home team in 33 of 57 games; the home team won 26.\n  Totals: your predicted totals averaged 47.0 points; the real totals averaged 46.0.\n  Margins: you had your winners ahead by 4.5 on average; those teams finished 2.8 ahead on average."
+        }
+      }
     }
   ],
   "method": {
@@ -112265,7 +115581,7 @@
   },
   "methodV2": {
     "system": "You are a contestant in an NFL pick'em benchmark. Several AI models receive this exact prompt and are graded on the same games.\n\nFor every game listed, predict the final score. You are graded on:\n- straight-up winner\n- your predicted margin against the closing point spread (you are not shown the spread)\n- exact scores\n- calibration of your confidence\n\nWhat you are given:\n- Each team's results this season and its totals last season.\n- A power rating per team, computed by code from final scores only: points better (+) or worse (-) than an average team on a neutral field, with an offense part (points scored above average) and a defense part (points prevented above average). The rating blends two methods and the parts come from one of them, so they do not add up to it exactly. The ratings adjust for the opponents each team has played and start each season from part of last season's rating.\n- A MODEL line per game: the score, margin and win probability those ratings imply, including a home edge of 1.5 points. It is a baseline, not an answer. It knows nothing about injuries, quarterback changes, trades, coaching or anything else that is not a final score.\n- An injury report per team. It does not say who is a starter; judge that yourself.\n\nRules:\n- Start from the MODEL line and move off it only where you have a reason it is wrong: the injury report, or your own knowledge of these teams, rosters and coaches. If you have no such reason, staying close to it is the right pick.\n- You have no betting lines. Do not guess at, reference, or anchor to point spreads or odds.\n- No ties: the two scores in a game must differ.\n- \"confidence\" is the probability (0.50 to 0.99) that the team you have winning actually wins. Be honest: a toss-up is 0.50-0.55.\n- \"reason\" is one short sentence saying why you agree with the MODEL line or where you moved off it.\n- \"first_half\" is the abbreviation of the team you expect to be leading at halftime.\n- \"factors\" lists the two or three things that decided the pick, most important first, each under ten words.\n\nReply with JSON only, no prose and no code fence, in exactly this shape:\n{\"picks\":[{\"game\":\"AWAY@HOME\",\"away_score\":20,\"home_score\":24,\"confidence\":0.62,\"first_half\":\"HOME\",\"reason\":\"...\",\"factors\":[\"...\",\"...\"]}],\"lock\":\"AWAY@HOME\",\"upset\":\"AWAY@HOME\"}\n\"lock\" is the game id of the one pick you are most sure of. \"upset\" is the game id of the pick where the team you have winning is the one most people would expect to lose.\nInclude every game exactly once, using the game ids exactly as given.",
-    "sample": "NFL 2026 regular season, week 12. 1 games.\n\nGAME GB@LAR | Green Bay Packers at Los Angeles Rams | kickoff 2026-11-26T01:00:00.000Z | at LAR\n  GB (away): 6-4, 22.6 pts/g for, 22.1 against | rating +1.3 (offense -0.1, defense +0.9), 13 of 32 | last season 9-7-1, 23 for, 21.2 against\n    W1 L 22-39 @ MIN; W2 W 20-17 @ NYJ; W3 L 14-35 vs ATL; W4 W 17-14 @ TB; W5 W 31-7 vs CHI; W6 W 23-13 vs DAL; W7 L 17-20 @ DET; W8 W 27-19 vs CAR; W9 W 45-27 @ NE; W10 L 10-30 vs MIN\n    injuries: Bo Melton WR (Questionable), Kevin Zeitler G (Questionable), Sean Rhyan G (Questionable), Skyy Moore WR (Questionable), Travis Glover OT (Questionable)\n  LAR (home): 6-4, 24.8 pts/g for, 18.7 against | rating +4.3 (offense +1.7, defense +2.6), 7 of 32 | last season 12-5, 30.5 for, 20.4 against\n    W1 L 7-27 vs SF (neutral); W2 W 28-6 vs NYG; W3 L 26-30 @ DEN; W4 W 24-20 @ PHI; W5 L 34-37 vs BUF; W6 L 16-18 vs ARI; W7 W 35-21 @ LV; W8 W 24-9 vs LAC; W9 W 20-13 @ WSH; W10 W 34-6 @ ARI\n    injuries: Coleman Shelton C (Out), Davante Adams WR (Injured Reserve), Justin Dedich G (Injured Reserve), Kobie Turner DE (Injured Reserve), Terrance Ferguson TE (Injured Reserve)\n  MODEL: GB 19.8, LAR 24.3 | LAR by 4.4 | LAR wins 66%",
+    "sample": "NFL 2026 regular season, week 13. 1 games.\n\nGAME KC@LAR | Kansas City Chiefs at Los Angeles Rams | kickoff 2026-12-04T01:15:00.000Z | at LAR\n  KC (away): 8-3, 25.5 pts/g for, 16 against | rating +4.1 (offense +0.9, defense +3.9), 6 of 32 | last season 6-11, 21.3 for, 19.3 against\n    W1 W 31-10 vs DEN; W2 W 33-30 vs IND; W3 W 24-10 @ MIA; W4 W 30-27 @ LV; W6 W 22-6 vs LAC; W7 L 3-20 @ SEA; W8 L 24-28 @ DEN; W9 W 35-12 vs NYJ; W10 W 35-13 @ ATL; W11 W 34-7 vs ARI; W12 L 10-13 @ BUF\n    injuries: Jalen Royals WR (Questionable), Jaylon Moore OT (Questionable), Joshua Ezeudu G (Questionable), Omarr Norman-Lott DT (Questionable), Peter Woods DT (Questionable)\n  LAR (home): 7-4, 24.9 pts/g for, 18.2 against | rating +4.8 (offense +1.7, defense +2.9), 4 of 32 | last season 12-5, 30.5 for, 20.4 against\n    W1 L 7-27 vs SF (neutral); W2 W 28-6 vs NYG; W3 L 26-30 @ DEN; W4 W 24-20 @ PHI; W5 L 34-37 vs BUF; W6 L 16-18 vs ARI; W7 W 35-21 @ LV; W8 W 24-9 vs LAC; W9 W 20-13 @ WSH; W10 W 34-6 @ ARI; W12 W 26-13 vs GB\n    injuries: Coleman Shelton C (Out), Kam Curl S (Questionable), Kyren Williams RB (Questionable), Myles Garrett DE (Questionable), Tyler Higbee TE (Questionable)\n  MODEL: KC 19.8, LAR 22 | LAR by 2.2 | LAR wins 58%",
     "params": {
       "elo": {
         "k": 20,
@@ -112285,7 +115601,7 @@
   },
   "methodV3": {
     "system": "You are a contestant in an NFL pick'em benchmark. Several AI models receive this exact prompt and are graded on the same games.\n\nFor every game listed, predict the final score. You are graded on:\n- straight-up winner\n- your predicted margin against the closing point spread (you are not shown the spread)\n- exact scores\n- calibration of your confidence\n\nWhat you are given:\n- Each team's results this season and its totals last season.\n- A power rating per team, computed by code from final scores only: points better (+) or worse (-) than an average team on a neutral field, with an offense part (points scored above average) and a defense part (points prevented above average). The rating blends two methods and the parts come from one of them, so they do not add up to it exactly. The ratings adjust for the opponents each team has played and start each season from part of last season's rating.\n- A MODEL line per game: the score, margin and win probability those ratings imply, including a home edge of 1.5 points. It is a baseline, not an answer. It knows nothing about injuries, quarterback changes, trades, coaching or anything else that is not a final score.\n- An injury report per team. It does not say who is a starter; judge that yourself.\n- YOUR SCORECARD, above the games: how your own earlier picks in this benchmark were graded, computed by code from the same kind of sheet. It covers a small number of games.\n\nRules:\n- Start from the MODEL line and move off it only where you have a reason it is wrong: the injury report, or your own knowledge of these teams, rosters and coaches. If you have no such reason, staying close to it is the right pick.\n- Use YOUR SCORECARD to correct leanings it shows clearly: confidence that runs higher than your win rate, totals or margins that run high or low, moves off the MODEL line that did not pay. Ignore small gaps; a record a few games either side of even is chance.\n- You have no betting lines. Do not guess at, reference, or anchor to point spreads or odds.\n- No ties: the two scores in a game must differ.\n- \"confidence\" is the probability (0.50 to 0.99) that the team you have winning actually wins. Be honest: a toss-up is 0.50-0.55.\n- \"reason\" is one short sentence saying why you agree with the MODEL line or where you moved off it.\n- \"first_half\" is the abbreviation of the team you expect to be leading at halftime.\n- \"factors\" lists the two or three things that decided the pick, most important first, each under ten words.\n\nReply with JSON only, no prose and no code fence, in exactly this shape:\n{\"picks\":[{\"game\":\"AWAY@HOME\",\"away_score\":20,\"home_score\":24,\"confidence\":0.62,\"first_half\":\"HOME\",\"reason\":\"...\",\"factors\":[\"...\",\"...\"]}],\"lock\":\"AWAY@HOME\",\"upset\":\"AWAY@HOME\"}\n\"lock\" is the game id of the one pick you are most sure of. \"upset\" is the game id of the pick where the team you have winning is the one most people would expect to lose.\nInclude every game exactly once, using the game ids exactly as given.",
-    "sample": "NFL 2026 regular season, week 12. 1 games.\n\nYOUR SCORECARD (99 graded games, weeks 5 to 11)\n  Record: 65-33 straight up, 41-54 against the spread, 52-47 on totals.\n  Margin miss: 9.9 points a game. The MODEL line on its own missed by 9.7 on the same games.\n  Confidence: 50-59%: you averaged 55% and won 65% (26 picks); 60-69%: you averaged 64% and won 57% (42 picks); 70-79%: you averaged 75% and won 75% (24 picks); 80% and up: you averaged 85% and won 100% (6 picks).\n  MODEL line: you picked the same winner as it in 87 of 99 games. In the 38 games where you moved 2 or more points off its margin, you missed by 11.3 and it missed by 10.9.\n  Home teams: you picked the home team in 52 of 99 games; the home team won 47.\n  Totals: your predicted totals averaged 45.9 points; the real totals averaged 46.3.\n  Margins: you had your winners ahead by 5.6 on average; those teams finished 5.5 ahead on average.\n\nGAME GB@LAR | Green Bay Packers at Los Angeles Rams | kickoff 2026-11-26T01:00:00.000Z | at LAR\n  GB (away): 6-4, 22.6 pts/g for, 22.1 against | rating +1.3 (offense -0.1, defense +0.9), 13 of 32 | last season 9-7-1, 23 for, 21.2 against\n    W1 L 22-39 @ MIN; W2 W 20-17 @ NYJ; W3 L 14-35 vs ATL; W4 W 17-14 @ TB; W5 W 31-7 vs CHI; W6 W 23-13 vs DAL; W7 L 17-20 @ DET; W8 W 27-19 vs CAR; W9 W 45-27 @ NE; W10 L 10-30 vs MIN\n    injuries: Bo Melton WR (Questionable), Kevin Zeitler G (Questionable), Sean Rhyan G (Questionable), Skyy Moore WR (Questionable), Travis Glover OT (Questionable)\n  LAR (home): 6-4, 24.8 pts/g for, 18.7 against | rating +4.3 (offense +1.7, defense +2.6), 7 of 32 | last season 12-5, 30.5 for, 20.4 against\n    W1 L 7-27 vs SF (neutral); W2 W 28-6 vs NYG; W3 L 26-30 @ DEN; W4 W 24-20 @ PHI; W5 L 34-37 vs BUF; W6 L 16-18 vs ARI; W7 W 35-21 @ LV; W8 W 24-9 vs LAC; W9 W 20-13 @ WSH; W10 W 34-6 @ ARI\n    injuries: Coleman Shelton C (Out), Davante Adams WR (Injured Reserve), Justin Dedich G (Injured Reserve), Kobie Turner DE (Injured Reserve), Terrance Ferguson TE (Injured Reserve)\n  MODEL: GB 19.8, LAR 24.3 | LAR by 4.4 | LAR wins 66%",
+    "sample": "NFL 2026 regular season, week 13. 1 games.\n\nYOUR SCORECARD (115 graded games, weeks 5 to 12)\n  Record: 76-38 straight up, 50-60-1 against the spread, 58-57 on totals.\n  Margin miss: 9.7 points a game. The MODEL line on its own missed by 9.5 on the same games.\n  Confidence: 50-59%: you averaged 55% and won 63% (30 picks); 60-69%: you averaged 64% and won 58% (50 picks); 70-79%: you averaged 75% and won 78% (27 picks); 80% and up: you averaged 85% and won 100% (7 picks).\n  MODEL line: you picked the same winner as it in 102 of 115 games. In the 40 games where you moved 2 or more points off its margin, you missed by 11.1 and it missed by 10.7.\n  Home teams: you picked the home team in 63 of 115 games; the home team won 55.\n  Totals: your predicted totals averaged 46.0 points; the real totals averaged 46.2.\n  Margins: you had your winners ahead by 5.6 on average; those teams finished 5.3 ahead on average.\n\nGAME KC@LAR | Kansas City Chiefs at Los Angeles Rams | kickoff 2026-12-04T01:15:00.000Z | at LAR\n  KC (away): 8-3, 25.5 pts/g for, 16 against | rating +4.1 (offense +0.9, defense +3.9), 6 of 32 | last season 6-11, 21.3 for, 19.3 against\n    W1 W 31-10 vs DEN; W2 W 33-30 vs IND; W3 W 24-10 @ MIA; W4 W 30-27 @ LV; W6 W 22-6 vs LAC; W7 L 3-20 @ SEA; W8 L 24-28 @ DEN; W9 W 35-12 vs NYJ; W10 W 35-13 @ ATL; W11 W 34-7 vs ARI; W12 L 10-13 @ BUF\n    injuries: Jalen Royals WR (Questionable), Jaylon Moore OT (Questionable), Joshua Ezeudu G (Questionable), Omarr Norman-Lott DT (Questionable), Peter Woods DT (Questionable)\n  LAR (home): 7-4, 24.9 pts/g for, 18.2 against | rating +4.8 (offense +1.7, defense +2.9), 4 of 32 | last season 12-5, 30.5 for, 20.4 against\n    W1 L 7-27 vs SF (neutral); W2 W 28-6 vs NYG; W3 L 26-30 @ DEN; W4 W 24-20 @ PHI; W5 L 34-37 vs BUF; W6 L 16-18 vs ARI; W7 W 35-21 @ LV; W8 W 24-9 vs LAC; W9 W 20-13 @ WSH; W10 W 34-6 @ ARI; W12 W 26-13 vs GB\n    injuries: Coleman Shelton C (Out), Kam Curl S (Questionable), Kyren Williams RB (Questionable), Myles Garrett DE (Questionable), Tyler Higbee TE (Questionable)\n  MODEL: KC 19.8, LAR 22 | LAR by 2.2 | LAR wins 58%",
     "params": {
       "elo": {
         "k": 20,
@@ -112305,7 +115621,7 @@
   },
   "methodV4": {
     "system": "You are a contestant in an NFL pick'em benchmark. Several AI models receive this exact prompt and are graded on the same games.\n\nFor every game listed, predict the final score. You are graded on:\n- straight-up winner\n- the side you take against the closing point spread, on the games where you take one\n- exact scores\n- calibration of your confidence\n\nWhat you are given:\n- Each team's results this season and its totals last season.\n- A power rating per team, computed by code from final scores only: points better (+) or worse (-) than an average team on a neutral field, with an offense part (points scored above average) and a defense part (points prevented above average). The rating blends two methods and the parts come from one of them, so they do not add up to it exactly. The ratings adjust for the opponents each team has played and start each season from part of last season's rating.\n- A MODEL line per game: the score, margin and win probability those ratings imply, including a home edge of 1.5 points. It is a baseline, not an answer. It knows nothing about injuries, quarterback changes, trades, coaching or anything else that is not a final score.\n- An injury report per team. It does not say who is a starter; judge that yourself.\n- A MARKET line per game: the point spread and total a sportsbook posted when this sheet was built. Lines move before kickoff, and you are graded against the closing line.\n\nRules:\n- Start from the MODEL line and move off it only where you have a reason it is wrong: the injury report, or your own knowledge of these teams, rosters and coaches. If you have no such reason, staying close to it is the right pick.\n- \"spread\" is the abbreviation of the team you expect to cover the MARKET spread, or \"PASS\" when you have no real lean. Passes are not graded. A game with no line posted must be \"PASS\".\n- No ties: the two scores in a game must differ.\n- \"confidence\" is the probability (0.50 to 0.99) that the team you have winning actually wins. Be honest: a toss-up is 0.50-0.55.\n- \"reason\" is one short sentence saying why you agree with the MODEL line or where you moved off it.\n- \"first_half\" is the abbreviation of the team you expect to be leading at halftime.\n- \"factors\" lists the two or three things that decided the pick, most important first, each under ten words.\n\nReply with JSON only, no prose and no code fence, in exactly this shape:\n{\"picks\":[{\"game\":\"AWAY@HOME\",\"away_score\":20,\"home_score\":24,\"confidence\":0.62,\"first_half\":\"HOME\",\"spread\":\"HOME\",\"reason\":\"...\",\"factors\":[\"...\",\"...\"]}],\"lock\":\"AWAY@HOME\",\"upset\":\"AWAY@HOME\"}\n\"lock\" is the game id of the one pick you are most sure of. \"upset\" is the game id of the pick where the team you have winning is the one most people would expect to lose.\nInclude every game exactly once, using the game ids exactly as given.",
-    "sample": "NFL 2026 regular season, week 12. 1 games.\n\nGAME GB@LAR | Green Bay Packers at Los Angeles Rams | kickoff 2026-11-26T01:00:00.000Z | at LAR\n  GB (away): 6-4, 22.6 pts/g for, 22.1 against | rating +1.3 (offense -0.1, defense +0.9), 13 of 32 | last season 9-7-1, 23 for, 21.2 against\n    W1 L 22-39 @ MIN; W2 W 20-17 @ NYJ; W3 L 14-35 vs ATL; W4 W 17-14 @ TB; W5 W 31-7 vs CHI; W6 W 23-13 vs DAL; W7 L 17-20 @ DET; W8 W 27-19 vs CAR; W9 W 45-27 @ NE; W10 L 10-30 vs MIN\n    injuries: Bo Melton WR (Questionable), Kevin Zeitler G (Questionable), Sean Rhyan G (Questionable), Skyy Moore WR (Questionable), Travis Glover OT (Questionable)\n  LAR (home): 6-4, 24.8 pts/g for, 18.7 against | rating +4.3 (offense +1.7, defense +2.6), 7 of 32 | last season 12-5, 30.5 for, 20.4 against\n    W1 L 7-27 vs SF (neutral); W2 W 28-6 vs NYG; W3 L 26-30 @ DEN; W4 W 24-20 @ PHI; W5 L 34-37 vs BUF; W6 L 16-18 vs ARI; W7 W 35-21 @ LV; W8 W 24-9 vs LAC; W9 W 20-13 @ WSH; W10 W 34-6 @ ARI\n    injuries: Coleman Shelton C (Out), Davante Adams WR (Injured Reserve), Justin Dedich G (Injured Reserve), Kobie Turner DE (Injured Reserve), Terrance Ferguson TE (Injured Reserve)\n  MODEL: GB 19.8, LAR 24.3 | LAR by 4.4 | LAR wins 66%\n  MARKET: LAR -2.5, total 44.5",
+    "sample": "NFL 2026 regular season, week 13. 1 games.\n\nGAME KC@LAR | Kansas City Chiefs at Los Angeles Rams | kickoff 2026-12-04T01:15:00.000Z | at LAR\n  KC (away): 8-3, 25.5 pts/g for, 16 against | rating +4.1 (offense +0.9, defense +3.9), 6 of 32 | last season 6-11, 21.3 for, 19.3 against\n    W1 W 31-10 vs DEN; W2 W 33-30 vs IND; W3 W 24-10 @ MIA; W4 W 30-27 @ LV; W6 W 22-6 vs LAC; W7 L 3-20 @ SEA; W8 L 24-28 @ DEN; W9 W 35-12 vs NYJ; W10 W 35-13 @ ATL; W11 W 34-7 vs ARI; W12 L 10-13 @ BUF\n    injuries: Jalen Royals WR (Questionable), Jaylon Moore OT (Questionable), Joshua Ezeudu G (Questionable), Omarr Norman-Lott DT (Questionable), Peter Woods DT (Questionable)\n  LAR (home): 7-4, 24.9 pts/g for, 18.2 against | rating +4.8 (offense +1.7, defense +2.9), 4 of 32 | last season 12-5, 30.5 for, 20.4 against\n    W1 L 7-27 vs SF (neutral); W2 W 28-6 vs NYG; W3 L 26-30 @ DEN; W4 W 24-20 @ PHI; W5 L 34-37 vs BUF; W6 L 16-18 vs ARI; W7 W 35-21 @ LV; W8 W 24-9 vs LAC; W9 W 20-13 @ WSH; W10 W 34-6 @ ARI; W12 W 26-13 vs GB\n    injuries: Coleman Shelton C (Out), Kam Curl S (Questionable), Kyren Williams RB (Questionable), Myles Garrett DE (Questionable), Tyler Higbee TE (Questionable)\n  MODEL: KC 19.8, LAR 22 | LAR by 2.2 | LAR wins 58%\n  MARKET: KC -2.5, total 42.5",
     "params": {
       "elo": {
         "k": 20,
@@ -112325,7 +115641,7 @@
   },
   "methodV5": {
     "system": "You are a contestant in an NFL pick'em benchmark. Several AI models receive this exact prompt and are graded on the same games.\n\nFor every game listed, predict the final score. You are graded on:\n- straight-up winner\n- the side you take against the closing point spread, on the games where you take one\n- exact scores\n- calibration of your confidence\n\nWhat you are given:\n- Each team's results this season and its totals last season.\n- A power rating per team, computed by code from final scores only: points better (+) or worse (-) than an average team on a neutral field, with an offense part (points scored above average) and a defense part (points prevented above average). The rating blends two methods and the parts come from one of them, so they do not add up to it exactly. The ratings adjust for the opponents each team has played and start each season from part of last season's rating.\n- A MODEL line per game: the score, margin and win probability those ratings imply, including a home edge of 1.5 points. It is a baseline, not an answer. It knows nothing about injuries, quarterback changes, trades, coaching or anything else that is not a final score.\n- An injury report per team. It does not say who is a starter; judge that yourself.\n- A MARKET line per game: the point spread and total a sportsbook posted when this sheet was built. Lines move before kickoff, and you are graded against the closing line.\n- A DEBATE below the games: two advocates, written by you in separate sessions from this same sheet, each arguing one side of every game. They argue by assignment, not belief, and neither saw the other.\n\nRules:\n- Start from the MODEL line and move off it only where you have a reason it is wrong: the injury report, or your own knowledge of these teams, rosters and coaches. If you have no such reason, staying close to it is the right pick.\n- Weigh both DEBATE cases on each game before you decide. An advocate can misread the sheet, so check its claims against the sheet. Passing is still right when neither case holds up.\n- \"spread\" is the abbreviation of the team you expect to cover the MARKET spread, or \"PASS\" when you have no real lean. Passes are not graded. A game with no line posted must be \"PASS\".\n- No ties: the two scores in a game must differ.\n- \"confidence\" is the probability (0.50 to 0.99) that the team you have winning actually wins. Be honest: a toss-up is 0.50-0.55.\n- \"reason\" is one short sentence saying why you agree with the MODEL line or where you moved off it.\n- \"first_half\" is the abbreviation of the team you expect to be leading at halftime.\n- \"factors\" lists the two or three things that decided the pick, most important first, each under ten words.\n\nReply with JSON only, no prose and no code fence, in exactly this shape:\n{\"picks\":[{\"game\":\"AWAY@HOME\",\"away_score\":20,\"home_score\":24,\"confidence\":0.62,\"first_half\":\"HOME\",\"spread\":\"HOME\",\"reason\":\"...\",\"factors\":[\"...\",\"...\"]}],\"lock\":\"AWAY@HOME\",\"upset\":\"AWAY@HOME\"}\n\"lock\" is the game id of the one pick you are most sure of. \"upset\" is the game id of the pick where the team you have winning is the one most people would expect to lose.\nInclude every game exactly once, using the game ids exactly as given.",
-    "sample": "NFL 2026 regular season, week 12. 1 games.\n\nGAME GB@LAR | Green Bay Packers at Los Angeles Rams | kickoff 2026-11-26T01:00:00.000Z | at LAR\n  GB (away): 6-4, 22.6 pts/g for, 22.1 against | rating +1.3 (offense -0.1, defense +0.9), 13 of 32 | last season 9-7-1, 23 for, 21.2 against\n    W1 L 22-39 @ MIN; W2 W 20-17 @ NYJ; W3 L 14-35 vs ATL; W4 W 17-14 @ TB; W5 W 31-7 vs CHI; W6 W 23-13 vs DAL; W7 L 17-20 @ DET; W8 W 27-19 vs CAR; W9 W 45-27 @ NE; W10 L 10-30 vs MIN\n    injuries: Bo Melton WR (Questionable), Kevin Zeitler G (Questionable), Sean Rhyan G (Questionable), Skyy Moore WR (Questionable), Travis Glover OT (Questionable)\n  LAR (home): 6-4, 24.8 pts/g for, 18.7 against | rating +4.3 (offense +1.7, defense +2.6), 7 of 32 | last season 12-5, 30.5 for, 20.4 against\n    W1 L 7-27 vs SF (neutral); W2 W 28-6 vs NYG; W3 L 26-30 @ DEN; W4 W 24-20 @ PHI; W5 L 34-37 vs BUF; W6 L 16-18 vs ARI; W7 W 35-21 @ LV; W8 W 24-9 vs LAC; W9 W 20-13 @ WSH; W10 W 34-6 @ ARI\n    injuries: Coleman Shelton C (Out), Davante Adams WR (Injured Reserve), Justin Dedich G (Injured Reserve), Kobie Turner DE (Injured Reserve), Terrance Ferguson TE (Injured Reserve)\n  MODEL: GB 19.8, LAR 24.3 | LAR by 4.4 | LAR wins 66%\n  MARKET: LAR -2.5, total 44.5",
+    "sample": "NFL 2026 regular season, week 13. 1 games.\n\nGAME KC@LAR | Kansas City Chiefs at Los Angeles Rams | kickoff 2026-12-04T01:15:00.000Z | at LAR\n  KC (away): 8-3, 25.5 pts/g for, 16 against | rating +4.1 (offense +0.9, defense +3.9), 6 of 32 | last season 6-11, 21.3 for, 19.3 against\n    W1 W 31-10 vs DEN; W2 W 33-30 vs IND; W3 W 24-10 @ MIA; W4 W 30-27 @ LV; W6 W 22-6 vs LAC; W7 L 3-20 @ SEA; W8 L 24-28 @ DEN; W9 W 35-12 vs NYJ; W10 W 35-13 @ ATL; W11 W 34-7 vs ARI; W12 L 10-13 @ BUF\n    injuries: Jalen Royals WR (Questionable), Jaylon Moore OT (Questionable), Joshua Ezeudu G (Questionable), Omarr Norman-Lott DT (Questionable), Peter Woods DT (Questionable)\n  LAR (home): 7-4, 24.9 pts/g for, 18.2 against | rating +4.8 (offense +1.7, defense +2.9), 4 of 32 | last season 12-5, 30.5 for, 20.4 against\n    W1 L 7-27 vs SF (neutral); W2 W 28-6 vs NYG; W3 L 26-30 @ DEN; W4 W 24-20 @ PHI; W5 L 34-37 vs BUF; W6 L 16-18 vs ARI; W7 W 35-21 @ LV; W8 W 24-9 vs LAC; W9 W 20-13 @ WSH; W10 W 34-6 @ ARI; W12 W 26-13 vs GB\n    injuries: Coleman Shelton C (Out), Kam Curl S (Questionable), Kyren Williams RB (Questionable), Myles Garrett DE (Questionable), Tyler Higbee TE (Questionable)\n  MODEL: KC 19.8, LAR 22 | LAR by 2.2 | LAR wins 58%\n  MARKET: KC -2.5, total 42.5",
     "params": {
       "elo": {
         "k": 20,

@@ -1,0 +1,2006 @@
+{
+  "season": 2026,
+  "week": 13,
+  "builtAt": "2026-12-02T15:01:12.495Z",
+  "games": [
+    {
+      "id": "401873096",
+      "key": "KC@LAR",
+      "kickoff": "2026-12-04T01:15:00.000Z",
+      "away": "KC",
+      "home": "LAR",
+      "awayName": "Kansas City Chiefs",
+      "homeName": "Los Angeles Rams",
+      "neutral": false,
+      "indoor": false
+    },
+    {
+      "id": "401873097",
+      "key": "CIN@CLE",
+      "kickoff": "2026-12-06T18:00:00.000Z",
+      "away": "CIN",
+      "home": "CLE",
+      "awayName": "Cincinnati Bengals",
+      "homeName": "Cleveland Browns",
+      "neutral": false,
+      "indoor": false
+    },
+    {
+      "id": "401873098",
+      "key": "DET@ATL",
+      "kickoff": "2026-12-06T18:00:00.000Z",
+      "away": "DET",
+      "home": "ATL",
+      "awayName": "Detroit Lions",
+      "homeName": "Atlanta Falcons",
+      "neutral": false,
+      "indoor": true
+    },
+    {
+      "id": "401873099",
+      "key": "GB@NO",
+      "kickoff": "2026-12-06T18:00:00.000Z",
+      "away": "GB",
+      "home": "NO",
+      "awayName": "Green Bay Packers",
+      "homeName": "New Orleans Saints",
+      "neutral": false,
+      "indoor": true
+    },
+    {
+      "id": "401873100",
+      "key": "JAX@CHI",
+      "kickoff": "2026-12-06T18:00:00.000Z",
+      "away": "JAX",
+      "home": "CHI",
+      "awayName": "Jacksonville Jaguars",
+      "homeName": "Chicago Bears",
+      "neutral": false,
+      "indoor": false
+    },
+    {
+      "id": "401873101",
+      "key": "LAC@TB",
+      "kickoff": "2026-12-06T18:00:00.000Z",
+      "away": "LAC",
+      "home": "TB",
+      "awayName": "Los Angeles Chargers",
+      "homeName": "Tampa Bay Buccaneers",
+      "neutral": false,
+      "indoor": false
+    },
+    {
+      "id": "401873095",
+      "key": "SF@NYG",
+      "kickoff": "2026-12-06T18:00:00.000Z",
+      "away": "SF",
+      "home": "NYG",
+      "awayName": "San Francisco 49ers",
+      "homeName": "New York Giants",
+      "neutral": false,
+      "indoor": false
+    },
+    {
+      "id": "401873102",
+      "key": "WSH@TEN",
+      "kickoff": "2026-12-06T18:00:00.000Z",
+      "away": "WSH",
+      "home": "TEN",
+      "awayName": "Washington Commanders",
+      "homeName": "Tennessee Titans",
+      "neutral": false,
+      "indoor": false
+    },
+    {
+      "id": "401873103",
+      "key": "MIA@DEN",
+      "kickoff": "2026-12-06T21:05:00.000Z",
+      "away": "MIA",
+      "home": "DEN",
+      "awayName": "Miami Dolphins",
+      "homeName": "Denver Broncos",
+      "neutral": false,
+      "indoor": false
+    },
+    {
+      "id": "401873104",
+      "key": "PHI@ARI",
+      "kickoff": "2026-12-06T21:05:00.000Z",
+      "away": "PHI",
+      "home": "ARI",
+      "awayName": "Philadelphia Eagles",
+      "homeName": "Arizona Cardinals",
+      "neutral": false,
+      "indoor": true
+    },
+    {
+      "id": "401873105",
+      "key": "BUF@NE",
+      "kickoff": "2026-12-06T21:25:00.000Z",
+      "away": "BUF",
+      "home": "NE",
+      "awayName": "Buffalo Bills",
+      "homeName": "New England Patriots",
+      "neutral": false,
+      "indoor": false
+    },
+    {
+      "id": "401873106",
+      "key": "CAR@MIN",
+      "kickoff": "2026-12-06T21:25:00.000Z",
+      "away": "CAR",
+      "home": "MIN",
+      "awayName": "Carolina Panthers",
+      "homeName": "Minnesota Vikings",
+      "neutral": false,
+      "indoor": true
+    },
+    {
+      "id": "401873107",
+      "key": "HOU@PIT",
+      "kickoff": "2026-12-07T01:20:00.000Z",
+      "away": "HOU",
+      "home": "PIT",
+      "awayName": "Houston Texans",
+      "homeName": "Pittsburgh Steelers",
+      "neutral": false,
+      "indoor": false
+    },
+    {
+      "id": "401873108",
+      "key": "DAL@SEA",
+      "kickoff": "2026-12-08T01:15:00.000Z",
+      "away": "DAL",
+      "home": "SEA",
+      "awayName": "Dallas Cowboys",
+      "homeName": "Seattle Seahawks",
+      "neutral": false,
+      "indoor": false
+    }
+  ],
+  "teams": {
+    "KC": {
+      "abbr": "KC",
+      "record": "8-3",
+      "pointsFor": 25.5,
+      "pointsAgainst": 16,
+      "results": [
+        "W1 W 31-10 vs DEN",
+        "W2 W 33-30 vs IND",
+        "W3 W 24-10 @ MIA",
+        "W4 W 30-27 @ LV",
+        "W6 W 22-6 vs LAC",
+        "W7 L 3-20 @ SEA",
+        "W8 L 24-28 @ DEN",
+        "W9 W 35-12 vs NYJ",
+        "W10 W 35-13 @ ATL",
+        "W11 W 34-7 vs ARI",
+        "W12 L 10-13 @ BUF"
+      ],
+      "lastSeason": {
+        "record": "6-11",
+        "pointsFor": 21.3,
+        "pointsAgainst": 19.3
+      },
+      "rating": {
+        "power": 4.1,
+        "offense": 0.9,
+        "defense": 3.9,
+        "rank": 6,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Jalen Royals",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jaylon Moore",
+          "pos": "OT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Joshua Ezeudu",
+          "pos": "G",
+          "status": "Questionable"
+        },
+        {
+          "name": "Omarr Norman-Lott",
+          "pos": "DT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Peter Woods",
+          "pos": "DT",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "LAR": {
+      "abbr": "LAR",
+      "record": "7-4",
+      "pointsFor": 24.9,
+      "pointsAgainst": 18.2,
+      "results": [
+        "W1 L 7-27 vs SF (neutral)",
+        "W2 W 28-6 vs NYG",
+        "W3 L 26-30 @ DEN",
+        "W4 W 24-20 @ PHI",
+        "W5 L 34-37 vs BUF",
+        "W6 L 16-18 vs ARI",
+        "W7 W 35-21 @ LV",
+        "W8 W 24-9 vs LAC",
+        "W9 W 20-13 @ WSH",
+        "W10 W 34-6 @ ARI",
+        "W12 W 26-13 vs GB"
+      ],
+      "lastSeason": {
+        "record": "12-5",
+        "pointsFor": 30.5,
+        "pointsAgainst": 20.4
+      },
+      "rating": {
+        "power": 4.8,
+        "offense": 1.7,
+        "defense": 2.9,
+        "rank": 4,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Coleman Shelton",
+          "pos": "C",
+          "status": "Out"
+        },
+        {
+          "name": "Kam Curl",
+          "pos": "S",
+          "status": "Questionable"
+        },
+        {
+          "name": "Kyren Williams",
+          "pos": "RB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Myles Garrett",
+          "pos": "DE",
+          "status": "Questionable"
+        },
+        {
+          "name": "Tyler Higbee",
+          "pos": "TE",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "DET": {
+      "abbr": "DET",
+      "record": "8-3",
+      "pointsFor": 29.4,
+      "pointsAgainst": 23.5,
+      "results": [
+        "W1 W 31-30 vs NO",
+        "W2 L 31-41 @ BUF",
+        "W3 W 31-24 vs NYJ",
+        "W4 L 26-32 @ CAR",
+        "W5 W 45-21 @ ARI",
+        "W7 W 20-17 vs GB",
+        "W8 W 19-15 vs MIN",
+        "W9 W 19-9 @ MIA",
+        "W10 W 35-10 vs NE (neutral)",
+        "W11 W 31-21 vs TB",
+        "W12 L 35-39 vs CHI"
+      ],
+      "lastSeason": {
+        "record": "9-8",
+        "pointsFor": 28.3,
+        "pointsAgainst": 24.3
+      },
+      "rating": {
+        "power": 4,
+        "offense": 4.4,
+        "defense": -0.8,
+        "rank": 7,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Jack Campbell",
+          "pos": "LB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Chuck Clark",
+          "pos": "S",
+          "status": "Questionable"
+        },
+        {
+          "name": "Devin White",
+          "pos": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "DJ Wonnum",
+          "pos": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Ennis Rakestraw Jr.",
+          "pos": "CB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "ATL": {
+      "abbr": "ATL",
+      "record": "3-8",
+      "pointsFor": 19.5,
+      "pointsAgainst": 26,
+      "results": [
+        "W1 L 13-20 @ PIT",
+        "W2 L 3-34 vs CAR",
+        "W3 W 35-14 @ GB",
+        "W4 W 45-24 @ NO",
+        "W5 L 23-30 vs BAL",
+        "W6 L 23-31 vs CHI",
+        "W7 W 29-20 vs SF",
+        "W8 L 0-16 @ TB",
+        "W9 L 17-34 vs CIN (neutral)",
+        "W10 L 13-35 vs KC",
+        "W12 L 14-28 @ MIN"
+      ],
+      "lastSeason": {
+        "record": "8-9",
+        "pointsFor": 20.8,
+        "pointsAgainst": 23.6
+      },
+      "rating": {
+        "power": -3.5,
+        "offense": -1.8,
+        "defense": -1.5,
+        "rank": 25,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Billy Bowman Jr.",
+          "pos": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "DeMarcco Hellams",
+          "pos": "S",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jahan Dotson",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Matthew Bergeron",
+          "pos": "G",
+          "status": "Questionable"
+        },
+        {
+          "name": "Zachariah Branch",
+          "pos": "WR",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "JAX": {
+      "abbr": "JAX",
+      "record": "8-3",
+      "pointsFor": 29.5,
+      "pointsAgainst": 17,
+      "results": [
+        "W1 W 34-10 vs CLE",
+        "W2 L 13-20 @ DEN",
+        "W3 W 35-6 vs NE",
+        "W4 W 22-17 @ CIN",
+        "W5 W 19-17 vs PHI (neutral)",
+        "W6 L 31-34 vs HOU (neutral)",
+        "W8 W 42-7 vs IND",
+        "W9 W 33-10 @ BAL",
+        "W10 W 40-23 @ TEN",
+        "W11 L 18-23 @ NYG",
+        "W12 W 37-20 vs TEN"
+      ],
+      "lastSeason": {
+        "record": "13-4",
+        "pointsFor": 27.9,
+        "pointsAgainst": 19.8
+      },
+      "rating": {
+        "power": 6,
+        "offense": 3.8,
+        "defense": 3.2,
+        "rank": 3,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Jarrian Jones",
+          "pos": "CB",
+          "status": "Out"
+        },
+        {
+          "name": "Walker Little",
+          "pos": "OT",
+          "status": "Out"
+        },
+        {
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Brenton Strange",
+          "pos": "TE",
+          "status": "Questionable"
+        },
+        {
+          "name": "Parker Washington",
+          "pos": "WR",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "CHI": {
+      "abbr": "CHI",
+      "record": "9-2",
+      "pointsFor": 27.4,
+      "pointsAgainst": 21.1,
+      "results": [
+        "W1 W 59-37 @ CAR",
+        "W2 L 3-9 vs MIN",
+        "W3 W 27-7 vs PHI",
+        "W4 W 23-12 vs NYJ",
+        "W5 L 7-31 @ GB",
+        "W6 W 31-23 @ ATL",
+        "W7 W 30-24 vs NE",
+        "W8 W 34-17 @ SEA",
+        "W9 W 27-24 vs TB",
+        "W11 W 21-13 vs NO",
+        "W12 W 39-35 @ DET"
+      ],
+      "lastSeason": {
+        "record": "11-6",
+        "pointsFor": 25.9,
+        "pointsAgainst": 24.4
+      },
+      "rating": {
+        "power": 4.6,
+        "offense": 2.8,
+        "defense": 0.5,
+        "rank": 5,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Coby Bryant",
+          "pos": "S",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Hayden Large",
+          "pos": "TE",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Elijah Hicks",
+          "pos": "S",
+          "status": "Questionable"
+        },
+        {
+          "name": "Kyler Gordon",
+          "pos": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Roschon Johnson",
+          "pos": "RB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "CIN": {
+      "abbr": "CIN",
+      "record": "8-3",
+      "pointsFor": 28.8,
+      "pointsAgainst": 20.4,
+      "results": [
+        "W1 W 33-27 vs TB",
+        "W2 W 20-6 @ HOU",
+        "W3 L 27-30 @ PIT",
+        "W4 L 17-22 vs JAX",
+        "W5 W 31-24 @ MIA",
+        "W7 W 35-13 @ BAL",
+        "W8 W 43-36 vs TEN",
+        "W9 W 34-17 vs ATL (neutral)",
+        "W10 W 38-18 vs PIT",
+        "W11 L 20-22 @ WSH",
+        "W12 W 19-9 vs NO"
+      ],
+      "lastSeason": {
+        "record": "6-11",
+        "pointsFor": 24.4,
+        "pointsAgainst": 28.9
+      },
+      "rating": {
+        "power": 3.9,
+        "offense": 3.5,
+        "defense": 0.1,
+        "rank": 9,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jalen Davis",
+          "pos": "CB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Oren Burks",
+          "pos": "LB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Dalton Risner",
+          "pos": "G",
+          "status": "Questionable"
+        },
+        {
+          "name": "Tee Higgins",
+          "pos": "WR",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "CLE": {
+      "abbr": "CLE",
+      "record": "6-5",
+      "pointsFor": 18.3,
+      "pointsAgainst": 21.5,
+      "results": [
+        "W1 L 10-34 @ JAX",
+        "W2 W 23-19 @ TB",
+        "W3 W 21-18 vs CAR",
+        "W4 W 27-24 vs PIT",
+        "W5 L 12-17 @ NYJ",
+        "W6 W 13-10 vs BAL",
+        "W7 W 27-24 @ TEN",
+        "W8 L 6-27 @ PIT",
+        "W9 L 22-23 @ NO",
+        "W10 W 27-24 vs HOU",
+        "W12 L 13-16 vs LV"
+      ],
+      "lastSeason": {
+        "record": "5-12",
+        "pointsFor": 16.4,
+        "pointsAgainst": 22.3
+      },
+      "rating": {
+        "power": -2.7,
+        "offense": -3.9,
+        "defense": 0.8,
+        "rank": 22,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Deshaun Watson",
+          "pos": "QB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Michael Burton",
+          "pos": "FB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Denzel Boston",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Derek Barnett",
+          "pos": "DE",
+          "status": "Questionable"
+        },
+        {
+          "name": "Malachi Corley",
+          "pos": "WR",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "WSH": {
+      "abbr": "WSH",
+      "record": "5-5-1",
+      "pointsFor": 22.3,
+      "pointsAgainst": 23.6,
+      "results": [
+        "W1 L 22-24 @ PHI",
+        "W2 L 20-37 @ DAL",
+        "W3 W 33-31 vs SEA",
+        "W4 L 13-30 vs IND (neutral)",
+        "W5 T 27-27 vs NYG",
+        "W6 L 17-23 @ SF",
+        "W8 W 27-10 vs PHI",
+        "W9 L 13-20 vs LAR",
+        "W10 W 24-21 @ NYG",
+        "W11 W 22-20 vs CIN",
+        "W12 W 27-17 @ ARI"
+      ],
+      "lastSeason": {
+        "record": "5-12",
+        "pointsFor": 20.9,
+        "pointsAgainst": 26.5
+      },
+      "rating": {
+        "power": -1.2,
+        "offense": -0.7,
+        "defense": -0.7,
+        "rank": 20,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Dyami Brown",
+          "pos": "WR",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "status": "Doubtful"
+        },
+        {
+          "name": "Amik Robertson",
+          "pos": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Luke McCaffrey",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Treylon Burks",
+          "pos": "WR",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "TEN": {
+      "abbr": "TEN",
+      "record": "1-10",
+      "pointsFor": 19.7,
+      "pointsAgainst": 29.7,
+      "results": [
+        "W1 L 10-23 vs NYJ",
+        "W2 L 20-24 vs PHI",
+        "W3 L 7-12 @ NYG",
+        "W4 L 18-24 @ BAL",
+        "W5 L 3-26 vs HOU",
+        "W6 W 26-20 @ IND",
+        "W7 L 24-27 vs CLE",
+        "W8 L 36-43 @ CIN",
+        "W10 L 23-40 vs JAX",
+        "W11 L 30-51 @ DAL",
+        "W12 L 20-37 @ JAX"
+      ],
+      "lastSeason": {
+        "record": "3-14",
+        "pointsFor": 16.7,
+        "pointsAgainst": 28.1
+      },
+      "rating": {
+        "power": -7.6,
+        "offense": -2.7,
+        "defense": -4.1,
+        "rank": 32,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Fernando Carmona",
+          "pos": "G",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Alontae Taylor",
+          "pos": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Chandler Zavala",
+          "pos": "G",
+          "status": "Questionable"
+        },
+        {
+          "name": "Cor'Dale Flott",
+          "pos": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Terrell Burgess",
+          "pos": "S",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "GB": {
+      "abbr": "GB",
+      "record": "6-5",
+      "pointsFor": 21.7,
+      "pointsAgainst": 22.5,
+      "results": [
+        "W1 L 22-39 @ MIN",
+        "W2 W 20-17 @ NYJ",
+        "W3 L 14-35 vs ATL",
+        "W4 W 17-14 @ TB",
+        "W5 W 31-7 vs CHI",
+        "W6 W 23-13 vs DAL",
+        "W7 L 17-20 @ DET",
+        "W8 W 27-19 vs CAR",
+        "W9 W 45-27 @ NE",
+        "W10 L 10-30 vs MIN",
+        "W12 L 13-26 @ LAR"
+      ],
+      "lastSeason": {
+        "record": "9-7-1",
+        "pointsFor": 23,
+        "pointsAgainst": 21.2
+      },
+      "rating": {
+        "power": 0.8,
+        "offense": -0.5,
+        "defense": 1,
+        "rank": 15,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Luke Musgrave",
+          "pos": "TE",
+          "status": "Out"
+        },
+        {
+          "name": "Barryn Sorrell",
+          "pos": "DE",
+          "status": "Questionable"
+        },
+        {
+          "name": "Christian Watson",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Josh Jacobs",
+          "pos": "RB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Zaire Franklin",
+          "pos": "LB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "NO": {
+      "abbr": "NO",
+      "record": "3-8",
+      "pointsFor": 20.4,
+      "pointsAgainst": 25.1,
+      "results": [
+        "W1 L 30-31 @ DET",
+        "W2 W 24-17 @ BAL",
+        "W3 L 27-35 vs LV",
+        "W4 L 24-45 vs ATL",
+        "W5 L 13-23 vs MIN",
+        "W6 W 34-27 @ NYG",
+        "W7 L 10-16 vs PIT (neutral)",
+        "W9 W 23-22 vs CLE",
+        "W10 L 17-20 vs CAR",
+        "W11 L 13-21 @ CHI",
+        "W12 L 9-19 @ CIN"
+      ],
+      "lastSeason": {
+        "record": "6-11",
+        "pointsFor": 18,
+        "pointsAgainst": 22.5
+      },
+      "rating": {
+        "power": -3.8,
+        "offense": -2.3,
+        "defense": -1,
+        "rank": 26,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Tyler Shough",
+          "pos": "QB",
+          "status": "Out"
+        },
+        {
+          "name": "Asim Richards",
+          "pos": "OT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Juwan Johnson",
+          "pos": "TE",
+          "status": "Questionable"
+        },
+        {
+          "name": "Quincy Riley",
+          "pos": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Taliese Fuaga",
+          "pos": "OT",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "SF": {
+      "abbr": "SF",
+      "record": "10-1",
+      "pointsFor": 30.5,
+      "pointsAgainst": 20.3,
+      "results": [
+        "W1 W 27-7 vs LAR (neutral)",
+        "W2 W 35-13 vs MIA",
+        "W3 W 36-30 vs ARI",
+        "W4 W 24-14 vs DEN",
+        "W5 W 32-29 @ SEA",
+        "W6 W 23-17 vs WSH",
+        "W7 L 20-29 @ ATL",
+        "W9 W 38-17 vs LV",
+        "W10 W 46-40 @ DAL",
+        "W11 W 35-10 vs MIN (neutral)",
+        "W12 W 20-17 vs SEA"
+      ],
+      "lastSeason": {
+        "record": "12-5",
+        "pointsFor": 25.7,
+        "pointsAgainst": 21.8
+      },
+      "rating": {
+        "power": 6.5,
+        "offense": 4.6,
+        "defense": 1.3,
+        "rank": 2,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Brock Purdy",
+          "pos": "QB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Dominick Puni",
+          "pos": "G",
+          "status": "Doubtful"
+        },
+        {
+          "name": "Deebo Samuel Sr.",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jordan Watkins",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Renardo Green",
+          "pos": "CB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "NYG": {
+      "abbr": "NYG",
+      "record": "7-3-1",
+      "pointsFor": 23.6,
+      "pointsAgainst": 22.2,
+      "results": [
+        "W1 W 28-20 vs DAL",
+        "W2 L 6-28 @ LAR",
+        "W3 W 12-7 vs TEN",
+        "W4 W 36-24 vs ARI",
+        "W5 T 27-27 @ WSH",
+        "W6 L 27-34 vs NO",
+        "W7 W 27-21 @ HOU",
+        "W9 W 19-11 @ PHI",
+        "W10 L 21-24 vs WSH",
+        "W11 W 23-18 vs JAX",
+        "W12 W 34-30 @ IND"
+      ],
+      "lastSeason": {
+        "record": "4-13",
+        "pointsFor": 22.4,
+        "pointsAgainst": 25.8
+      },
+      "rating": {
+        "power": -0.1,
+        "offense": -0.4,
+        "defense": -0.1,
+        "rank": 16,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Jameis Winston",
+          "pos": "QB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Dru Phillips",
+          "pos": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Elijah Campbell",
+          "pos": "S",
+          "status": "Questionable"
+        },
+        {
+          "name": "Francis Mauigoa",
+          "pos": "OT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Shelby Harris",
+          "pos": "DT",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "LAC": {
+      "abbr": "LAC",
+      "record": "1-10",
+      "pointsFor": 16.2,
+      "pointsAgainst": 27.4,
+      "results": [
+        "W1 L 14-26 vs ARI",
+        "W2 L 14-26 vs LV",
+        "W3 L 16-24 @ BUF",
+        "W4 L 23-30 @ SEA",
+        "W5 L 17-23 vs DEN",
+        "W6 L 6-22 @ KC",
+        "W8 L 9-24 @ LAR",
+        "W9 L 22-44 vs HOU",
+        "W10 W 23-20 @ BAL",
+        "W11 L 24-27 vs NYJ",
+        "W12 L 10-35 vs NE"
+      ],
+      "lastSeason": {
+        "record": "11-6",
+        "pointsFor": 21.6,
+        "pointsAgainst": 20
+      },
+      "rating": {
+        "power": -5.7,
+        "offense": -3.6,
+        "defense": -1.9,
+        "rank": 29,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Akheem Mesidor",
+          "pos": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Brenen Thompson",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Daiyan Henley",
+          "pos": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Keaton Mitchell",
+          "pos": "RB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Tarheeb Still",
+          "pos": "CB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "TB": {
+      "abbr": "TB",
+      "record": "3-8",
+      "pointsFor": 22.1,
+      "pointsAgainst": 22.5,
+      "results": [
+        "W1 L 27-33 @ CIN",
+        "W2 L 19-23 vs CLE",
+        "W3 L 16-23 vs MIN",
+        "W4 L 14-17 vs GB",
+        "W5 W 24-16 @ DAL",
+        "W6 L 19-26 vs PIT",
+        "W7 W 43-13 @ CAR",
+        "W8 W 16-0 vs ATL",
+        "W9 L 24-27 @ CHI",
+        "W11 L 21-31 @ DET",
+        "W12 L 20-38 vs CAR"
+      ],
+      "lastSeason": {
+        "record": "8-9",
+        "pointsFor": 22.4,
+        "pointsAgainst": 24.2
+      },
+      "rating": {
+        "power": -1.1,
+        "offense": -0.6,
+        "defense": 0.5,
+        "rank": 19,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Jalen McMillan",
+          "pos": "WR",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Josh Hayes",
+          "pos": "CB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Antoine Winfield Jr.",
+          "pos": "S",
+          "status": "Questionable"
+        },
+        {
+          "name": "Kenny Gainwell",
+          "pos": "RB",
+          "status": "Questionable"
+        },
+        {
+          "name": "SirVocea Dennis",
+          "pos": "LB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "MIA": {
+      "abbr": "MIA",
+      "record": "1-10",
+      "pointsFor": 15.4,
+      "pointsAgainst": 24.8,
+      "results": [
+        "W1 L 13-27 @ LV",
+        "W2 L 13-35 @ SF",
+        "W3 L 10-24 vs KC",
+        "W4 L 10-15 @ MIN",
+        "W5 L 24-31 vs CIN",
+        "W7 W 28-25 @ NYJ",
+        "W8 L 19-24 vs NE",
+        "W9 L 9-19 vs DET",
+        "W10 L 22-24 @ IND",
+        "W11 L 9-26 @ BUF",
+        "W12 L 12-23 vs NYJ"
+      ],
+      "lastSeason": {
+        "record": "7-10",
+        "pointsFor": 20.4,
+        "pointsAgainst": 24.9
+      },
+      "rating": {
+        "power": -6.1,
+        "offense": -4.5,
+        "defense": -0.7,
+        "rank": 30,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Malik Washington",
+          "pos": "WR",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Ronnie Harrison Jr.",
+          "pos": "LB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Bradley Pinion",
+          "pos": "P",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jared Wayne",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "JuJu Brents",
+          "pos": "CB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "DEN": {
+      "abbr": "DEN",
+      "record": "8-3",
+      "pointsFor": 21.9,
+      "pointsAgainst": 21.5,
+      "results": [
+        "W1 L 10-31 @ KC",
+        "W2 W 20-13 vs JAX",
+        "W3 W 30-26 vs LAR",
+        "W4 L 14-24 @ SF",
+        "W5 W 23-17 @ LAC",
+        "W6 W 17-14 vs SEA",
+        "W7 W 30-16 @ ARI",
+        "W8 W 28-24 vs KC",
+        "W9 W 26-21 @ CAR",
+        "W11 W 38-24 vs LV",
+        "W12 L 5-27 @ PIT"
+      ],
+      "lastSeason": {
+        "record": "14-3",
+        "pointsFor": 23.6,
+        "pointsAgainst": 18.3
+      },
+      "rating": {
+        "power": 3,
+        "offense": 0,
+        "defense": 1.7,
+        "rank": 11,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Caleb Lohner",
+          "pos": "TE",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Eyioma Uwazurike",
+          "pos": "DE",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Jonah Elliss",
+          "pos": "LB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Sai'vion Jones",
+          "pos": "DE",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Taylor Rapp",
+          "pos": "S",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "PHI": {
+      "abbr": "PHI",
+      "record": "4-7",
+      "pointsFor": 18.7,
+      "pointsAgainst": 25,
+      "results": [
+        "W1 W 24-22 vs WSH",
+        "W2 W 24-20 @ TEN",
+        "W3 L 7-27 @ CHI",
+        "W4 L 20-24 vs LAR",
+        "W5 L 17-19 vs JAX (neutral)",
+        "W6 L 14-25 vs CAR",
+        "W7 L 21-38 vs DAL",
+        "W8 L 10-27 @ WSH",
+        "W9 L 11-19 vs NYG",
+        "W11 W 19-16 vs PIT",
+        "W12 W 39-38 @ DAL"
+      ],
+      "lastSeason": {
+        "record": "11-6",
+        "pointsFor": 22.3,
+        "pointsAgainst": 19.1
+      },
+      "rating": {
+        "power": -3,
+        "offense": -2.9,
+        "defense": 0.2,
+        "rank": 23,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Arnold Ebiketie",
+          "pos": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Dallas Goedert",
+          "pos": "TE",
+          "status": "Questionable"
+        },
+        {
+          "name": "DeVonta Smith",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Gabe Hall",
+          "pos": "DT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jonathan Jones",
+          "pos": "CB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "ARI": {
+      "abbr": "ARI",
+      "record": "3-9",
+      "pointsFor": 17.3,
+      "pointsAgainst": 29.2,
+      "results": [
+        "W1 W 26-14 @ LAC",
+        "W2 L 7-31 vs SEA",
+        "W3 L 30-36 @ SF",
+        "W4 L 24-36 @ NYG",
+        "W5 L 21-45 vs DET",
+        "W6 W 18-16 @ LAR",
+        "W7 L 16-30 vs DEN",
+        "W8 W 33-30 @ DAL",
+        "W9 L 3-17 @ SEA",
+        "W10 L 6-34 vs LAR",
+        "W11 L 7-34 @ KC",
+        "W12 L 17-27 vs WSH"
+      ],
+      "lastSeason": {
+        "record": "3-14",
+        "pointsFor": 20.9,
+        "pointsAgainst": 28.7
+      },
+      "rating": {
+        "power": -6.3,
+        "offense": -2.8,
+        "defense": -3.4,
+        "rank": 31,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Cody Simon",
+          "pos": "LB",
+          "status": "Out"
+        },
+        {
+          "name": "Bam Knight",
+          "pos": "RB",
+          "status": "Doubtful"
+        },
+        {
+          "name": "Harrison Wallace III",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jon Gaines II",
+          "pos": "G",
+          "status": "Questionable"
+        },
+        {
+          "name": "Zaven Collins",
+          "pos": "LB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "CAR": {
+      "abbr": "CAR",
+      "record": "6-5",
+      "pointsFor": 26.5,
+      "pointsAgainst": 26.3,
+      "results": [
+        "W1 L 37-59 vs CHI",
+        "W2 W 34-3 @ ATL",
+        "W3 L 18-21 @ CLE",
+        "W4 W 32-26 vs DET",
+        "W6 W 25-14 @ PHI",
+        "W7 L 13-43 vs TB",
+        "W8 L 19-27 @ GB",
+        "W9 L 21-26 vs DEN",
+        "W10 W 20-17 @ NO",
+        "W11 W 35-33 vs BAL",
+        "W12 W 38-20 @ TB"
+      ],
+      "lastSeason": {
+        "record": "8-9",
+        "pointsFor": 18.3,
+        "pointsAgainst": 22.4
+      },
+      "rating": {
+        "power": -0.6,
+        "offense": 1.3,
+        "defense": -2.1,
+        "rank": 17,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Brady Christensen",
+          "pos": "G",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Jaycee Horn",
+          "pos": "CB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Jonathon Brooks",
+          "pos": "RB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Bobby Okereke",
+          "pos": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Patrick Jones II",
+          "pos": "LB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "MIN": {
+      "abbr": "MIN",
+      "record": "8-3",
+      "pointsFor": 19.5,
+      "pointsAgainst": 15.9,
+      "results": [
+        "W1 W 39-22 vs GB",
+        "W2 W 9-3 @ CHI",
+        "W3 W 23-16 @ TB",
+        "W4 W 15-10 vs MIA",
+        "W5 W 23-13 @ NO",
+        "W7 W 16-10 vs IND",
+        "W8 L 15-19 @ DET",
+        "W9 L 6-23 vs BUF",
+        "W10 W 30-10 @ GB",
+        "W11 L 10-35 vs SF (neutral)",
+        "W12 W 28-14 vs ATL"
+      ],
+      "lastSeason": {
+        "record": "9-8",
+        "pointsFor": 20.2,
+        "pointsAgainst": 19.6
+      },
+      "rating": {
+        "power": 3.2,
+        "offense": -2.3,
+        "defense": 4.8,
+        "rank": 10,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Bo Richter",
+          "pos": "LB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Blake Cashman",
+          "pos": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Christian Darrisaw",
+          "pos": "OT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Isaiah Rodgers",
+          "pos": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jordan Addison",
+          "pos": "WR",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "BUF": {
+      "abbr": "BUF",
+      "record": "10-1",
+      "pointsFor": 29.6,
+      "pointsAgainst": 19.8,
+      "results": [
+        "W1 W 36-31 @ HOU",
+        "W2 W 41-31 vs DET",
+        "W3 W 24-16 vs LAC",
+        "W4 L 26-29 vs NE",
+        "W5 W 37-34 @ LAR",
+        "W6 W 33-30 @ LV",
+        "W8 W 36-10 vs BAL",
+        "W9 W 23-6 @ MIN",
+        "W10 W 31-12 @ NYJ",
+        "W11 W 26-9 vs MIA",
+        "W12 W 13-10 vs KC"
+      ],
+      "lastSeason": {
+        "record": "12-5",
+        "pointsFor": 28.3,
+        "pointsAgainst": 21.5
+      },
+      "rating": {
+        "power": 7.1,
+        "offense": 4.6,
+        "defense": 1.5,
+        "rank": 1,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Dorian Strong",
+          "pos": "CB",
+          "status": "Out"
+        },
+        {
+          "name": "Ar'maj Reed-Adams",
+          "pos": "G",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Joshua Palmer",
+          "pos": "WR",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Zane Durant",
+          "pos": "DT",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Christian Benford",
+          "pos": "CB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "NE": {
+      "abbr": "NE",
+      "record": "6-5",
+      "pointsFor": 23.3,
+      "pointsAgainst": 22.9,
+      "results": [
+        "W1 L 10-13 @ SEA",
+        "W2 W 20-3 vs PIT",
+        "W3 L 6-35 @ JAX",
+        "W4 W 29-26 @ BUF",
+        "W5 W 45-17 vs LV",
+        "W6 W 26-19 vs NYJ",
+        "W7 L 24-30 @ CHI",
+        "W8 W 24-19 @ MIA",
+        "W9 L 27-45 vs GB",
+        "W10 L 10-35 vs DET (neutral)",
+        "W12 W 35-10 @ LAC"
+      ],
+      "lastSeason": {
+        "record": "14-3",
+        "pointsFor": 28.8,
+        "pointsAgainst": 18.8
+      },
+      "rating": {
+        "power": 1.6,
+        "offense": 0.9,
+        "defense": 0.6,
+        "rank": 14,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Drake Maye",
+          "pos": "QB",
+          "status": "Out"
+        },
+        {
+          "name": "A.J. Brown",
+          "pos": "WR",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Carlton Davis III",
+          "pos": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Mack Hollins",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Walter Rouse",
+          "pos": "OL",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "HOU": {
+      "abbr": "HOU",
+      "record": "5-6",
+      "pointsFor": 25.9,
+      "pointsAgainst": 22.3,
+      "results": [
+        "W1 L 31-36 vs BUF",
+        "W2 L 6-20 vs CIN",
+        "W3 L 17-19 @ IND",
+        "W4 L 30-34 vs DAL",
+        "W5 W 26-3 @ TEN",
+        "W6 W 34-31 vs JAX (neutral)",
+        "W7 L 21-27 vs NYG",
+        "W9 W 44-22 @ LAC",
+        "W10 L 24-27 @ CLE",
+        "W11 W 26-3 vs IND",
+        "W12 W 26-23 vs BAL"
+      ],
+      "lastSeason": {
+        "record": "12-5",
+        "pointsFor": 23.8,
+        "pointsAgainst": 17.4
+      },
+      "rating": {
+        "power": 2,
+        "offense": 1,
+        "defense": 1.4,
+        "rank": 13,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Azeez Al-Shaair",
+          "pos": "LB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Brevin Jordan",
+          "pos": "TE",
+          "status": "Questionable"
+        },
+        {
+          "name": "Danielle Hunter",
+          "pos": "DE",
+          "status": "Questionable"
+        },
+        {
+          "name": "Kayshon Boutte",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Keylan Rutledge",
+          "pos": "G",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "PIT": {
+      "abbr": "PIT",
+      "record": "7-4",
+      "pointsFor": 21.9,
+      "pointsAgainst": 18.7,
+      "results": [
+        "W1 W 20-13 vs ATL",
+        "W2 L 3-20 @ NE",
+        "W3 W 30-27 vs CIN",
+        "W4 L 24-27 @ CLE",
+        "W5 W 34-22 vs IND",
+        "W6 W 26-19 @ TB",
+        "W7 W 16-10 vs NO (neutral)",
+        "W8 W 27-6 vs CLE",
+        "W10 L 18-38 @ CIN",
+        "W11 L 16-19 @ PHI",
+        "W12 W 27-5 vs DEN"
+      ],
+      "lastSeason": {
+        "record": "10-7",
+        "pointsFor": 23.4,
+        "pointsAgainst": 22.8
+      },
+      "rating": {
+        "power": 2.2,
+        "offense": -0.6,
+        "defense": 2.1,
+        "rank": 12,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Derrick Harmon",
+          "pos": "DT",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Alex Highsmith",
+          "pos": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Brandin Echols",
+          "pos": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Cole Holcomb",
+          "pos": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jack Sawyer",
+          "pos": "LB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "DAL": {
+      "abbr": "DAL",
+      "record": "5-7",
+      "pointsFor": 31.3,
+      "pointsAgainst": 29.3,
+      "results": [
+        "W1 L 20-28 @ NYG",
+        "W2 W 37-20 vs WSH",
+        "W3 L 31-34 vs BAL (neutral)",
+        "W4 W 34-30 @ HOU",
+        "W5 L 16-24 vs TB",
+        "W6 L 13-23 @ GB",
+        "W7 W 38-21 @ PHI",
+        "W8 L 30-33 vs ARI",
+        "W9 W 27-23 @ IND",
+        "W10 L 40-46 vs SF",
+        "W11 W 51-30 vs TEN",
+        "W12 L 38-39 vs PHI"
+      ],
+      "lastSeason": {
+        "record": "7-9-1",
+        "pointsFor": 27.7,
+        "pointsAgainst": 30.1
+      },
+      "rating": {
+        "power": -1,
+        "offense": 4.9,
+        "defense": -5.1,
+        "rank": 18,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Malachi Lawrence",
+          "pos": "LB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "T.J. Bass",
+          "pos": "G",
+          "status": "Doubtful"
+        },
+        {
+          "name": "Jonathan Mingo",
+          "pos": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "P.J. Locke",
+          "pos": "S",
+          "status": "Questionable"
+        },
+        {
+          "name": "Tyler Booker",
+          "pos": "G",
+          "status": "Questionable"
+        }
+      ]
+    },
+    "SEA": {
+      "abbr": "SEA",
+      "record": "6-5",
+      "pointsFor": 21.8,
+      "pointsAgainst": 17.7,
+      "results": [
+        "W1 W 13-10 vs NE",
+        "W2 W 31-7 @ ARI",
+        "W3 L 31-33 @ WSH",
+        "W4 W 30-23 vs LAC",
+        "W5 L 29-32 vs SF",
+        "W6 L 14-17 @ DEN",
+        "W7 W 20-3 vs KC",
+        "W8 L 17-34 vs CHI",
+        "W9 W 17-3 vs ARI",
+        "W10 W 21-13 @ LV",
+        "W12 L 17-20 @ SF"
+      ],
+      "lastSeason": {
+        "record": "14-3",
+        "pointsFor": 28.4,
+        "pointsAgainst": 17.2
+      },
+      "rating": {
+        "power": 4,
+        "offense": -0.1,
+        "defense": 3.9,
+        "rank": 8,
+        "of": 32
+      },
+      "injuries": [
+        {
+          "name": "Drew Lock",
+          "pos": "QB",
+          "status": "Injured Reserve"
+        },
+        {
+          "name": "Abraham Lucas",
+          "pos": "OT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Chris Stoll",
+          "pos": "LS",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jarran Reed",
+          "pos": "DT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Quenton Nelson",
+          "pos": "G",
+          "status": "Questionable"
+        }
+      ]
+    }
+  },
+  "track": "v4",
+  "params": {
+    "elo": {
+      "k": 20,
+      "carry": 0.6,
+      "home": 1.5,
+      "perPoint": 25
+    },
+    "ridge": {
+      "lambda": 9,
+      "carry": 0.45,
+      "home": 1.5,
+      "sweeps": 12
+    },
+    "sigma": 11,
+    "basePoints": 22.5
+  },
+  "math": {
+    "KC@LAR": {
+      "margin": 2.2,
+      "total": 41.8,
+      "homePoints": 22,
+      "awayPoints": 19.8,
+      "homeWin": 0.58
+    },
+    "DET@ATL": {
+      "margin": -6,
+      "total": 50.9,
+      "homePoints": 22.5,
+      "awayPoints": 28.5,
+      "homeWin": 0.293
+    },
+    "JAX@CHI": {
+      "margin": 0.1,
+      "total": 48.9,
+      "homePoints": 24.5,
+      "awayPoints": 24.4,
+      "homeWin": 0.502
+    },
+    "CIN@CLE": {
+      "margin": -5.1,
+      "total": 44.7,
+      "homePoints": 19.8,
+      "awayPoints": 24.9,
+      "homeWin": 0.322
+    },
+    "WSH@TEN": {
+      "margin": -4.9,
+      "total": 47.4,
+      "homePoints": 21.2,
+      "awayPoints": 26.2,
+      "homeWin": 0.327
+    },
+    "GB@NO": {
+      "margin": -3.1,
+      "total": 43.3,
+      "homePoints": 20.1,
+      "awayPoints": 23.2,
+      "homeWin": 0.388
+    },
+    "SF@NYG": {
+      "margin": -5.1,
+      "total": 49,
+      "homePoints": 22,
+      "awayPoints": 27,
+      "homeWin": 0.322
+    },
+    "LAC@TB": {
+      "margin": 6.1,
+      "total": 43.2,
+      "homePoints": 24.6,
+      "awayPoints": 18.6,
+      "homeWin": 0.709
+    },
+    "MIA@DEN": {
+      "margin": 10.6,
+      "total": 40.5,
+      "homePoints": 25.6,
+      "awayPoints": 14.9,
+      "homeWin": 0.833
+    },
+    "PHI@ARI": {
+      "margin": -1.8,
+      "total": 43.5,
+      "homePoints": 20.8,
+      "awayPoints": 22.6,
+      "homeWin": 0.434
+    },
+    "CAR@MIN": {
+      "margin": 5.3,
+      "total": 42.3,
+      "homePoints": 23.8,
+      "awayPoints": 18.5,
+      "homeWin": 0.685
+    },
+    "BUF@NE": {
+      "margin": -4,
+      "total": 49.3,
+      "homePoints": 22.6,
+      "awayPoints": 26.7,
+      "homeWin": 0.357
+    },
+    "HOU@PIT": {
+      "margin": 1.7,
+      "total": 42.9,
+      "homePoints": 22.3,
+      "awayPoints": 20.6,
+      "homeWin": 0.563
+    },
+    "DAL@SEA": {
+      "margin": 6.5,
+      "total": 52,
+      "homePoints": 29.2,
+      "awayPoints": 22.8,
+      "homeWin": 0.722
+    }
+  },
+  "market": {
+    "KC@LAR": {
+      "homeLine": 2.5,
+      "total": 42.5,
+      "details": "KC -2.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "CIN@CLE": {
+      "homeLine": 6.5,
+      "total": 42.5,
+      "details": "CIN -6.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "DET@ATL": {
+      "homeLine": 5.5,
+      "total": 54.5,
+      "details": "DET -5.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "GB@NO": {
+      "homeLine": 6.5,
+      "total": 43.5,
+      "details": "GB -6.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "JAX@CHI": {
+      "homeLine": -3.5,
+      "total": 45.5,
+      "details": "CHI -3.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "LAC@TB": {
+      "homeLine": -7,
+      "total": 40.5,
+      "details": "TB -7",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "SF@NYG": {
+      "homeLine": 6.5,
+      "total": 45.5,
+      "details": "SF -6.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "WSH@TEN": {
+      "homeLine": 4.5,
+      "total": 44.5,
+      "details": "WSH -4.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "MIA@DEN": {
+      "homeLine": -16.5,
+      "total": 36.5,
+      "details": "DEN -16.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "PHI@ARI": {
+      "homeLine": 4.5,
+      "total": 38.5,
+      "details": "PHI -4.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "BUF@NE": {
+      "homeLine": 9.5,
+      "total": 42.5,
+      "details": "BUF -9.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "CAR@MIN": {
+      "homeLine": -6.5,
+      "total": 43.5,
+      "details": "MIN -6.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "HOU@PIT": {
+      "homeLine": 2.5,
+      "total": 39.5,
+      "details": "HOU -2.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    },
+    "DAL@SEA": {
+      "homeLine": -6.5,
+      "total": 51.5,
+      "details": "SEA -6.5",
+      "provider": "DraftKings",
+      "fetchedAt": "2026-12-02T15:01:12.495Z"
+    }
+  }
+}
