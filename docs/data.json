@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-08T13:00:22.824Z",
+  "generatedAt": "2026-12-08T15:00:29.956Z",
   "contestants": [
     {
       "id": "gpt",
@@ -118598,11 +118598,1508 @@
           "text": "YOUR SCORECARD (57 graded games, weeks 5 to 8)\n  Record: 35-21 straight up, 28-25 against the spread, 29-28 on totals.\n  Margin miss: 10.1 points a game. The MODEL line on its own missed by 9.7 on the same games.\n  Confidence: 50-59%: you averaged 57% and won 56% (16 picks); 60-69%: you averaged 64% and won 65% (37 picks); 70-79%: too few picks to say (3); 80% and up: too few picks to say (0).\n  MODEL line: you picked the same winner as it in 52 of 57 games. In the 9 games where you moved 2 or more points off its margin, you missed by 15.1 and it missed by 12.6.\n  Home teams: you picked the home team in 33 of 57 games; the home team won 26.\n  Totals: your predicted totals averaged 47.0 points; the real totals averaged 46.0.\n  Margins: you had your winners ahead by 4.5 on average; those teams finished 2.8 ahead on average."
         }
       }
+    },
+    {
+      "week": 14,
+      "games": [
+        {
+          "key": "MIN@NE",
+          "away": "MIN",
+          "home": "NE",
+          "kickoff": "2026-12-11T01:15:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": 5.5,
+            "total": 39.5,
+            "homeMoneyline": 196,
+            "awayMoneyline": -237,
+            "details": "MIN -5.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "MIN",
+              "record": "9-3",
+              "homeRecord": "5-1",
+              "roadRecord": "4-1",
+              "pointsFor": 20.3,
+              "pointsAgainst": 16,
+              "streak": "W2",
+              "restDays": 4,
+              "results": [
+                "W1 W 39-22 vs GB",
+                "W2 W 9-3 @ CHI",
+                "W3 W 23-16 @ TB",
+                "W4 W 15-10 vs MIA",
+                "W5 W 23-13 @ NO",
+                "W7 W 16-10 vs IND",
+                "W8 L 15-19 @ DET",
+                "W9 L 6-23 vs BUF",
+                "W10 W 30-10 @ GB",
+                "W11 L 10-35 vs SF (neutral)",
+                "W12 W 28-14 vs ATL",
+                "W13 W 30-17 vs CAR"
+              ]
+            },
+            "home": {
+              "abbr": "NE",
+              "record": "7-5",
+              "homeRecord": "4-1",
+              "roadRecord": "3-3",
+              "pointsFor": 23.5,
+              "pointsAgainst": 23,
+              "streak": "W2",
+              "restDays": 4,
+              "results": [
+                "W1 L 10-13 @ SEA",
+                "W2 W 20-3 vs PIT",
+                "W3 L 6-35 @ JAX",
+                "W4 W 29-26 @ BUF",
+                "W5 W 45-17 vs LV",
+                "W6 W 26-19 vs NYJ",
+                "W7 L 24-30 @ CHI",
+                "W8 W 24-19 @ MIA",
+                "W9 L 27-45 vs GB",
+                "W10 L 10-35 vs DET (neutral)",
+                "W12 W 35-10 @ LAC",
+                "W13 W 26-24 vs BUF"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 24,
+              "home_score": 20,
+              "winner": "MIN",
+              "confidence": 0.58,
+              "reason": "Vikings have a slight edge in recent form",
+              "factors": [
+                "MIN recent form",
+                "NE inconsistent offense",
+                "MIN strong defense"
+              ],
+              "first_half": "MIN"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "NE"
+            },
+            "base-favorite": {
+              "away_score": 23,
+              "home_score": 20,
+              "confidence": 0.65,
+              "winner": "MIN"
+            }
+          }
+        },
+        {
+          "key": "ATL@CLE",
+          "away": "ATL",
+          "home": "CLE",
+          "kickoff": "2026-12-13T18:00:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": -4.5,
+            "total": 36.5,
+            "homeMoneyline": -219,
+            "awayMoneyline": 182,
+            "details": "CLE -4.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "ATL",
+              "record": "3-9",
+              "homeRecord": "1-5",
+              "roadRecord": "2-3",
+              "pointsFor": 18.9,
+              "pointsAgainst": 25.5,
+              "streak": "L5",
+              "restDays": 7,
+              "results": [
+                "W1 L 13-20 @ PIT",
+                "W2 L 3-34 vs CAR",
+                "W3 W 35-14 @ GB",
+                "W4 W 45-24 @ NO",
+                "W5 L 23-30 vs BAL",
+                "W6 L 23-31 vs CHI",
+                "W7 W 29-20 vs SF",
+                "W8 L 0-16 @ TB",
+                "W9 L 17-34 vs CIN (neutral)",
+                "W10 L 13-35 vs KC",
+                "W12 L 14-28 @ MIN",
+                "W13 L 12-20 vs DET"
+              ]
+            },
+            "home": {
+              "abbr": "CLE",
+              "record": "7-5",
+              "homeRecord": "5-1",
+              "roadRecord": "2-4",
+              "pointsFor": 19,
+              "pointsAgainst": 20.5,
+              "streak": "W1",
+              "restDays": 7,
+              "results": [
+                "W1 L 10-34 @ JAX",
+                "W2 W 23-19 @ TB",
+                "W3 W 21-18 vs CAR",
+                "W4 W 27-24 vs PIT",
+                "W5 L 12-17 @ NYJ",
+                "W6 W 13-10 vs BAL",
+                "W7 W 27-24 @ TEN",
+                "W8 L 6-27 @ PIT",
+                "W9 L 22-23 @ NO",
+                "W10 W 27-24 vs HOU",
+                "W12 L 13-16 vs LV",
+                "W13 W 27-10 vs CIN"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 17,
+              "home_score": 24,
+              "winner": "CLE",
+              "confidence": 0.62,
+              "reason": "Browns have home advantage and better recent form",
+              "factors": [
+                "CLE home advantage",
+                "ATL struggling offense",
+                "CLE strong defense"
+              ],
+              "first_half": "CLE"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "CLE"
+            },
+            "base-favorite": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.65,
+              "winner": "CLE"
+            }
+          }
+        },
+        {
+          "key": "CHI@MIA",
+          "away": "CHI",
+          "home": "MIA",
+          "kickoff": "2026-12-13T18:00:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": 16.5,
+            "total": 43.5,
+            "homeMoneyline": 1180,
+            "awayMoneyline": -2500,
+            "details": "CHI -16.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "CHI",
+              "record": "10-2",
+              "homeRecord": "6-1",
+              "roadRecord": "4-1",
+              "pointsFor": 27.3,
+              "pointsAgainst": 20.1,
+              "streak": "W7",
+              "restDays": 7,
+              "results": [
+                "W1 W 59-37 @ CAR",
+                "W2 L 3-9 vs MIN",
+                "W3 W 27-7 vs PHI",
+                "W4 W 23-12 vs NYJ",
+                "W5 L 7-31 @ GB",
+                "W6 W 31-23 @ ATL",
+                "W7 W 30-24 vs NE",
+                "W8 W 34-17 @ SEA",
+                "W9 W 27-24 vs TB",
+                "W11 W 21-13 vs NO",
+                "W12 W 39-35 @ DET",
+                "W13 W 27-9 vs JAX"
+              ]
+            },
+            "home": {
+              "abbr": "MIA",
+              "record": "1-11",
+              "homeRecord": "0-5",
+              "roadRecord": "1-6",
+              "pointsFor": 14.9,
+              "pointsAgainst": 26.2,
+              "streak": "L6",
+              "restDays": 7,
+              "results": [
+                "W1 L 13-27 @ LV",
+                "W2 L 13-35 @ SF",
+                "W3 L 10-24 vs KC",
+                "W4 L 10-15 @ MIN",
+                "W5 L 24-31 vs CIN",
+                "W7 W 28-25 @ NYJ",
+                "W8 L 19-24 vs NE",
+                "W9 L 9-19 vs DET",
+                "W10 L 22-24 @ IND",
+                "W11 L 9-26 @ BUF",
+                "W12 L 12-23 vs NYJ",
+                "W13 L 10-41 @ DEN"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 31,
+              "home_score": 17,
+              "winner": "CHI",
+              "confidence": 0.83,
+              "reason": "Bears are on a strong winning streak",
+              "factors": [
+                "CHI strong offense",
+                "MIA poor defense",
+                "CHI recent form"
+              ],
+              "first_half": "CHI"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "MIA"
+            },
+            "base-favorite": {
+              "away_score": 23,
+              "home_score": 20,
+              "confidence": 0.65,
+              "winner": "CHI"
+            }
+          }
+        },
+        {
+          "key": "DEN@NYJ",
+          "away": "DEN",
+          "home": "NYJ",
+          "kickoff": "2026-12-13T18:00:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": 3,
+            "total": 42.5,
+            "homeMoneyline": 149,
+            "awayMoneyline": -177,
+            "details": "DEN -3",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "DEN",
+              "record": "9-3",
+              "homeRecord": "6-0",
+              "roadRecord": "3-3",
+              "pointsFor": 23.5,
+              "pointsAgainst": 20.6,
+              "streak": "W1",
+              "restDays": 7,
+              "results": [
+                "W1 L 10-31 @ KC",
+                "W2 W 20-13 vs JAX",
+                "W3 W 30-26 vs LAR",
+                "W4 L 14-24 @ SF",
+                "W5 W 23-17 @ LAC",
+                "W6 W 17-14 vs SEA",
+                "W7 W 30-16 @ ARI",
+                "W8 W 28-24 vs KC",
+                "W9 W 26-21 @ CAR",
+                "W11 W 38-24 vs LV",
+                "W12 L 5-27 @ PIT",
+                "W13 W 41-10 vs MIA"
+              ]
+            },
+            "home": {
+              "abbr": "NYJ",
+              "record": "4-8",
+              "homeRecord": "1-4",
+              "roadRecord": "3-4",
+              "pointsFor": 20.3,
+              "pointsAgainst": 24.2,
+              "streak": "W2",
+              "restDays": 14,
+              "results": [
+                "W1 W 23-10 @ TEN",
+                "W2 L 17-20 vs GB",
+                "W3 L 24-31 @ DET",
+                "W4 L 12-23 @ CHI",
+                "W5 W 17-12 vs CLE",
+                "W6 L 19-26 @ NE",
+                "W7 L 25-28 vs MIA",
+                "W8 L 33-38 vs LV",
+                "W9 L 12-35 @ KC",
+                "W10 L 12-31 vs BUF",
+                "W11 W 27-24 @ LAC",
+                "W12 W 23-12 @ MIA"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 27,
+              "home_score": 20,
+              "winner": "DEN",
+              "confidence": 0.68,
+              "reason": "Broncos have a strong offense and recent form",
+              "factors": [
+                "DEN strong offense",
+                "NYJ inconsistent defense",
+                "DEN recent form"
+              ],
+              "first_half": "DEN"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "NYJ"
+            },
+            "base-favorite": {
+              "away_score": 23,
+              "home_score": 20,
+              "confidence": 0.65,
+              "winner": "DEN"
+            }
+          }
+        },
+        {
+          "key": "HOU@WSH",
+          "away": "HOU",
+          "home": "WSH",
+          "kickoff": "2026-12-13T18:00:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": 2.5,
+            "total": 44.5,
+            "homeMoneyline": 122,
+            "awayMoneyline": -145,
+            "details": "HOU -2.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "HOU",
+              "record": "5-7",
+              "homeRecord": "2-4",
+              "roadRecord": "2-3",
+              "pointsFor": 24.6,
+              "pointsAgainst": 21.5,
+              "streak": "L1",
+              "restDays": 7,
+              "results": [
+                "W1 L 31-36 vs BUF",
+                "W2 L 6-20 vs CIN",
+                "W3 L 17-19 @ IND",
+                "W4 L 30-34 vs DAL",
+                "W5 W 26-3 @ TEN",
+                "W6 W 34-31 vs JAX (neutral)",
+                "W7 L 21-27 vs NYG",
+                "W9 W 44-22 @ LAC",
+                "W10 L 24-27 @ CLE",
+                "W11 W 26-3 vs IND",
+                "W12 W 26-23 vs BAL",
+                "W13 L 10-13 @ PIT"
+              ]
+            },
+            "home": {
+              "abbr": "WSH",
+              "record": "5-6-1",
+              "homeRecord": "3-1",
+              "roadRecord": "2-4",
+              "pointsFor": 22.1,
+              "pointsAgainst": 23.9,
+              "streak": "L1",
+              "restDays": 7,
+              "results": [
+                "W1 L 22-24 @ PHI",
+                "W2 L 20-37 @ DAL",
+                "W3 W 33-31 vs SEA",
+                "W4 L 13-30 vs IND (neutral)",
+                "W5 T 27-27 vs NYG",
+                "W6 L 17-23 @ SF",
+                "W8 W 27-10 vs PHI",
+                "W9 L 13-20 vs LAR",
+                "W10 W 24-21 @ NYG",
+                "W11 W 22-20 vs CIN",
+                "W12 W 27-17 @ ARI",
+                "W13 L 20-27 @ TEN"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 23,
+              "home_score": 20,
+              "winner": "HOU",
+              "confidence": 0.55,
+              "reason": "Texans have a slight edge in offense",
+              "factors": [
+                "HOU offense",
+                "WSH inconsistent defense",
+                "HOU recent form"
+              ],
+              "first_half": "HOU"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "WSH"
+            },
+            "base-favorite": {
+              "away_score": 23,
+              "home_score": 20,
+              "confidence": 0.65,
+              "winner": "HOU"
+            }
+          }
+        },
+        {
+          "key": "IND@PHI",
+          "away": "IND",
+          "home": "PHI",
+          "kickoff": "2026-12-13T18:00:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": -3,
+            "total": 41.5,
+            "homeMoneyline": -157,
+            "awayMoneyline": 132,
+            "details": "PHI -3",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "IND",
+              "record": "3-9",
+              "homeRecord": "2-4",
+              "roadRecord": "0-5",
+              "pointsFor": 20.1,
+              "pointsAgainst": 27.6,
+              "streak": "L2",
+              "restDays": 14,
+              "results": [
+                "W1 L 23-41 vs BAL",
+                "W2 L 30-33 @ KC",
+                "W3 W 19-17 vs HOU",
+                "W4 W 30-13 vs WSH (neutral)",
+                "W5 L 22-34 @ PIT",
+                "W6 L 20-26 vs TEN",
+                "W7 L 10-16 @ MIN",
+                "W8 L 7-42 @ JAX",
+                "W9 L 23-27 vs DAL",
+                "W10 W 24-22 vs MIA",
+                "W11 L 3-26 @ HOU",
+                "W12 L 30-34 vs NYG"
+              ]
+            },
+            "home": {
+              "abbr": "PHI",
+              "record": "4-8",
+              "homeRecord": "2-4",
+              "roadRecord": "2-3",
+              "pointsFor": 20.3,
+              "pointsAgainst": 26.2,
+              "streak": "L1",
+              "restDays": 7,
+              "results": [
+                "W1 W 24-22 vs WSH",
+                "W2 W 24-20 @ TEN",
+                "W3 L 7-27 @ CHI",
+                "W4 L 20-24 vs LAR",
+                "W5 L 17-19 vs JAX (neutral)",
+                "W6 L 14-25 vs CAR",
+                "W7 L 21-38 vs DAL",
+                "W8 L 10-27 @ WSH",
+                "W9 L 11-19 vs NYG",
+                "W11 W 19-16 vs PIT",
+                "W12 W 39-38 @ DAL",
+                "W13 L 38-39 @ ARI"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 20,
+              "home_score": 23,
+              "winner": "PHI",
+              "confidence": 0.52,
+              "reason": "Eagles have home advantage",
+              "factors": [
+                "PHI home advantage",
+                "IND struggling offense",
+                "PHI recent form"
+              ],
+              "first_half": "PHI"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "PHI"
+            },
+            "base-favorite": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.65,
+              "winner": "PHI"
+            }
+          }
+        },
+        {
+          "key": "KC@CIN",
+          "away": "KC",
+          "home": "CIN",
+          "kickoff": "2026-12-13T18:00:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": 3,
+            "total": 47.5,
+            "homeMoneyline": 121,
+            "awayMoneyline": -143,
+            "details": "KC -3",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "KC",
+              "record": "9-3",
+              "homeRecord": "5-0",
+              "roadRecord": "4-3",
+              "pointsFor": 24.8,
+              "pointsAgainst": 15.5,
+              "streak": "W1",
+              "restDays": 10,
+              "results": [
+                "W1 W 31-10 vs DEN",
+                "W2 W 33-30 vs IND",
+                "W3 W 24-10 @ MIA",
+                "W4 W 30-27 @ LV",
+                "W6 W 22-6 vs LAC",
+                "W7 L 3-20 @ SEA",
+                "W8 L 24-28 @ DEN",
+                "W9 W 35-12 vs NYJ",
+                "W10 W 35-13 @ ATL",
+                "W11 W 34-7 vs ARI",
+                "W12 L 10-13 @ BUF",
+                "W13 W 17-10 @ LAR"
+              ]
+            },
+            "home": {
+              "abbr": "CIN",
+              "record": "8-4",
+              "homeRecord": "4-1",
+              "roadRecord": "3-3",
+              "pointsFor": 27.3,
+              "pointsAgainst": 20.9,
+              "streak": "L1",
+              "restDays": 7,
+              "results": [
+                "W1 W 33-27 vs TB",
+                "W2 W 20-6 @ HOU",
+                "W3 L 27-30 @ PIT",
+                "W4 L 17-22 vs JAX",
+                "W5 W 31-24 @ MIA",
+                "W7 W 35-13 @ BAL",
+                "W8 W 43-36 vs TEN",
+                "W9 W 34-17 vs ATL (neutral)",
+                "W10 W 38-18 vs PIT",
+                "W11 L 20-22 @ WSH",
+                "W12 W 19-9 vs NO",
+                "W13 L 10-27 @ CLE"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 24,
+              "home_score": 21,
+              "winner": "KC",
+              "confidence": 0.72,
+              "reason": "Chiefs have a strong offense and recent form",
+              "factors": [
+                "KC strong offense",
+                "CIN inconsistent defense",
+                "KC recent form"
+              ],
+              "first_half": "KC"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "CIN"
+            },
+            "base-favorite": {
+              "away_score": 23,
+              "home_score": 20,
+              "confidence": 0.65,
+              "winner": "KC"
+            }
+          }
+        },
+        {
+          "key": "NO@CAR",
+          "away": "NO",
+          "home": "CAR",
+          "kickoff": "2026-12-13T18:00:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": -5.5,
+            "total": 45.5,
+            "homeMoneyline": -250,
+            "awayMoneyline": 206,
+            "details": "CAR -5.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "NO",
+              "record": "3-9",
+              "homeRecord": "1-5",
+              "roadRecord": "2-3",
+              "pointsFor": 20.3,
+              "pointsAgainst": 25.8,
+              "streak": "L4",
+              "restDays": 7,
+              "results": [
+                "W1 L 30-31 @ DET",
+                "W2 W 24-17 @ BAL",
+                "W3 L 27-35 vs LV",
+                "W4 L 24-45 vs ATL",
+                "W5 L 13-23 vs MIN",
+                "W6 W 34-27 @ NYG",
+                "W7 L 10-16 vs PIT (neutral)",
+                "W9 W 23-22 vs CLE",
+                "W10 L 17-20 vs CAR",
+                "W11 L 13-21 @ CHI",
+                "W12 L 9-19 @ CIN",
+                "W13 L 20-33 vs GB"
+              ]
+            },
+            "home": {
+              "abbr": "CAR",
+              "record": "6-6",
+              "homeRecord": "2-3",
+              "roadRecord": "4-3",
+              "pointsFor": 25.8,
+              "pointsAgainst": 26.6,
+              "streak": "L1",
+              "restDays": 7,
+              "results": [
+                "W1 L 37-59 vs CHI",
+                "W2 W 34-3 @ ATL",
+                "W3 L 18-21 @ CLE",
+                "W4 W 32-26 vs DET",
+                "W6 W 25-14 @ PHI",
+                "W7 L 13-43 vs TB",
+                "W8 L 19-27 @ GB",
+                "W9 L 21-26 vs DEN",
+                "W10 W 20-17 @ NO",
+                "W11 W 35-33 vs BAL",
+                "W12 W 38-20 @ TB",
+                "W13 L 17-30 @ MIN"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 20,
+              "home_score": 27,
+              "winner": "CAR",
+              "confidence": 0.58,
+              "reason": "Panthers have home advantage and better recent form",
+              "factors": [
+                "CAR home advantage",
+                "NO struggling offense",
+                "CAR recent form"
+              ],
+              "first_half": "CAR"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "CAR"
+            },
+            "base-favorite": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.65,
+              "winner": "CAR"
+            }
+          }
+        },
+        {
+          "key": "TB@BAL",
+          "away": "TB",
+          "home": "BAL",
+          "kickoff": "2026-12-13T18:00:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": -2.5,
+            "total": 43.5,
+            "homeMoneyline": -133,
+            "awayMoneyline": 112,
+            "details": "BAL -2.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "TB",
+              "record": "4-8",
+              "homeRecord": "2-5",
+              "roadRecord": "2-3",
+              "pointsFor": 21.9,
+              "pointsAgainst": 21.6,
+              "streak": "W1",
+              "restDays": 7,
+              "results": [
+                "W1 L 27-33 @ CIN",
+                "W2 L 19-23 vs CLE",
+                "W3 L 16-23 vs MIN",
+                "W4 L 14-17 vs GB",
+                "W5 W 24-16 @ DAL",
+                "W6 L 19-26 vs PIT",
+                "W7 W 43-13 @ CAR",
+                "W8 W 16-0 vs ATL",
+                "W9 L 24-27 @ CHI",
+                "W11 L 21-31 @ DET",
+                "W12 L 20-38 vs CAR",
+                "W13 W 20-12 vs LAC"
+              ]
+            },
+            "home": {
+              "abbr": "BAL",
+              "record": "4-8",
+              "homeRecord": "1-4",
+              "roadRecord": "2-4",
+              "pointsFor": 22.1,
+              "pointsAgainst": 26.7,
+              "streak": "L7",
+              "restDays": 14,
+              "results": [
+                "W1 W 41-23 @ IND",
+                "W2 L 17-24 vs NO",
+                "W3 W 34-31 vs DAL (neutral)",
+                "W4 W 24-18 vs TEN",
+                "W5 W 30-23 @ ATL",
+                "W6 L 10-13 @ CLE",
+                "W7 L 13-35 vs CIN",
+                "W8 L 10-36 @ BUF",
+                "W9 L 10-33 vs JAX",
+                "W10 L 20-23 vs LAC",
+                "W11 L 33-35 @ CAR",
+                "W12 L 23-26 @ HOU"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 24,
+              "home_score": 21,
+              "winner": "TB",
+              "confidence": 0.65,
+              "reason": "Buccaneers have a strong offense and recent form",
+              "factors": [
+                "TB strong offense",
+                "BAL inconsistent defense",
+                "TB recent form"
+              ],
+              "first_half": "TB"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "BAL"
+            },
+            "base-favorite": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.65,
+              "winner": "BAL"
+            }
+          }
+        },
+        {
+          "key": "TEN@DET",
+          "away": "TEN",
+          "home": "DET",
+          "kickoff": "2026-12-13T18:00:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": -8.5,
+            "total": 54.5,
+            "homeMoneyline": -493,
+            "awayMoneyline": 378,
+            "details": "DET -8.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "TEN",
+              "record": "2-10",
+              "homeRecord": "1-5",
+              "roadRecord": "1-5",
+              "pointsFor": 20.3,
+              "pointsAgainst": 28.9,
+              "streak": "W1",
+              "restDays": 7,
+              "results": [
+                "W1 L 10-23 vs NYJ",
+                "W2 L 20-24 vs PHI",
+                "W3 L 7-12 @ NYG",
+                "W4 L 18-24 @ BAL",
+                "W5 L 3-26 vs HOU",
+                "W6 W 26-20 @ IND",
+                "W7 L 24-27 vs CLE",
+                "W8 L 36-43 @ CIN",
+                "W10 L 23-40 vs JAX",
+                "W11 L 30-51 @ DAL",
+                "W12 L 20-37 @ JAX",
+                "W13 W 27-20 vs WSH"
+              ]
+            },
+            "home": {
+              "abbr": "DET",
+              "record": "9-3",
+              "homeRecord": "5-1",
+              "roadRecord": "3-2",
+              "pointsFor": 28.6,
+              "pointsAgainst": 22.6,
+              "streak": "W1",
+              "restDays": 7,
+              "results": [
+                "W1 W 31-30 vs NO",
+                "W2 L 31-41 @ BUF",
+                "W3 W 31-24 vs NYJ",
+                "W4 L 26-32 @ CAR",
+                "W5 W 45-21 @ ARI",
+                "W7 W 20-17 vs GB",
+                "W8 W 19-15 vs MIN",
+                "W9 W 19-9 @ MIA",
+                "W10 W 35-10 vs NE (neutral)",
+                "W11 W 31-21 vs TB",
+                "W12 L 35-39 vs CHI",
+                "W13 W 20-12 @ ATL"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 17,
+              "home_score": 31,
+              "winner": "DET",
+              "confidence": 0.78,
+              "reason": "Lions have home advantage and strong offense",
+              "factors": [
+                "DET strong offense",
+                "TEN struggling offense",
+                "DET recent form"
+              ],
+              "first_half": "DET"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "DET"
+            },
+            "base-favorite": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.65,
+              "winner": "DET"
+            }
+          }
+        },
+        {
+          "key": "LAC@LV",
+          "away": "LAC",
+          "home": "LV",
+          "kickoff": "2026-12-13T21:05:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": -3.5,
+            "total": 43.5,
+            "homeMoneyline": -180,
+            "awayMoneyline": 151,
+            "details": "LV -3.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "LAC",
+              "record": "1-11",
+              "homeRecord": "0-6",
+              "roadRecord": "1-5",
+              "pointsFor": 15.8,
+              "pointsAgainst": 26.8,
+              "streak": "L3",
+              "restDays": 7,
+              "results": [
+                "W1 L 14-26 vs ARI",
+                "W2 L 14-26 vs LV",
+                "W3 L 16-24 @ BUF",
+                "W4 L 23-30 @ SEA",
+                "W5 L 17-23 vs DEN",
+                "W6 L 6-22 @ KC",
+                "W8 L 9-24 @ LAR",
+                "W9 L 22-44 vs HOU",
+                "W10 W 23-20 @ BAL",
+                "W11 L 24-27 vs NYJ",
+                "W12 L 10-35 vs NE",
+                "W13 L 12-20 @ TB"
+              ]
+            },
+            "home": {
+              "abbr": "LV",
+              "record": "5-7",
+              "homeRecord": "1-4",
+              "roadRecord": "4-3",
+              "pointsFor": 24.3,
+              "pointsAgainst": 28.3,
+              "streak": "W1",
+              "restDays": 14,
+              "results": [
+                "W1 W 27-13 vs MIA",
+                "W2 W 26-14 @ LAC",
+                "W3 W 35-27 @ NO",
+                "W4 L 27-30 vs KC",
+                "W5 L 17-45 @ NE",
+                "W6 L 30-33 vs BUF",
+                "W7 L 21-35 vs LAR",
+                "W8 W 38-33 @ NYJ",
+                "W9 L 17-38 @ SF",
+                "W10 L 13-21 vs SEA",
+                "W11 L 24-38 @ DEN",
+                "W12 W 16-13 @ CLE"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 16,
+              "home_score": 23,
+              "winner": "LV",
+              "confidence": 0.6,
+              "reason": "Raiders have home advantage and better recent form",
+              "factors": [
+                "LV home advantage",
+                "LAC struggling offense",
+                "LV recent form"
+              ],
+              "first_half": "LV"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "LV"
+            },
+            "base-favorite": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.65,
+              "winner": "LV"
+            }
+          }
+        },
+        {
+          "key": "LAR@SF",
+          "away": "LAR",
+          "home": "SF",
+          "kickoff": "2026-12-13T21:25:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": -5.5,
+            "total": 46.5,
+            "homeMoneyline": -257,
+            "awayMoneyline": 212,
+            "details": "SF -5.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "LAR",
+              "record": "7-5",
+              "homeRecord": "3-3",
+              "roadRecord": "4-1",
+              "pointsFor": 23.7,
+              "pointsAgainst": 18.1,
+              "streak": "L1",
+              "restDays": 10,
+              "results": [
+                "W1 L 7-27 vs SF (neutral)",
+                "W2 W 28-6 vs NYG",
+                "W3 L 26-30 @ DEN",
+                "W4 W 24-20 @ PHI",
+                "W5 L 34-37 vs BUF",
+                "W6 L 16-18 vs ARI",
+                "W7 W 35-21 @ LV",
+                "W8 W 24-9 vs LAC",
+                "W9 W 20-13 @ WSH",
+                "W10 W 34-6 @ ARI",
+                "W12 W 26-13 vs GB",
+                "W13 L 10-17 vs KC"
+              ]
+            },
+            "home": {
+              "abbr": "SF",
+              "record": "11-1",
+              "homeRecord": "6-0",
+              "roadRecord": "3-1",
+              "pointsFor": 30.8,
+              "pointsAgainst": 20.5,
+              "streak": "W5",
+              "restDays": 7,
+              "results": [
+                "W1 W 27-7 vs LAR (neutral)",
+                "W2 W 35-13 vs MIA",
+                "W3 W 36-30 vs ARI",
+                "W4 W 24-14 vs DEN",
+                "W5 W 32-29 @ SEA",
+                "W6 W 23-17 vs WSH",
+                "W7 L 20-29 @ ATL",
+                "W9 W 38-17 vs LV",
+                "W10 W 46-40 @ DAL",
+                "W11 W 35-10 vs MIN (neutral)",
+                "W12 W 20-17 vs SEA",
+                "W13 W 33-23 @ NYG"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 20,
+              "home_score": 31,
+              "winner": "SF",
+              "confidence": 0.85,
+              "reason": "49ers have a strong offense and defense",
+              "factors": [
+                "SF strong offense",
+                "LAR inconsistent defense",
+                "SF recent form"
+              ],
+              "first_half": "SF"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "SF"
+            },
+            "base-favorite": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.65,
+              "winner": "SF"
+            }
+          }
+        },
+        {
+          "key": "NYG@SEA",
+          "away": "NYG",
+          "home": "SEA",
+          "kickoff": "2026-12-13T21:25:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": -7,
+            "total": 40.5,
+            "homeMoneyline": -343,
+            "awayMoneyline": 276,
+            "details": "SEA -7",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "NYG",
+              "record": "7-4-1",
+              "homeRecord": "4-3",
+              "roadRecord": "3-1",
+              "pointsFor": 23.6,
+              "pointsAgainst": 23.1,
+              "streak": "L1",
+              "restDays": 7,
+              "results": [
+                "W1 W 28-20 vs DAL",
+                "W2 L 6-28 @ LAR",
+                "W3 W 12-7 vs TEN",
+                "W4 W 36-24 vs ARI",
+                "W5 T 27-27 @ WSH",
+                "W6 L 27-34 vs NO",
+                "W7 W 27-21 @ HOU",
+                "W9 W 19-11 @ PHI",
+                "W10 L 21-24 vs WSH",
+                "W11 W 23-18 vs JAX",
+                "W12 W 34-30 @ IND",
+                "W13 L 23-33 vs SF"
+              ]
+            },
+            "home": {
+              "abbr": "SEA",
+              "record": "7-5",
+              "homeRecord": "5-2",
+              "roadRecord": "2-3",
+              "pointsFor": 23,
+              "pointsAgainst": 17.1,
+              "streak": "W1",
+              "restDays": 6,
+              "results": [
+                "W1 W 13-10 vs NE",
+                "W2 W 31-7 @ ARI",
+                "W3 L 31-33 @ WSH",
+                "W4 W 30-23 vs LAC",
+                "W5 L 29-32 vs SF",
+                "W6 L 14-17 @ DEN",
+                "W7 W 20-3 vs KC",
+                "W8 L 17-34 vs CHI",
+                "W9 W 17-3 vs ARI",
+                "W10 W 21-13 @ LV",
+                "W12 L 17-20 @ SF",
+                "W13 W 36-10 vs DAL"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 24,
+              "home_score": 27,
+              "winner": "SEA",
+              "confidence": 0.7,
+              "reason": "Seahawks have home advantage and strong defense",
+              "factors": [
+                "SEA home advantage",
+                "NYG inconsistent offense",
+                "SEA recent form"
+              ],
+              "first_half": "SEA"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "SEA"
+            },
+            "base-favorite": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.65,
+              "winner": "SEA"
+            }
+          }
+        },
+        {
+          "key": "BUF@GB",
+          "away": "BUF",
+          "home": "GB",
+          "kickoff": "2026-12-14T01:20:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": 2.5,
+            "total": 49.5,
+            "homeMoneyline": 125,
+            "awayMoneyline": -148,
+            "details": "BUF -2.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "BUF",
+              "record": "10-2",
+              "homeRecord": "5-1",
+              "roadRecord": "5-1",
+              "pointsFor": 29.2,
+              "pointsAgainst": 20.3,
+              "streak": "L1",
+              "restDays": 7,
+              "results": [
+                "W1 W 36-31 @ HOU",
+                "W2 W 41-31 vs DET",
+                "W3 W 24-16 vs LAC",
+                "W4 L 26-29 vs NE",
+                "W5 W 37-34 @ LAR",
+                "W6 W 33-30 @ LV",
+                "W8 W 36-10 vs BAL",
+                "W9 W 23-6 @ MIN",
+                "W10 W 31-12 @ NYJ",
+                "W11 W 26-9 vs MIA",
+                "W12 W 13-10 vs KC",
+                "W13 L 24-26 @ NE"
+              ]
+            },
+            "home": {
+              "abbr": "GB",
+              "record": "7-5",
+              "homeRecord": "3-2",
+              "roadRecord": "4-3",
+              "pointsFor": 22.7,
+              "pointsAgainst": 22.3,
+              "streak": "W1",
+              "restDays": 7,
+              "results": [
+                "W1 L 22-39 @ MIN",
+                "W2 W 20-17 @ NYJ",
+                "W3 L 14-35 vs ATL",
+                "W4 W 17-14 @ TB",
+                "W5 W 31-7 vs CHI",
+                "W6 W 23-13 vs DAL",
+                "W7 L 17-20 @ DET",
+                "W8 W 27-19 vs CAR",
+                "W9 W 45-27 @ NE",
+                "W10 L 10-30 vs MIN",
+                "W12 L 13-26 @ LAR",
+                "W13 W 33-20 @ NO"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 30,
+              "home_score": 24,
+              "winner": "BUF",
+              "confidence": 0.75,
+              "reason": "Bills have a strong offense and recent form",
+              "factors": [
+                "BUF strong offense",
+                "GB inconsistent defense",
+                "BUF recent form"
+              ],
+              "first_half": "BUF"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "GB"
+            },
+            "base-favorite": {
+              "away_score": 23,
+              "home_score": 20,
+              "confidence": 0.65,
+              "winner": "BUF"
+            }
+          }
+        },
+        {
+          "key": "PIT@JAX",
+          "away": "PIT",
+          "home": "JAX",
+          "kickoff": "2026-12-15T01:15:00.000Z",
+          "neutral": false,
+          "status": "scheduled",
+          "awayScore": null,
+          "homeScore": null,
+          "awayHalf": null,
+          "homeHalf": null,
+          "line": {
+            "homeLine": -6.5,
+            "total": 40.5,
+            "homeMoneyline": -260,
+            "awayMoneyline": 214,
+            "details": "JAX -6.5",
+            "provider": "DraftKings",
+            "closing": false
+          },
+          "teams": {
+            "away": {
+              "abbr": "PIT",
+              "record": "8-4",
+              "homeRecord": "6-0",
+              "roadRecord": "1-4",
+              "pointsFor": 21.2,
+              "pointsAgainst": 18,
+              "streak": "W2",
+              "restDays": 8,
+              "results": [
+                "W1 W 20-13 vs ATL",
+                "W2 L 3-20 @ NE",
+                "W3 W 30-27 vs CIN",
+                "W4 L 24-27 @ CLE",
+                "W5 W 34-22 vs IND",
+                "W6 W 26-19 @ TB",
+                "W7 W 16-10 vs NO (neutral)",
+                "W8 W 27-6 vs CLE",
+                "W10 L 18-38 @ CIN",
+                "W11 L 16-19 @ PHI",
+                "W12 W 27-5 vs DEN",
+                "W13 W 13-10 vs HOU"
+              ]
+            },
+            "home": {
+              "abbr": "JAX",
+              "record": "8-4",
+              "homeRecord": "4-0",
+              "roadRecord": "3-3",
+              "pointsFor": 27.8,
+              "pointsAgainst": 17.8,
+              "streak": "L1",
+              "restDays": 8,
+              "results": [
+                "W1 W 34-10 vs CLE",
+                "W2 L 13-20 @ DEN",
+                "W3 W 35-6 vs NE",
+                "W4 W 22-17 @ CIN",
+                "W5 W 19-17 vs PHI (neutral)",
+                "W6 L 31-34 vs HOU (neutral)",
+                "W8 W 42-7 vs IND",
+                "W9 W 33-10 @ BAL",
+                "W10 W 40-23 @ TEN",
+                "W11 L 18-23 @ NYG",
+                "W12 W 37-20 vs TEN",
+                "W13 L 9-27 @ CHI"
+              ]
+            }
+          },
+          "picks": {
+            "llama": {
+              "away_score": 20,
+              "home_score": 27,
+              "winner": "JAX",
+              "confidence": 0.68,
+              "reason": "Jaguars have home advantage and strong offense",
+              "factors": [
+                "JAX home advantage",
+                "PIT inconsistent offense",
+                "JAX recent form"
+              ],
+              "first_half": "JAX"
+            },
+            "base-home": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.57,
+              "winner": "JAX"
+            },
+            "base-favorite": {
+              "away_score": 20,
+              "home_score": 23,
+              "confidence": 0.65,
+              "winner": "JAX"
+            }
+          }
+        }
+      ],
+      "totals": {},
+      "entries": {
+        "llama": {
+          "pickedAt": "2026-12-08T15:00:18.851Z",
+          "model": "meta-llama/llama-4-maverick",
+          "modelReported": "meta-llama/llama-4-maverick",
+          "promptSha256": "9c0f536d23271d129ae616f925fc59098392b3c2d9575e4555fae3e80e4d226e",
+          "sha256": "6ca72e7617c88c3a11b490a65f6241bb8ff16e24962fa6e55f8b5f165c383a88",
+          "intact": true,
+          "lock": {
+            "game": "LAR@SF",
+            "winner": "SF",
+            "result": null
+          },
+          "upset": {
+            "game": "HOU@WSH",
+            "winner": "HOU",
+            "result": null
+          }
+        }
+      },
+      "checker": null
     }
   ],
   "method": {
     "system": "You are a contestant in an NFL pick'em benchmark. Several AI models receive this exact prompt and are graded on the same games.\n\nFor every game listed, predict the final score. You are graded on:\n- straight-up winner\n- your predicted margin against the closing point spread (you are not shown the spread)\n- exact scores\n- calibration of your confidence\n\nRules:\n- Use the team data provided plus your own football knowledge of these teams, rosters and coaches.\n- You have no betting lines. Do not guess at, reference, or anchor to point spreads or odds.\n- No ties: the two scores in a game must differ.\n- \"confidence\" is the probability (0.50 to 0.99) that the team you have winning actually wins. Be honest: a toss-up is 0.50-0.55.\n- \"reason\" is one short sentence.\n- \"first_half\" is the abbreviation of the team you expect to be leading at halftime.\n- \"factors\" lists the two or three things that decided the pick, most important first, each under ten words.\n\nReply with JSON only, no prose and no code fence, in exactly this shape:\n{\"picks\":[{\"game\":\"AWAY@HOME\",\"away_score\":20,\"home_score\":24,\"confidence\":0.62,\"first_half\":\"HOME\",\"reason\":\"...\",\"factors\":[\"...\",\"...\"]}],\"lock\":\"AWAY@HOME\",\"upset\":\"AWAY@HOME\"}\n\"lock\" is the game id of the one pick you are most sure of. \"upset\" is the game id of the pick where the team you have winning is the one most people would expect to lose.\nInclude every game exactly once, using the game ids exactly as given.",
-    "sample": "NFL 2026 regular season, week 13. 1 games.\n\nGAME KC@LAR | Kansas City Chiefs at Los Angeles Rams | kickoff 2026-12-04T01:15:00.000Z | at LAR\n  KC (away): 8-3, home 5-0, road 3-3, 25.5 pts/g for, 16 against, streak L1, 7 days rest\n    W1 W 31-10 vs DEN; W2 W 33-30 vs IND; W3 W 24-10 @ MIA; W4 W 30-27 @ LV; W6 W 22-6 vs LAC; W7 L 3-20 @ SEA; W8 L 24-28 @ DEN; W9 W 35-12 vs NYJ; W10 W 35-13 @ ATL; W11 W 34-7 vs ARI; W12 L 10-13 @ BUF\n  LAR (home): 7-4, home 3-2, road 4-1, 24.9 pts/g for, 18.2 against, streak W5, 8 days rest\n    W1 L 7-27 vs SF (neutral); W2 W 28-6 vs NYG; W3 L 26-30 @ DEN; W4 W 24-20 @ PHI; W5 L 34-37 vs BUF; W6 L 16-18 vs ARI; W7 W 35-21 @ LV; W8 W 24-9 vs LAC; W9 W 20-13 @ WSH; W10 W 34-6 @ ARI; W12 W 26-13 vs GB"
+    "sample": "NFL 2026 regular season, week 14. 1 games.\n\nGAME MIN@NE | Minnesota Vikings at New England Patriots | kickoff 2026-12-11T01:15:00.000Z | at NE\n  MIN (away): 9-3, home 5-1, road 4-1, 20.3 pts/g for, 16 against, streak W2, 4 days rest\n    W1 W 39-22 vs GB; W2 W 9-3 @ CHI; W3 W 23-16 @ TB; W4 W 15-10 vs MIA; W5 W 23-13 @ NO; W7 W 16-10 vs IND; W8 L 15-19 @ DET; W9 L 6-23 vs BUF; W10 W 30-10 @ GB; W11 L 10-35 vs SF (neutral); W12 W 28-14 vs ATL; W13 W 30-17 vs CAR\n  NE (home): 7-5, home 4-1, road 3-3, 23.5 pts/g for, 23 against, streak W2, 4 days rest\n    W1 L 10-13 @ SEA; W2 W 20-3 vs PIT; W3 L 6-35 @ JAX; W4 W 29-26 @ BUF; W5 W 45-17 vs LV; W6 W 26-19 vs NYJ; W7 L 24-30 @ CHI; W8 W 24-19 @ MIA; W9 L 27-45 vs GB; W10 L 10-35 vs DET (neutral); W12 W 35-10 @ LAC; W13 W 26-24 vs BUF"
   },
   "methodV2": {
     "system": "You are a contestant in an NFL pick'em benchmark. Several AI models receive this exact prompt and are graded on the same games.\n\nFor every game listed, predict the final score. You are graded on:\n- straight-up winner\n- your predicted margin against the closing point spread (you are not shown the spread)\n- exact scores\n- calibration of your confidence\n\nWhat you are given:\n- Each team's results this season and its totals last season.\n- A power rating per team, computed by code from final scores only: points better (+) or worse (-) than an average team on a neutral field, with an offense part (points scored above average) and a defense part (points prevented above average). The rating blends two methods and the parts come from one of them, so they do not add up to it exactly. The ratings adjust for the opponents each team has played and start each season from part of last season's rating.\n- A MODEL line per game: the score, margin and win probability those ratings imply, including a home edge of 1.5 points. It is a baseline, not an answer. It knows nothing about injuries, quarterback changes, trades, coaching or anything else that is not a final score.\n- An injury report per team. It does not say who is a starter; judge that yourself.\n\nRules:\n- Start from the MODEL line and move off it only where you have a reason it is wrong: the injury report, or your own knowledge of these teams, rosters and coaches. If you have no such reason, staying close to it is the right pick.\n- You have no betting lines. Do not guess at, reference, or anchor to point spreads or odds.\n- No ties: the two scores in a game must differ.\n- \"confidence\" is the probability (0.50 to 0.99) that the team you have winning actually wins. Be honest: a toss-up is 0.50-0.55.\n- \"reason\" is one short sentence saying why you agree with the MODEL line or where you moved off it.\n- \"first_half\" is the abbreviation of the team you expect to be leading at halftime.\n- \"factors\" lists the two or three things that decided the pick, most important first, each under ten words.\n\nReply with JSON only, no prose and no code fence, in exactly this shape:\n{\"picks\":[{\"game\":\"AWAY@HOME\",\"away_score\":20,\"home_score\":24,\"confidence\":0.62,\"first_half\":\"HOME\",\"reason\":\"...\",\"factors\":[\"...\",\"...\"]}],\"lock\":\"AWAY@HOME\",\"upset\":\"AWAY@HOME\"}\n\"lock\" is the game id of the one pick you are most sure of. \"upset\" is the game id of the pick where the team you have winning is the one most people would expect to lose.\nInclude every game exactly once, using the game ids exactly as given.",
