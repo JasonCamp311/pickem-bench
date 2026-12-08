@@ -1,16 +1,8 @@
 {
   "season": 2026,
   "week": 13,
-  "gradedAt": "2026-12-07T13:00:18.788Z",
+  "gradedAt": "2026-12-08T13:00:22.628Z",
   "games": {
-    "DAL@SEA": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
-    },
     "KC@LAR": {
       "status": "final",
       "awayScore": 17,
@@ -215,6 +207,22 @@
         "awayMoneyline": -131,
         "total": 36.5,
         "details": "HOU -2.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
+    },
+    "DAL@SEA": {
+      "status": "final",
+      "awayScore": 10,
+      "homeScore": 36,
+      "awayHalf": 10,
+      "homeHalf": 30,
+      "line": {
+        "homeLine": -6.5,
+        "homeMoneyline": -275,
+        "awayMoneyline": 225,
+        "total": 50.5,
+        "details": "SEA -6.5",
         "provider": "DraftKings",
         "source": "closing"
       }
