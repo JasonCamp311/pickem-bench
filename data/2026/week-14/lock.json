@@ -3,6 +3,22 @@
     "llama.json": {
       "sha256": "6ca72e7617c88c3a11b490a65f6241bb8ff16e24962fa6e55f8b5f165c383a88",
       "lockedAt": "2026-12-08T15:00:18.851Z"
+    },
+    "math-v2.json": {
+      "sha256": "e75a7df3d3c644d4d96790ea7214d1c36824d5055fa5df3c1c524c0d1fae3256",
+      "lockedAt": "2026-12-09T15:00:28.319Z"
+    },
+    "math-v3.json": {
+      "sha256": "20d61f889a4bade1e0cef52fb1cb7dfc2f6e1cba50f5d9eab7b1e25c7590e027",
+      "lockedAt": "2026-12-09T15:00:39.342Z"
+    },
+    "math-v4.json": {
+      "sha256": "d6282e7bcb0da2e3a37877d64c33f0863449c8354c227498bad2f1ac9a305af1",
+      "lockedAt": "2026-12-09T15:00:50.672Z"
+    },
+    "math-v5.json": {
+      "sha256": "4684ae410dcff41f2210d8b158c8f23d7c232edba5c251fc66b80c212099149d",
+      "lockedAt": "2026-12-09T15:01:02.651Z"
     }
   }
 }
