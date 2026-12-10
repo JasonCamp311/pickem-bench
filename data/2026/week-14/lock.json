@@ -19,6 +19,18 @@
     "math-v5.json": {
       "sha256": "4684ae410dcff41f2210d8b158c8f23d7c232edba5c251fc66b80c212099149d",
       "lockedAt": "2026-12-09T15:01:02.651Z"
+    },
+    "llama-v2.json": {
+      "sha256": "cb7e23ef48892a7fa8fd074efdc69e3ffb7ecf9261bd64c1f94695bf435d71fc",
+      "lockedAt": "2026-12-10T13:00:43.002Z"
+    },
+    "llama-v3.json": {
+      "sha256": "9deebf22f8735a94b11a2b699622c348da4df0f92a91272bcbc001a668062f7b",
+      "lockedAt": "2026-12-10T13:01:19.319Z"
+    },
+    "llama-v5.json": {
+      "sha256": "74c4f59a6b28d0e37685e550ca0406ec1fbc510e37b844e53ca20e1daeaa4797",
+      "lockedAt": "2026-12-10T13:02:12.580Z"
     }
   }
 }

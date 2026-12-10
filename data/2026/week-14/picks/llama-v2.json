@@ -1,0 +1,235 @@
+{
+  "id": "llama-v2",
+  "label": "Llama 4 Maverick",
+  "provider": "openrouter",
+  "model": "meta-llama/llama-4-maverick",
+  "track": "v2",
+  "modelReported": "meta-llama/llama-4-maverick",
+  "season": 2026,
+  "week": 14,
+  "pickedAt": "2026-12-10T13:00:43.002Z",
+  "promptSha256": "eef72c52f0cd95e9a11e0ce0d0470fdd69a513552d2df4cfa01cf8960e5d1101",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 8748,
+    "completion_tokens": 692,
+    "total_tokens": 9440,
+    "cost": 0.0037538,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0037538,
+      "upstream_inference_prompt_cost": 0.0030618,
+      "upstream_inference_completions_cost": 0.000692
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lock": "TEN@DET",
+  "upset": "MIN@NE",
+  "picks": [
+    {
+      "game": "MIN@NE",
+      "away_score": 20,
+      "home_score": 17,
+      "winner": "MIN",
+      "confidence": 0.51,
+      "reason": "Model prediction",
+      "first_half": "MIN",
+      "factors": [
+        "MIN recent form",
+        "NE injuries"
+      ]
+    },
+    {
+      "game": "ATL@CLE",
+      "away_score": 18,
+      "home_score": 22,
+      "winner": "CLE",
+      "confidence": 0.64,
+      "reason": "Model prediction",
+      "first_half": "CLE",
+      "factors": [
+        "CLE home edge",
+        "ATL QB injury"
+      ]
+    },
+    {
+      "game": "CHI@MIA",
+      "away_score": 28,
+      "home_score": 17,
+      "winner": "CHI",
+      "confidence": 0.84,
+      "reason": "Model prediction",
+      "first_half": "CHI",
+      "factors": [
+        "CHI strong offense",
+        "MIA poor defense"
+      ]
+    },
+    {
+      "game": "DEN@NYJ",
+      "away_score": 26,
+      "home_score": 19,
+      "winner": "DEN",
+      "confidence": 0.73,
+      "reason": "Model prediction",
+      "first_half": "DEN",
+      "factors": [
+        "DEN strong defense",
+        "NYJ injuries"
+      ]
+    },
+    {
+      "game": "HOU@WSH",
+      "away_score": 24,
+      "home_score": 21,
+      "winner": "HOU",
+      "confidence": 0.58,
+      "reason": "Model prediction",
+      "first_half": "HOU",
+      "factors": [
+        "HOU offense",
+        "WSH QB status"
+      ]
+    },
+    {
+      "game": "IND@PHI",
+      "away_score": 22,
+      "home_score": 25,
+      "winner": "PHI",
+      "confidence": 0.6,
+      "reason": "Model prediction",
+      "first_half": "PHI",
+      "factors": [
+        "PHI home edge",
+        "IND poor defense"
+      ]
+    },
+    {
+      "game": "KC@CIN",
+      "away_score": 23,
+      "home_score": 22,
+      "winner": "KC",
+      "confidence": 0.53,
+      "reason": "Model prediction",
+      "first_half": "KC",
+      "factors": [
+        "KC strong defense",
+        "CIN offense"
+      ]
+    },
+    {
+      "game": "NO@CAR",
+      "away_score": 20,
+      "home_score": 27,
+      "winner": "CAR",
+      "confidence": 0.67,
+      "reason": "Model prediction",
+      "first_half": "CAR",
+      "factors": [
+        "CAR home edge",
+        "NO QB injury"
+      ]
+    },
+    {
+      "game": "TB@BAL",
+      "away_score": 23,
+      "home_score": 22,
+      "winner": "TB",
+      "confidence": 0.51,
+      "reason": "Model prediction",
+      "first_half": "TB",
+      "factors": [
+        "TB recent form",
+        "BAL injuries"
+      ]
+    },
+    {
+      "game": "TEN@DET",
+      "away_score": 19,
+      "home_score": 33,
+      "winner": "DET",
+      "confidence": 0.88,
+      "reason": "Model prediction",
+      "first_half": "DET",
+      "factors": [
+        "DET strong offense",
+        "TEN poor defense"
+      ]
+    },
+    {
+      "game": "LAC@LV",
+      "away_score": 21,
+      "home_score": 26,
+      "winner": "LV",
+      "confidence": 0.64,
+      "reason": "Model prediction",
+      "first_half": "LV",
+      "factors": [
+        "LV home edge",
+        "LAC poor defense"
+      ]
+    },
+    {
+      "game": "LAR@SF",
+      "away_score": 22,
+      "home_score": 26,
+      "winner": "SF",
+      "confidence": 0.65,
+      "reason": "Model prediction",
+      "first_half": "SF",
+      "factors": [
+        "SF strong offense",
+        "LAR injuries"
+      ]
+    },
+    {
+      "game": "NYG@SEA",
+      "away_score": 17,
+      "home_score": 24,
+      "winner": "SEA",
+      "confidence": 0.74,
+      "reason": "Model prediction",
+      "first_half": "SEA",
+      "factors": [
+        "SEA strong defense",
+        "NYG injuries"
+      ]
+    },
+    {
+      "game": "BUF@GB",
+      "away_score": 27,
+      "home_score": 23,
+      "winner": "BUF",
+      "confidence": 0.63,
+      "reason": "Model prediction",
+      "first_half": "BUF",
+      "factors": [
+        "BUF strong offense",
+        "GB injuries"
+      ]
+    },
+    {
+      "game": "PIT@JAX",
+      "away_score": 19,
+      "home_score": 24,
+      "winner": "JAX",
+      "confidence": 0.65,
+      "reason": "Model prediction",
+      "first_half": "JAX",
+      "factors": [
+        "JAX strong offense",
+        "PIT injuries"
+      ]
+    }
+  ]
+}

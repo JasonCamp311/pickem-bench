@@ -1,0 +1,334 @@
+{
+  "id": "llama-v5",
+  "label": "Llama 4 Maverick",
+  "provider": "openrouter",
+  "model": "meta-llama/llama-4-maverick",
+  "track": "v5",
+  "modelReported": "meta-llama/llama-4-maverick",
+  "season": 2026,
+  "week": 14,
+  "pickedAt": "2026-12-10T13:02:12.580Z",
+  "promptSha256": "b22239f63bfceaefbf2dd6ae74bf4de9badbcb10baa138ceb5d673a5ae100d3a",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 10029,
+    "completion_tokens": 872,
+    "total_tokens": 10901,
+    "cost": 0.00438215,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00438215,
+      "upstream_inference_prompt_cost": 0.00351015,
+      "upstream_inference_completions_cost": 0.000872
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lock": "TEN@DET",
+  "upset": "ATL@CLE",
+  "picks": [
+    {
+      "game": "MIN@NE",
+      "away_score": 20,
+      "home_score": 17,
+      "winner": "MIN",
+      "confidence": 0.52,
+      "reason": "MIN's rating and injuries favor them",
+      "first_half": "MIN",
+      "factors": [
+        "MIN rating +3.7",
+        "NE injuries"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "ATL@CLE",
+      "away_score": 17,
+      "home_score": 20,
+      "winner": "CLE",
+      "confidence": 0.64,
+      "reason": "CLE's home advantage and better rating",
+      "first_half": "CLE",
+      "factors": [
+        "CLE rating -1.4",
+        "ATL injuries"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "CHI@MIA",
+      "away_score": 28,
+      "home_score": 15,
+      "winner": "CHI",
+      "confidence": 0.84,
+      "reason": "CHI's strong rating and MIA's weakness",
+      "first_half": "CHI",
+      "factors": [
+        "CHI rating +5.6",
+        "MIA rating -6.8"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "DEN@NYJ",
+      "away_score": 24,
+      "home_score": 19,
+      "winner": "DEN",
+      "confidence": 0.73,
+      "reason": "DEN's strong rating and defense",
+      "first_half": "DEN",
+      "factors": [
+        "DEN rating +3.7",
+        "NYJ injuries"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "HOU@WSH",
+      "away_score": 24,
+      "home_score": 21,
+      "winner": "HOU",
+      "confidence": 0.58,
+      "reason": "HOU's rating and strong defense",
+      "first_half": "HOU",
+      "factors": [
+        "HOU rating +1.6",
+        "WSH injuries"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "IND@PHI",
+      "away_score": 20,
+      "home_score": 23,
+      "winner": "PHI",
+      "confidence": 0.6,
+      "reason": "PHI's home advantage and IND's weakness",
+      "first_half": "PHI",
+      "factors": [
+        "PHI home",
+        "IND rating -4.6"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "KC@CIN",
+      "away_score": 23,
+      "home_score": 20,
+      "winner": "KC",
+      "confidence": 0.53,
+      "reason": "KC's strong rating and defense",
+      "first_half": "KC",
+      "factors": [
+        "KC rating +4.8",
+        "CIN injuries"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "NO@CAR",
+      "away_score": 20,
+      "home_score": 24,
+      "winner": "CAR",
+      "confidence": 0.67,
+      "reason": "CAR's home advantage and NO's injuries",
+      "first_half": "CAR",
+      "factors": [
+        "CAR home",
+        "NO injuries"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "TB@BAL",
+      "away_score": 20,
+      "home_score": 23,
+      "winner": "BAL",
+      "confidence": 0.51,
+      "reason": "BAL's home advantage despite injuries",
+      "first_half": "BAL",
+      "factors": [
+        "BAL home",
+        "TB offense"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "TEN@DET",
+      "away_score": 16,
+      "home_score": 29,
+      "winner": "DET",
+      "confidence": 0.88,
+      "reason": "DET's strong rating and offense",
+      "first_half": "DET",
+      "factors": [
+        "DET rating +4.3",
+        "TEN rating -6.8"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "LAC@LV",
+      "away_score": 18,
+      "home_score": 21,
+      "winner": "LV",
+      "confidence": 0.64,
+      "reason": "LV's home advantage and LAC's weakness",
+      "first_half": "LV",
+      "factors": [
+        "LV home",
+        "LAC rating -5.9"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "LAR@SF",
+      "away_score": 20,
+      "home_score": 24,
+      "winner": "SF",
+      "confidence": 0.65,
+      "reason": "SF's strong rating and offense",
+      "first_half": "SF",
+      "factors": [
+        "SF rating +6.9",
+        "LAR injuries"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "NYG@SEA",
+      "away_score": 16,
+      "home_score": 20,
+      "winner": "SEA",
+      "confidence": 0.74,
+      "reason": "SEA's strong defense and home advantage",
+      "first_half": "SEA",
+      "factors": [
+        "SEA rating +4.8",
+        "NYG injuries"
+      ],
+      "spread": "home"
+    },
+    {
+      "game": "BUF@GB",
+      "away_score": 29,
+      "home_score": 26,
+      "winner": "BUF",
+      "confidence": 0.63,
+      "reason": "BUF's strong rating and offense",
+      "first_half": "BUF",
+      "factors": [
+        "BUF rating +6.7",
+        "GB injuries"
+      ],
+      "spread": "away"
+    },
+    {
+      "game": "PIT@JAX",
+      "away_score": 17,
+      "home_score": 24,
+      "winner": "JAX",
+      "confidence": 0.65,
+      "reason": "JAX's strong rating and home advantage",
+      "first_half": "JAX",
+      "factors": [
+        "JAX rating +5.1",
+        "PIT injuries"
+      ],
+      "spread": "home"
+    }
+  ],
+  "debate": {
+    "home": {
+      "MIN@NE": "NE covers against -4.5 because MIN's QB is injured and NE's defense is strong at +4.9 rating.",
+      "ATL@CLE": "CLE covers -3.5 as it has a better rating and home advantage against struggling ATL.",
+      "CHI@MIA": "MIA covers +16.5 as CHI has multiple key injuries and MIA's home advantage could overcome CHI's +5.6 rating.",
+      "DEN@NYJ": "DEN covers -3 because its +3.7 rating and strong defense (+2) will overcome NYJ's home advantage.",
+      "HOU@WSH": "HOU covers -3 due to its +1.6 rating and strong defense (+1.7), outweighing WSH's home advantage.",
+      "IND@PHI": "PHI covers -2.5 with home advantage and despite injuries to key players like Jalen Hurts.",
+      "KC@CIN": "KC covers -2.5 with its +4.8 rating, strong defense (+4.5), and past success against CIN.",
+      "NO@CAR": "CAR covers -5.5 with its strong offense (+1.3 rating) at home against NO with significant injuries.",
+      "TB@BAL": "BAL covers -2.5 as its home advantage and defensive capabilities will contain TB's offense.",
+      "TEN@DET": "DET covers -7.5 with its +4.3 rating and strong offense (+4), overwhelming TEN's weak defense (-3.9).",
+      "LAC@LV": "LV covers -3 at home against struggling LAC with a -5.9 rating.",
+      "LAR@SF": "SF covers -5.5 with its top ranking and strong offense (+4.9 rating) against LAR.",
+      "NYG@SEA": "SEA covers -7 with its strong defense (+4.6 rating) and home advantage against NYG.",
+      "BUF@GB": "BUF covers -2.5 with its +6.7 rating and strong offense (+4.6), outmatching GB.",
+      "PIT@JAX": "JAX covers -6.5 with its +5.1 rating and strong offense and defense, playing at home."
+    },
+    "away": {
+      "MIN@NE": "MIN covers -4.5 as NE's defense is questionable with 3 injuries",
+      "ATL@CLE": "CLE covers -3.5 as ATL is missing QB and has 4 other injuries",
+      "CHI@MIA": "CHI covers -16.5 as MIA is MIA's worst offense and defense",
+      "DEN@NYJ": "DEN covers -3 as DEN's defense is +2 and NYJ is injured",
+      "HOU@WSH": "HOU covers -3 as HOU is at home with a +1.6 rating",
+      "IND@PHI": "PHI covers -2.5 as PHI is at home and IND is -4.6",
+      "KC@CIN": "KC covers -2.5 as KC is +4.8 and CIN's defense is -0.4",
+      "NO@CAR": "CAR covers -5.5 as CAR is at home and NO is -4.4",
+      "TB@BAL": "TB wins as BAL is -2.7 and missing Lamar Jackson",
+      "TEN@DET": "DET covers -7.5 as DET is +4.3 and TEN is -6.8",
+      "LAC@LV": "LV covers -3 as LV is at home and LAC is -5.9",
+      "LAR@SF": "SF covers -5.5 as SF is +6.9 and LAR is missing Ethan Evans",
+      "NYG@SEA": "SEA covers -7 as SEA is +4.8 and NYG is -0.6",
+      "BUF@GB": "BUF covers -2.5 as BUF is +6.7 and GB is +1.4",
+      "PIT@JAX": "JAX covers -6.5 as JAX is +5.1 and at home"
+    },
+    "usage": [
+      {
+        "prompt_tokens": 8559,
+        "completion_tokens": 523,
+        "total_tokens": 9082,
+        "cost": 0.00351865,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00351865,
+          "upstream_inference_prompt_cost": 0.00299565,
+          "upstream_inference_completions_cost": 0.000523
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      {
+        "prompt_tokens": 8560,
+        "completion_tokens": 432,
+        "total_tokens": 8992,
+        "cost": 0.003428,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.003428,
+          "upstream_inference_prompt_cost": 0.002996,
+          "upstream_inference_completions_cost": 0.000432
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    ]
+  }
+}

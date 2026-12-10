@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-09T15:01:14.357Z",
+  "generatedAt": "2026-12-10T13:02:23.683Z",
   "contestants": [
     {
       "id": "gpt",
@@ -118616,8 +118616,8 @@
           "line": {
             "homeLine": 4.5,
             "total": 39.5,
-            "homeMoneyline": 186,
-            "awayMoneyline": -224,
+            "homeMoneyline": 194,
+            "awayMoneyline": -234,
             "details": "MIN -4.5",
             "provider": "DraftKings",
             "closing": false
@@ -118673,6 +118673,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 20,
+              "home_score": 17,
+              "winner": "MIN",
+              "confidence": 0.51,
+              "reason": "Model prediction",
+              "factors": [
+                "MIN recent form",
+                "NE injuries"
+              ],
+              "first_half": "MIN"
+            },
+            "llama-v3": {
+              "away_score": 20,
+              "home_score": 17,
+              "winner": "MIN",
+              "confidence": 0.54,
+              "reason": "Model's pick, injury report not decisive",
+              "factors": [
+                "MIN's defense",
+                "NE's offense issues",
+                "Injury uncertainty"
+              ],
+              "first_half": "MIN"
+            },
+            "llama-v5": {
+              "away_score": 20,
+              "home_score": 17,
+              "winner": "MIN",
+              "confidence": 0.52,
+              "reason": "MIN's rating and injuries favor them",
+              "factors": [
+                "MIN rating +3.7",
+                "NE injuries"
+              ],
+              "first_half": "MIN",
+              "spread": "away",
+              "debate": {
+                "home": "NE covers against -4.5 because MIN's QB is injured and NE's defense is strong at +4.9 rating.",
+                "away": "MIN covers -4.5 as NE's defense is questionable with 3 injuries"
+              }
+            },
             "llama": {
               "away_score": 24,
               "home_score": 20,
@@ -118886,11 +118928,11 @@
           "awayHalf": null,
           "homeHalf": null,
           "line": {
-            "homeLine": -3.5,
-            "total": 36.5,
-            "homeMoneyline": -206,
-            "awayMoneyline": 172,
-            "details": "CLE -3.5",
+            "homeLine": -3,
+            "total": 35.5,
+            "homeMoneyline": -176,
+            "awayMoneyline": 149,
+            "details": "CLE -3",
             "provider": "DraftKings",
             "closing": false
           },
@@ -118945,6 +118987,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 18,
+              "home_score": 22,
+              "winner": "CLE",
+              "confidence": 0.64,
+              "reason": "Model prediction",
+              "factors": [
+                "CLE home edge",
+                "ATL QB injury"
+              ],
+              "first_half": "CLE"
+            },
+            "llama-v3": {
+              "away_score": 18,
+              "home_score": 22,
+              "winner": "CLE",
+              "confidence": 0.64,
+              "reason": "Agree with MODEL line",
+              "factors": [
+                "CLE's home edge",
+                "ATL's QB injury",
+                "CLE's defensive strength"
+              ],
+              "first_half": "CLE"
+            },
+            "llama-v5": {
+              "away_score": 17,
+              "home_score": 20,
+              "winner": "CLE",
+              "confidence": 0.64,
+              "reason": "CLE's home advantage and better rating",
+              "factors": [
+                "CLE rating -1.4",
+                "ATL injuries"
+              ],
+              "first_half": "CLE",
+              "spread": "home",
+              "debate": {
+                "home": "CLE covers -3.5 as it has a better rating and home advantage against struggling ATL.",
+                "away": "CLE covers -3.5 as ATL is missing QB and has 4 other injuries"
+              }
+            },
             "llama": {
               "away_score": 17,
               "home_score": 24,
@@ -119158,11 +119242,11 @@
           "awayHalf": null,
           "homeHalf": null,
           "line": {
-            "homeLine": 16.5,
-            "total": 42.5,
-            "homeMoneyline": 1000,
-            "awayMoneyline": -1920,
-            "details": "CHI -16.5",
+            "homeLine": 15.5,
+            "total": 40.5,
+            "homeMoneyline": 800,
+            "awayMoneyline": -1320,
+            "details": "CHI -15.5",
             "provider": "DraftKings",
             "closing": false
           },
@@ -119217,6 +119301,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 28,
+              "home_score": 17,
+              "winner": "CHI",
+              "confidence": 0.84,
+              "reason": "Model prediction",
+              "factors": [
+                "CHI strong offense",
+                "MIA poor defense"
+              ],
+              "first_half": "CHI"
+            },
+            "llama-v3": {
+              "away_score": 28,
+              "home_score": 17,
+              "winner": "CHI",
+              "confidence": 0.84,
+              "reason": "Strong CHI performance expected",
+              "factors": [
+                "CHI's high rating",
+                "MIA's poor season",
+                "Injury impact on MIA"
+              ],
+              "first_half": "CHI"
+            },
+            "llama-v5": {
+              "away_score": 28,
+              "home_score": 15,
+              "winner": "CHI",
+              "confidence": 0.84,
+              "reason": "CHI's strong rating and MIA's weakness",
+              "factors": [
+                "CHI rating +5.6",
+                "MIA rating -6.8"
+              ],
+              "first_half": "CHI",
+              "spread": "away",
+              "debate": {
+                "home": "MIA covers +16.5 as CHI has multiple key injuries and MIA's home advantage could overcome CHI's +5.6 rating.",
+                "away": "CHI covers -16.5 as MIA is MIA's worst offense and defense"
+              }
+            },
             "llama": {
               "away_score": 31,
               "home_score": 17,
@@ -119432,8 +119558,8 @@
           "line": {
             "homeLine": 3,
             "total": 42.5,
-            "homeMoneyline": 130,
-            "awayMoneyline": -154,
+            "homeMoneyline": 134,
+            "awayMoneyline": -159,
             "details": "DEN -3",
             "provider": "DraftKings",
             "closing": false
@@ -119489,6 +119615,47 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 26,
+              "home_score": 19,
+              "winner": "DEN",
+              "confidence": 0.73,
+              "reason": "Model prediction",
+              "factors": [
+                "DEN strong defense",
+                "NYJ injuries"
+              ],
+              "first_half": "DEN"
+            },
+            "llama-v3": {
+              "away_score": 26,
+              "home_score": 19,
+              "winner": "DEN",
+              "confidence": 0.73,
+              "reason": "DEN's strong rating and recent form",
+              "factors": [
+                "DEN's offense and defense",
+                "NYJ's injuries and poor record"
+              ],
+              "first_half": "DEN"
+            },
+            "llama-v5": {
+              "away_score": 24,
+              "home_score": 19,
+              "winner": "DEN",
+              "confidence": 0.73,
+              "reason": "DEN's strong rating and defense",
+              "factors": [
+                "DEN rating +3.7",
+                "NYJ injuries"
+              ],
+              "first_half": "DEN",
+              "spread": "away",
+              "debate": {
+                "home": "DEN covers -3 because its +3.7 rating and strong defense (+2) will overcome NYJ's home advantage.",
+                "away": "DEN covers -3 as DEN's defense is +2 and NYJ is injured"
+              }
+            },
             "llama": {
               "away_score": 27,
               "home_score": 20,
@@ -119704,8 +119871,8 @@
           "line": {
             "homeLine": 3,
             "total": 44.5,
-            "homeMoneyline": 125,
-            "awayMoneyline": -148,
+            "homeMoneyline": 132,
+            "awayMoneyline": -157,
             "details": "HOU -3",
             "provider": "DraftKings",
             "closing": false
@@ -119761,6 +119928,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 24,
+              "home_score": 21,
+              "winner": "HOU",
+              "confidence": 0.58,
+              "reason": "Model prediction",
+              "factors": [
+                "HOU offense",
+                "WSH QB status"
+              ],
+              "first_half": "HOU"
+            },
+            "llama-v3": {
+              "away_score": 24,
+              "home_score": 21,
+              "winner": "HOU",
+              "confidence": 0.58,
+              "reason": "HOU's slight edge per MODEL",
+              "factors": [
+                "HOU's rating",
+                "WSH's QB status",
+                "Injury report"
+              ],
+              "first_half": "HOU"
+            },
+            "llama-v5": {
+              "away_score": 24,
+              "home_score": 21,
+              "winner": "HOU",
+              "confidence": 0.58,
+              "reason": "HOU's rating and strong defense",
+              "factors": [
+                "HOU rating +1.6",
+                "WSH injuries"
+              ],
+              "first_half": "HOU",
+              "spread": "away",
+              "debate": {
+                "home": "HOU covers -3 due to its +1.6 rating and strong defense (+1.7), outweighing WSH's home advantage.",
+                "away": "HOU covers -3 as HOU is at home with a +1.6 rating"
+              }
+            },
             "llama": {
               "away_score": 23,
               "home_score": 20,
@@ -119975,9 +120184,9 @@
           "homeHalf": null,
           "line": {
             "homeLine": -2.5,
-            "total": 41.5,
-            "homeMoneyline": -145,
-            "awayMoneyline": 122,
+            "total": 42.5,
+            "homeMoneyline": -141,
+            "awayMoneyline": 119,
             "details": "PHI -2.5",
             "provider": "DraftKings",
             "closing": false
@@ -120033,6 +120242,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 22,
+              "home_score": 25,
+              "winner": "PHI",
+              "confidence": 0.6,
+              "reason": "Model prediction",
+              "factors": [
+                "PHI home edge",
+                "IND poor defense"
+              ],
+              "first_half": "PHI"
+            },
+            "llama-v3": {
+              "away_score": 22,
+              "home_score": 25,
+              "winner": "PHI",
+              "confidence": 0.6,
+              "reason": "Agree with MODEL's winner",
+              "factors": [
+                "PHI's home edge",
+                "IND's poor defense",
+                "Injury concerns for PHI"
+              ],
+              "first_half": "PHI"
+            },
+            "llama-v5": {
+              "away_score": 20,
+              "home_score": 23,
+              "winner": "PHI",
+              "confidence": 0.6,
+              "reason": "PHI's home advantage and IND's weakness",
+              "factors": [
+                "PHI home",
+                "IND rating -4.6"
+              ],
+              "first_half": "PHI",
+              "spread": "home",
+              "debate": {
+                "home": "PHI covers -2.5 with home advantage and despite injuries to key players like Jalen Hurts.",
+                "away": "PHI covers -2.5 as PHI is at home and IND is -4.6"
+              }
+            },
             "llama": {
               "away_score": 20,
               "home_score": 23,
@@ -120247,9 +120498,9 @@
           "homeHalf": null,
           "line": {
             "homeLine": 2.5,
-            "total": 46.5,
+            "total": 47.5,
             "homeMoneyline": 122,
-            "awayMoneyline": -144,
+            "awayMoneyline": -145,
             "details": "KC -2.5",
             "provider": "DraftKings",
             "closing": false
@@ -120305,6 +120556,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 23,
+              "home_score": 22,
+              "winner": "KC",
+              "confidence": 0.53,
+              "reason": "Model prediction",
+              "factors": [
+                "KC strong defense",
+                "CIN offense"
+              ],
+              "first_half": "KC"
+            },
+            "llama-v3": {
+              "away_score": 23,
+              "home_score": 22,
+              "winner": "KC",
+              "confidence": 0.53,
+              "reason": "KC's narrow edge per MODEL",
+              "factors": [
+                "KC's strong defense",
+                "CIN's offense",
+                "Injury report"
+              ],
+              "first_half": "KC"
+            },
+            "llama-v5": {
+              "away_score": 23,
+              "home_score": 20,
+              "winner": "KC",
+              "confidence": 0.53,
+              "reason": "KC's strong rating and defense",
+              "factors": [
+                "KC rating +4.8",
+                "CIN injuries"
+              ],
+              "first_half": "KC",
+              "spread": "away",
+              "debate": {
+                "home": "KC covers -2.5 with its +4.8 rating, strong defense (+4.5), and past success against CIN.",
+                "away": "KC covers -2.5 as KC is +4.8 and CIN's defense is -0.4"
+              }
+            },
             "llama": {
               "away_score": 24,
               "home_score": 21,
@@ -120520,8 +120813,8 @@
           "line": {
             "homeLine": -5.5,
             "total": 45.5,
-            "homeMoneyline": -249,
-            "awayMoneyline": 205,
+            "homeMoneyline": -245,
+            "awayMoneyline": 203,
             "details": "CAR -5.5",
             "provider": "DraftKings",
             "closing": false
@@ -120577,6 +120870,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 20,
+              "home_score": 27,
+              "winner": "CAR",
+              "confidence": 0.67,
+              "reason": "Model prediction",
+              "factors": [
+                "CAR home edge",
+                "NO QB injury"
+              ],
+              "first_half": "CAR"
+            },
+            "llama-v3": {
+              "away_score": 20,
+              "home_score": 27,
+              "winner": "CAR",
+              "confidence": 0.67,
+              "reason": "CAR's home edge and recent form",
+              "factors": [
+                "CAR's offense",
+                "NO's QB injury",
+                "Injury report"
+              ],
+              "first_half": "CAR"
+            },
+            "llama-v5": {
+              "away_score": 20,
+              "home_score": 24,
+              "winner": "CAR",
+              "confidence": 0.67,
+              "reason": "CAR's home advantage and NO's injuries",
+              "factors": [
+                "CAR home",
+                "NO injuries"
+              ],
+              "first_half": "CAR",
+              "spread": "home",
+              "debate": {
+                "home": "CAR covers -5.5 with its strong offense (+1.3 rating) at home against NO with significant injuries.",
+                "away": "CAR covers -5.5 as CAR is at home and NO is -4.4"
+              }
+            },
             "llama": {
               "away_score": 20,
               "home_score": 27,
@@ -120792,8 +121127,8 @@
           "line": {
             "homeLine": -2.5,
             "total": 43.5,
-            "homeMoneyline": -136,
-            "awayMoneyline": 115,
+            "homeMoneyline": -139,
+            "awayMoneyline": 117,
             "details": "BAL -2.5",
             "provider": "DraftKings",
             "closing": false
@@ -120849,6 +121184,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 23,
+              "home_score": 22,
+              "winner": "TB",
+              "confidence": 0.51,
+              "reason": "Model prediction",
+              "factors": [
+                "TB recent form",
+                "BAL injuries"
+              ],
+              "first_half": "TB"
+            },
+            "llama-v3": {
+              "away_score": 24,
+              "home_score": 22,
+              "winner": "TB",
+              "confidence": 0.51,
+              "reason": "Toss-up, slight edge to TB",
+              "factors": [
+                "TB's recent wins",
+                "BAL's QB injury",
+                "Injury report"
+              ],
+              "first_half": "TB"
+            },
+            "llama-v5": {
+              "away_score": 20,
+              "home_score": 23,
+              "winner": "BAL",
+              "confidence": 0.51,
+              "reason": "BAL's home advantage despite injuries",
+              "factors": [
+                "BAL home",
+                "TB offense"
+              ],
+              "first_half": "BAL",
+              "spread": "home",
+              "debate": {
+                "home": "BAL covers -2.5 as its home advantage and defensive capabilities will contain TB's offense.",
+                "away": "TB wins as BAL is -2.7 and missing Lamar Jackson"
+              }
+            },
             "llama": {
               "away_score": 24,
               "home_score": 21,
@@ -121052,11 +121429,11 @@
           "awayHalf": null,
           "homeHalf": null,
           "line": {
-            "homeLine": -7.5,
+            "homeLine": -9.5,
             "total": 54.5,
-            "homeMoneyline": -490,
-            "awayMoneyline": 377,
-            "details": "DET -7.5",
+            "homeMoneyline": -542,
+            "awayMoneyline": 410,
+            "details": "DET -9.5",
             "provider": "DraftKings",
             "closing": false
           },
@@ -121111,6 +121488,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 19,
+              "home_score": 33,
+              "winner": "DET",
+              "confidence": 0.88,
+              "reason": "Model prediction",
+              "factors": [
+                "DET strong offense",
+                "TEN poor defense"
+              ],
+              "first_half": "DET"
+            },
+            "llama-v3": {
+              "away_score": 20,
+              "home_score": 33,
+              "winner": "DET",
+              "confidence": 0.88,
+              "reason": "DET's strong performance expected",
+              "factors": [
+                "DET's high rating",
+                "TEN's poor season",
+                "Indoor game"
+              ],
+              "first_half": "DET"
+            },
+            "llama-v5": {
+              "away_score": 16,
+              "home_score": 29,
+              "winner": "DET",
+              "confidence": 0.88,
+              "reason": "DET's strong rating and offense",
+              "factors": [
+                "DET rating +4.3",
+                "TEN rating -6.8"
+              ],
+              "first_half": "DET",
+              "spread": "home",
+              "debate": {
+                "home": "DET covers -7.5 with its +4.3 rating and strong offense (+4), overwhelming TEN's weak defense (-3.9).",
+                "away": "DET covers -7.5 as DET is +4.3 and TEN is -6.8"
+              }
+            },
             "llama": {
               "away_score": 17,
               "home_score": 31,
@@ -121324,11 +121743,11 @@
           "awayHalf": null,
           "homeHalf": null,
           "line": {
-            "homeLine": -3,
+            "homeLine": -2.5,
             "total": 43.5,
-            "homeMoneyline": -160,
-            "awayMoneyline": 135,
-            "details": "LV -3",
+            "homeMoneyline": -154,
+            "awayMoneyline": 130,
+            "details": "LV -2.5",
             "provider": "DraftKings",
             "closing": false
           },
@@ -121383,6 +121802,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 21,
+              "home_score": 26,
+              "winner": "LV",
+              "confidence": 0.64,
+              "reason": "Model prediction",
+              "factors": [
+                "LV home edge",
+                "LAC poor defense"
+              ],
+              "first_half": "LV"
+            },
+            "llama-v3": {
+              "away_score": 22,
+              "home_score": 26,
+              "winner": "LV",
+              "confidence": 0.64,
+              "reason": "LV's home edge and recent form",
+              "factors": [
+                "LV's offense",
+                "LAC's poor season",
+                "Indoor game"
+              ],
+              "first_half": "LV"
+            },
+            "llama-v5": {
+              "away_score": 18,
+              "home_score": 21,
+              "winner": "LV",
+              "confidence": 0.64,
+              "reason": "LV's home advantage and LAC's weakness",
+              "factors": [
+                "LV home",
+                "LAC rating -5.9"
+              ],
+              "first_half": "LV",
+              "spread": "home",
+              "debate": {
+                "home": "LV covers -3 at home against struggling LAC with a -5.9 rating.",
+                "away": "LV covers -3 as LV is at home and LAC is -5.9"
+              }
+            },
             "llama": {
               "away_score": 16,
               "home_score": 23,
@@ -121598,8 +122059,8 @@
           "line": {
             "homeLine": -5.5,
             "total": 46.5,
-            "homeMoneyline": -270,
-            "awayMoneyline": 222,
+            "homeMoneyline": -261,
+            "awayMoneyline": 215,
             "details": "SF -5.5",
             "provider": "DraftKings",
             "closing": false
@@ -121655,6 +122116,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 22,
+              "home_score": 26,
+              "winner": "SF",
+              "confidence": 0.65,
+              "reason": "Model prediction",
+              "factors": [
+                "SF strong offense",
+                "LAR injuries"
+              ],
+              "first_half": "SF"
+            },
+            "llama-v3": {
+              "away_score": 22,
+              "home_score": 26,
+              "winner": "SF",
+              "confidence": 0.65,
+              "reason": "SF's strong rating and home edge",
+              "factors": [
+                "SF's offense and defense",
+                "LAR's injuries",
+                "SF's recent form"
+              ],
+              "first_half": "SF"
+            },
+            "llama-v5": {
+              "away_score": 20,
+              "home_score": 24,
+              "winner": "SF",
+              "confidence": 0.65,
+              "reason": "SF's strong rating and offense",
+              "factors": [
+                "SF rating +6.9",
+                "LAR injuries"
+              ],
+              "first_half": "SF",
+              "spread": "home",
+              "debate": {
+                "home": "SF covers -5.5 with its top ranking and strong offense (+4.9 rating) against LAR.",
+                "away": "SF covers -5.5 as SF is +6.9 and LAR is missing Ethan Evans"
+              }
+            },
             "llama": {
               "away_score": 20,
               "home_score": 31,
@@ -121868,11 +122371,11 @@
           "awayHalf": null,
           "homeHalf": null,
           "line": {
-            "homeLine": -7,
+            "homeLine": -7.5,
             "total": 40.5,
-            "homeMoneyline": -322,
-            "awayMoneyline": 261,
-            "details": "SEA -7",
+            "homeMoneyline": -363,
+            "awayMoneyline": 290,
+            "details": "SEA -7.5",
             "provider": "DraftKings",
             "closing": false
           },
@@ -121927,6 +122430,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 17,
+              "home_score": 24,
+              "winner": "SEA",
+              "confidence": 0.74,
+              "reason": "Model prediction",
+              "factors": [
+                "SEA strong defense",
+                "NYG injuries"
+              ],
+              "first_half": "SEA"
+            },
+            "llama-v3": {
+              "away_score": 18,
+              "home_score": 25,
+              "winner": "SEA",
+              "confidence": 0.74,
+              "reason": "SEA's strong defense and home edge",
+              "factors": [
+                "SEA's rating",
+                "NYG's injuries",
+                "SEA's recent form"
+              ],
+              "first_half": "SEA"
+            },
+            "llama-v5": {
+              "away_score": 16,
+              "home_score": 20,
+              "winner": "SEA",
+              "confidence": 0.74,
+              "reason": "SEA's strong defense and home advantage",
+              "factors": [
+                "SEA rating +4.8",
+                "NYG injuries"
+              ],
+              "first_half": "SEA",
+              "spread": "home",
+              "debate": {
+                "home": "SEA covers -7 with its strong defense (+4.6 rating) and home advantage against NYG.",
+                "away": "SEA covers -7 as SEA is +4.8 and NYG is -0.6"
+              }
+            },
             "llama": {
               "away_score": 24,
               "home_score": 27,
@@ -122143,7 +122688,7 @@
             "homeLine": 2.5,
             "total": 49.5,
             "homeMoneyline": 121,
-            "awayMoneyline": -144,
+            "awayMoneyline": -143,
             "details": "BUF -2.5",
             "provider": "DraftKings",
             "closing": false
@@ -122199,6 +122744,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 27,
+              "home_score": 23,
+              "winner": "BUF",
+              "confidence": 0.63,
+              "reason": "Model prediction",
+              "factors": [
+                "BUF strong offense",
+                "GB injuries"
+              ],
+              "first_half": "BUF"
+            },
+            "llama-v3": {
+              "away_score": 29,
+              "home_score": 23,
+              "winner": "BUF",
+              "confidence": 0.63,
+              "reason": "BUF's strong offense",
+              "factors": [
+                "BUF's high rating",
+                "GB's injuries",
+                "BUF's recent form"
+              ],
+              "first_half": "BUF"
+            },
+            "llama-v5": {
+              "away_score": 29,
+              "home_score": 26,
+              "winner": "BUF",
+              "confidence": 0.63,
+              "reason": "BUF's strong rating and offense",
+              "factors": [
+                "BUF rating +6.7",
+                "GB injuries"
+              ],
+              "first_half": "BUF",
+              "spread": "away",
+              "debate": {
+                "home": "BUF covers -2.5 with its +6.7 rating and strong offense (+4.6), outmatching GB.",
+                "away": "BUF covers -2.5 as BUF is +6.7 and GB is +1.4"
+              }
+            },
             "llama": {
               "away_score": 30,
               "home_score": 24,
@@ -122413,9 +123000,9 @@
           "homeHalf": null,
           "line": {
             "homeLine": -6.5,
-            "total": 39.5,
-            "homeMoneyline": -300,
-            "awayMoneyline": 244,
+            "total": 38.5,
+            "homeMoneyline": -299,
+            "awayMoneyline": 243,
             "details": "JAX -6.5",
             "provider": "DraftKings",
             "closing": false
@@ -122471,6 +123058,48 @@
             }
           },
           "picks": {
+            "llama-v2": {
+              "away_score": 19,
+              "home_score": 24,
+              "winner": "JAX",
+              "confidence": 0.65,
+              "reason": "Model prediction",
+              "factors": [
+                "JAX strong offense",
+                "PIT injuries"
+              ],
+              "first_half": "JAX"
+            },
+            "llama-v3": {
+              "away_score": 20,
+              "home_score": 24,
+              "winner": "JAX",
+              "confidence": 0.65,
+              "reason": "JAX's strong offense and recent form",
+              "factors": [
+                "JAX's rating",
+                "PIT's injuries",
+                "JAX's home edge"
+              ],
+              "first_half": "JAX"
+            },
+            "llama-v5": {
+              "away_score": 17,
+              "home_score": 24,
+              "winner": "JAX",
+              "confidence": 0.65,
+              "reason": "JAX's strong rating and home advantage",
+              "factors": [
+                "JAX rating +5.1",
+                "PIT injuries"
+              ],
+              "first_half": "JAX",
+              "spread": "home",
+              "debate": {
+                "home": "JAX covers -6.5 with its +5.1 rating and strong offense and defense, playing at home.",
+                "away": "JAX covers -6.5 as JAX is +5.1 and at home"
+              }
+            },
             "llama": {
               "away_score": 20,
               "home_score": 27,
@@ -122675,6 +123304,60 @@
       ],
       "totals": {},
       "entries": {
+        "llama-v2": {
+          "pickedAt": "2026-12-10T13:00:43.002Z",
+          "model": "meta-llama/llama-4-maverick",
+          "modelReported": "meta-llama/llama-4-maverick",
+          "promptSha256": "eef72c52f0cd95e9a11e0ce0d0470fdd69a513552d2df4cfa01cf8960e5d1101",
+          "sha256": "cb7e23ef48892a7fa8fd074efdc69e3ffb7ecf9261bd64c1f94695bf435d71fc",
+          "intact": true,
+          "lock": {
+            "game": "TEN@DET",
+            "winner": "DET",
+            "result": null
+          },
+          "upset": {
+            "game": "MIN@NE",
+            "winner": "MIN",
+            "result": null
+          }
+        },
+        "llama-v3": {
+          "pickedAt": "2026-12-10T13:01:19.319Z",
+          "model": "meta-llama/llama-4-maverick",
+          "modelReported": "meta-llama/llama-4-maverick",
+          "promptSha256": "967ebcf4b61c460da297d6824e38411cbe6f8d66e83f2177297a6097f3b70c60",
+          "sha256": "9deebf22f8735a94b11a2b699622c348da4df0f92a91272bcbc001a668062f7b",
+          "intact": true,
+          "lock": {
+            "game": "TEN@DET",
+            "winner": "DET",
+            "result": null
+          },
+          "upset": {
+            "game": "ATL@CLE",
+            "winner": "CLE",
+            "result": null
+          }
+        },
+        "llama-v5": {
+          "pickedAt": "2026-12-10T13:02:12.580Z",
+          "model": "meta-llama/llama-4-maverick",
+          "modelReported": "meta-llama/llama-4-maverick",
+          "promptSha256": "b22239f63bfceaefbf2dd6ae74bf4de9badbcb10baa138ceb5d673a5ae100d3a",
+          "sha256": "74c4f59a6b28d0e37685e550ca0406ec1fbc510e37b844e53ca20e1daeaa4797",
+          "intact": true,
+          "lock": {
+            "game": "TEN@DET",
+            "winner": "DET",
+            "result": null
+          },
+          "upset": {
+            "game": "ATL@CLE",
+            "winner": "CLE",
+            "result": null
+          }
+        },
         "llama": {
           "pickedAt": "2026-12-08T15:00:18.851Z",
           "model": "meta-llama/llama-4-maverick",
