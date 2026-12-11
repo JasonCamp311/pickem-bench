@@ -31,6 +31,10 @@
     "llama-v5.json": {
       "sha256": "74c4f59a6b28d0e37685e550ca0406ec1fbc510e37b844e53ca20e1daeaa4797",
       "lockedAt": "2026-12-10T13:02:12.580Z"
+    },
+    "llama-v4.json": {
+      "sha256": "61224ac4a4ab06cb0d4d708e4d156fb89a19d40c22624d060e13845ccb52afe7",
+      "lockedAt": "2026-12-11T13:01:06.093Z"
     }
   }
 }
