@@ -1,0 +1,264 @@
+{
+  "id": "llama",
+  "label": "Llama 4 Maverick",
+  "provider": "openrouter",
+  "model": "meta-llama/llama-4-maverick",
+  "track": "v1",
+  "modelReported": "meta-llama/llama-4-maverick",
+  "season": 2026,
+  "week": 15,
+  "pickedAt": "2026-12-15T15:00:21.294Z",
+  "promptSha256": "8d02b966e9182d8b3b27edade61e41fb51a0779ce997cf47304c87d1aac7aaf4",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 6724,
+    "completion_tokens": 868,
+    "total_tokens": 7592,
+    "cost": 0.0032214,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0032214,
+      "upstream_inference_prompt_cost": 0.0023534,
+      "upstream_inference_completions_cost": 0.000868
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lock": "DEN@LV",
+  "upset": "CIN@CAR",
+  "picks": [
+    {
+      "game": "SF@LAC",
+      "away_score": 31,
+      "home_score": 17,
+      "winner": "SF",
+      "confidence": 0.83,
+      "reason": "49ers' strong offense and defense against struggling Chargers",
+      "first_half": "SF",
+      "factors": [
+        "SF strong offense",
+        "LAC poor defense",
+        "SF recent form"
+      ]
+    },
+    {
+      "game": "SEA@PHI",
+      "away_score": 24,
+      "home_score": 20,
+      "winner": "SEA",
+      "confidence": 0.68,
+      "reason": "Seahawks' recent form and Eagles' struggles",
+      "first_half": null,
+      "factors": [
+        "SEA recent wins",
+        "PHI inconsistent offense",
+        "SEA strong defense"
+      ]
+    },
+    {
+      "game": "CHI@BUF",
+      "away_score": 24,
+      "home_score": 30,
+      "winner": "BUF",
+      "confidence": 0.62,
+      "reason": "Bills' strong offense and Bears' defensive issues",
+      "first_half": null,
+      "factors": [
+        "BUF strong offense",
+        "CHI defensive issues",
+        "BUF home advantage"
+      ]
+    },
+    {
+      "game": "ATL@WSH",
+      "away_score": 20,
+      "home_score": 24,
+      "winner": "WSH",
+      "confidence": 0.58,
+      "reason": "Commanders' home form and Falcons' struggles",
+      "first_half": null,
+      "factors": [
+        "WSH home form",
+        "ATL poor offense",
+        "WSH recent win"
+      ]
+    },
+    {
+      "game": "BAL@PIT",
+      "away_score": 20,
+      "home_score": 23,
+      "winner": "PIT",
+      "confidence": 0.55,
+      "reason": "Steelers' home defense and Ravens' struggles",
+      "first_half": null,
+      "factors": [
+        "PIT home defense",
+        "BAL poor recent form",
+        "PIT strong at home"
+      ]
+    },
+    {
+      "game": "CIN@CAR",
+      "away_score": 30,
+      "home_score": 27,
+      "winner": "CIN",
+      "confidence": 0.65,
+      "reason": "Bengals' strong offense against Panthers' weak defense",
+      "first_half": null,
+      "factors": [
+        "CIN strong offense",
+        "CAR defensive issues",
+        "CIN recent form"
+      ]
+    },
+    {
+      "game": "CLE@NYG",
+      "away_score": 24,
+      "home_score": 21,
+      "winner": "CLE",
+      "confidence": 0.6,
+      "reason": "Browns' recent form and Giants' inconsistent offense",
+      "first_half": null,
+      "factors": [
+        "CLE recent wins",
+        "NYG inconsistent offense",
+        "CLE strong defense"
+      ]
+    },
+    {
+      "game": "IND@TEN",
+      "away_score": 24,
+      "home_score": 20,
+      "winner": "IND",
+      "confidence": 0.57,
+      "reason": "Colts' recent win and Titans' struggles",
+      "first_half": null,
+      "factors": [
+        "IND recent win",
+        "TEN poor offense",
+        "IND strong defense"
+      ]
+    },
+    {
+      "game": "JAX@HOU",
+      "away_score": 27,
+      "home_score": 24,
+      "winner": "JAX",
+      "confidence": 0.72,
+      "reason": "Jaguars' strong offense and Texans' defensive issues",
+      "first_half": null,
+      "factors": [
+        "JAX strong offense",
+        "HOU defensive issues",
+        "JAX recent form"
+      ]
+    },
+    {
+      "game": "MIA@GB",
+      "away_score": 17,
+      "home_score": 20,
+      "winner": "GB",
+      "confidence": 0.53,
+      "reason": "Packers' home form and Dolphins' struggles",
+      "first_half": null,
+      "factors": [
+        "GB home form",
+        "MIA poor offense",
+        "GB strong defense"
+      ]
+    },
+    {
+      "game": "NO@TB",
+      "away_score": 20,
+      "home_score": 23,
+      "winner": "TB",
+      "confidence": 0.52,
+      "reason": "Buccaneers' recent form and Saints' struggles",
+      "first_half": null,
+      "factors": [
+        "TB recent wins",
+        "NO poor offense",
+        "TB strong defense"
+      ]
+    },
+    {
+      "game": "NYJ@ARI",
+      "away_score": 20,
+      "home_score": 17,
+      "winner": "NYJ",
+      "confidence": 0.51,
+      "reason": "Jets' recent form and Cardinals' struggles",
+      "first_half": null,
+      "factors": [
+        "NYJ recent wins",
+        "ARI poor offense",
+        "NYJ strong defense"
+      ]
+    },
+    {
+      "game": "DAL@LAR",
+      "away_score": 27,
+      "home_score": 24,
+      "winner": "DAL",
+      "confidence": 0.59,
+      "reason": "Cowboys' strong offense and Rams' defensive issues",
+      "first_half": null,
+      "factors": [
+        "DAL strong offense",
+        "LAR defensive issues",
+        "DAL recent form"
+      ]
+    },
+    {
+      "game": "DEN@LV",
+      "away_score": 24,
+      "home_score": 20,
+      "winner": "DEN",
+      "confidence": 0.78,
+      "reason": "Broncos' strong defense and Raiders' offensive issues",
+      "first_half": null,
+      "factors": [
+        "DEN strong defense",
+        "LV poor offense",
+        "DEN recent form"
+      ]
+    },
+    {
+      "game": "DET@MIN",
+      "away_score": 27,
+      "home_score": 24,
+      "winner": "DET",
+      "confidence": 0.75,
+      "reason": "Lions' strong offense and Vikings' defensive issues",
+      "first_half": null,
+      "factors": [
+        "DET strong offense",
+        "MIN defensive issues",
+        "DET recent form"
+      ]
+    },
+    {
+      "game": "NE@KC",
+      "away_score": 20,
+      "home_score": 24,
+      "winner": "KC",
+      "confidence": 0.56,
+      "reason": "Chiefs' strong defense and Patriots' struggles",
+      "first_half": null,
+      "factors": [
+        "KC strong defense",
+        "NE poor recent form",
+        "KC home advantage"
+      ]
+    }
+  ]
+}
