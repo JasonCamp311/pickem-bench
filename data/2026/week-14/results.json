@@ -1,16 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "gradedAt": "2026-12-14T13:00:01.483Z",
+  "gradedAt": "2026-12-15T13:00:23.376Z",
   "games": {
-    "PIT@JAX": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
-    },
     "MIN@NE": {
       "status": "final",
       "awayScore": 10,
@@ -231,6 +223,22 @@
         "awayMoneyline": -148,
         "total": 51.5,
         "details": "BUF -2.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
+    },
+    "PIT@JAX": {
+      "status": "final",
+      "awayScore": 9,
+      "homeScore": 27,
+      "awayHalf": 6,
+      "homeHalf": 17,
+      "line": {
+        "homeLine": -6,
+        "homeMoneyline": -275,
+        "awayMoneyline": 225,
+        "total": 36.5,
+        "details": "JAX -6",
         "provider": "DraftKings",
         "source": "closing"
       }

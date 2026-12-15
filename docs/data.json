@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-14T13:00:02.095Z",
+  "generatedAt": "2026-12-15T13:00:23.528Z",
   "contestants": [
     {
       "id": "gpt",
@@ -620,26 +620,26 @@
       "marginErrorSum": 1312
     },
     "llama-v2": {
-      "n": 143,
+      "n": 144,
       "su": [
-        95,
+        96,
         47,
         1
       ],
       "ats": [
         67,
-        64,
+        65,
         1
       ],
-      "atsN": 132,
+      "atsN": 133,
       "ou": [
         67,
-        76,
+        77,
         0
       ],
-      "ouN": 143,
+      "ouN": 144,
       "fh": [
-        86,
+        87,
         49,
         8
       ],
@@ -659,30 +659,30 @@
       ],
       "exact": 0,
       "teamHits": 8,
-      "brierSum": 29.544100000000004,
-      "marginErrorSum": 1395
+      "brierSum": 29.666600000000003,
+      "marginErrorSum": 1408
     },
     "llama": {
-      "n": 143,
+      "n": 144,
       "su": [
-        94,
+        95,
         48,
         1
       ],
       "ats": [
-        63,
+        64,
         70,
         1
       ],
-      "atsN": 134,
+      "atsN": 135,
       "ou": [
         56,
-        87,
+        88,
         0
       ],
-      "ouN": 143,
+      "ouN": 144,
       "fh": [
-        80,
+        81,
         40,
         8
       ],
@@ -701,9 +701,9 @@
         8
       ],
       "exact": 0,
-      "teamHits": 15,
-      "brierSum": 31.870200000000004,
-      "marginErrorSum": 1494
+      "teamHits": 16,
+      "brierSum": 31.972600000000003,
+      "marginErrorSum": 1505
     },
     "local-v2": {
       "n": 57,
@@ -792,24 +792,24 @@
       "marginErrorSum": 612
     },
     "math-v2": {
-      "n": 143,
+      "n": 144,
       "su": [
-        94,
+        95,
         48,
         1
       ],
       "ats": [
         68,
-        71,
+        72,
         1
       ],
-      "atsN": 140,
+      "atsN": 141,
       "ou": [
         64,
-        77,
+        78,
         0
       ],
-      "ouN": 141,
+      "ouN": 142,
       "fh": [
         0,
         0,
@@ -831,8 +831,8 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 29.453100000000003,
-      "marginErrorSum": 1371.9999999999998
+      "brierSum": 29.5756,
+      "marginErrorSum": 1385.7999999999997
     },
     "consensus": {
       "n": 129,
@@ -921,18 +921,18 @@
       "marginErrorSum": 1086.1
     },
     "base-home": {
-      "n": 143,
+      "n": 144,
       "su": [
-        72,
+        73,
         70,
         1
       ],
       "ats": [
         55,
-        74,
+        75,
         0
       ],
-      "atsN": 129,
+      "atsN": 130,
       "ou": [
         0,
         0,
@@ -960,13 +960,13 @@
       ],
       "exact": 0,
       "teamHits": 18,
-      "brierSum": 36.0607,
-      "marginErrorSum": 1622
+      "brierSum": 36.2456,
+      "marginErrorSum": 1637
     },
     "base-favorite": {
-      "n": 143,
+      "n": 144,
       "su": [
-        100,
+        101,
         42,
         1
       ],
@@ -1003,8 +1003,8 @@
       ],
       "exact": 0,
       "teamHits": 10,
-      "brierSum": 30.017500000000002,
-      "marginErrorSum": 1452
+      "brierSum": 30.14,
+      "marginErrorSum": 1467
     },
     "claude-v4": {
       "n": 56,
@@ -1179,26 +1179,26 @@
       "marginErrorSum": 702
     },
     "llama-v4": {
-      "n": 99,
+      "n": 100,
       "su": [
-        71,
+        72,
         28,
         0
       ],
       "ats": [
-        54,
+        55,
         38,
         1
       ],
-      "atsN": 93,
+      "atsN": 94,
       "ou": [
         46,
-        53,
+        54,
         0
       ],
-      "ouN": 99,
+      "ouN": 100,
       "fh": [
-        63,
+        64,
         32,
         4
       ],
@@ -1206,7 +1206,7 @@
       "clv": [
         26,
         32,
-        35
+        36
       ],
       "lock": [
         7,
@@ -1218,8 +1218,8 @@
       ],
       "exact": 0,
       "teamHits": 7,
-      "brierSum": 18.7583,
-      "marginErrorSum": 934
+      "brierSum": 18.8808,
+      "marginErrorSum": 947
     },
     "local-v4": {
       "n": 14,
@@ -1265,24 +1265,24 @@
       "marginErrorSum": 150
     },
     "math-v4": {
-      "n": 100,
+      "n": 101,
       "su": [
-        70,
+        71,
         30,
         0
       ],
       "ats": [
         30,
-        37,
+        38,
         1
       ],
-      "atsN": 68,
+      "atsN": 69,
       "ou": [
         46,
-        52,
+        53,
         0
       ],
-      "ouN": 98,
+      "ouN": 99,
       "fh": [
         0,
         0,
@@ -1290,7 +1290,7 @@
       ],
       "passes": 32,
       "clv": [
-        30,
+        31,
         23,
         15
       ],
@@ -1304,8 +1304,8 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 19.0745,
-      "marginErrorSum": 968.8
+      "brierSum": 19.197,
+      "marginErrorSum": 982.5999999999999
     },
     "consensus-v4": {
       "n": 72,
@@ -1695,26 +1695,26 @@
       "marginErrorSum": 553
     },
     "llama-v3": {
-      "n": 86,
+      "n": 87,
       "su": [
-        61,
+        62,
         25,
         0
       ],
       "ats": [
         38,
-        41,
+        42,
         1
       ],
-      "atsN": 80,
+      "atsN": 81,
       "ou": [
         41,
-        45,
+        46,
         0
       ],
-      "ouN": 86,
+      "ouN": 87,
       "fh": [
-        54,
+        55,
         28,
         4
       ],
@@ -1734,30 +1734,30 @@
       ],
       "exact": 0,
       "teamHits": 4,
-      "brierSum": 16.3279,
-      "marginErrorSum": 836
+      "brierSum": 16.450400000000002,
+      "marginErrorSum": 850
     },
     "llama-v5": {
-      "n": 85,
+      "n": 86,
       "su": [
-        60,
+        61,
         25,
         0
       ],
       "ats": [
-        48,
+        49,
         33,
         1
       ],
-      "atsN": 82,
+      "atsN": 83,
       "ou": [
         36,
-        49,
+        50,
         0
       ],
-      "ouN": 85,
+      "ouN": 86,
       "fh": [
-        55,
+        56,
         26,
         4
       ],
@@ -1765,7 +1765,7 @@
       "clv": [
         22,
         24,
-        36
+        37
       ],
       "lock": [
         6,
@@ -1777,28 +1777,28 @@
       ],
       "exact": 0,
       "teamHits": 5,
-      "brierSum": 16.0473,
-      "marginErrorSum": 800
+      "brierSum": 16.1698,
+      "marginErrorSum": 811
     },
     "math-v3": {
-      "n": 86,
+      "n": 87,
       "su": [
-        60,
+        61,
         26,
         0
       ],
       "ats": [
         40,
-        42,
+        43,
         1
       ],
-      "atsN": 83,
+      "atsN": 84,
       "ou": [
         39,
-        45,
+        46,
         0
       ],
-      "ouN": 84,
+      "ouN": 85,
       "fh": [
         0,
         0,
@@ -1820,28 +1820,28 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 16.4827,
-      "marginErrorSum": 817.5
+      "brierSum": 16.6052,
+      "marginErrorSum": 831.3
     },
     "math-v5": {
-      "n": 86,
+      "n": 87,
       "su": [
-        60,
+        61,
         26,
         0
       ],
       "ats": [
         25,
-        34,
+        35,
         1
       ],
-      "atsN": 60,
+      "atsN": 61,
       "ou": [
         39,
-        45,
+        46,
         0
       ],
-      "ouN": 84,
+      "ouN": 85,
       "fh": [
         0,
         0,
@@ -1849,7 +1849,7 @@
       ],
       "passes": 26,
       "clv": [
-        29,
+        30,
         18,
         13
       ],
@@ -1863,8 +1863,8 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 16.4827,
-      "marginErrorSum": 817.5
+      "brierSum": 16.6052,
+      "marginErrorSum": 831.3
     },
     "consensus-v3": {
       "n": 58,
@@ -125093,19 +125093,19 @@
           "home": "JAX",
           "kickoff": "2026-12-15T01:15:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 9,
+          "homeScore": 27,
+          "awayHalf": 6,
+          "homeHalf": 17,
           "line": {
             "homeLine": -6,
-            "total": 37.5,
-            "homeMoneyline": -276,
-            "awayMoneyline": 226,
+            "total": 36.5,
+            "homeMoneyline": -275,
+            "awayMoneyline": 225,
             "details": "JAX -6",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -125168,7 +125168,19 @@
                 "JAX strong offense",
                 "PIT injuries"
               ],
-              "first_half": "JAX"
+              "first_half": "JAX",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 13,
+                "fh": "W"
+              }
             },
             "llama-v3": {
               "away_score": 20,
@@ -125181,7 +125193,19 @@
                 "PIT's injuries",
                 "JAX's home edge"
               ],
-              "first_half": "JAX"
+              "first_half": "JAX",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 14,
+                "fh": "W"
+              }
             },
             "llama-v4": {
               "away_score": 19,
@@ -125195,7 +125219,21 @@
                 "JAX home edge"
               ],
               "first_half": "JAX",
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": -0.5,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 13,
+                "fh": "W"
+              }
             },
             "llama-v5": {
               "away_score": 17,
@@ -125212,6 +125250,20 @@
               "debate": {
                 "home": "JAX covers -6.5 with its +5.1 rating and strong offense and defense, playing at home.",
                 "away": "JAX covers -6.5 as JAX is +5.1 and at home"
+              },
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": -0.5,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 11,
+                "fh": "W"
               }
             },
             "llama": {
@@ -125225,7 +125277,19 @@
                 "PIT inconsistent offense",
                 "JAX recent form"
               ],
-              "first_half": "JAX"
+              "first_half": "JAX",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.10239999999999996,
+                "marginError": 11,
+                "fh": "W"
+              }
             },
             "math-v2": {
               "away_score": 19,
@@ -125234,7 +125298,19 @@
               "confidence": 0.65,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 13.8,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 19,
@@ -125243,7 +125319,19 @@
               "confidence": 0.65,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 13.8,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 19,
@@ -125253,7 +125341,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0.5,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 13.8,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 19,
@@ -125263,19 +125365,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0.5,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 13.8,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "JAX"
+              "winner": "JAX",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.18490000000000004,
+                "marginError": 15
+              }
             },
             "base-favorite": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.65,
-              "winner": "JAX"
+              "winner": "JAX",
+              "grade": {
+                "su": "W",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 15
+              }
             }
           },
           "v2": {
@@ -125418,26 +125556,26 @@
       ],
       "totals": {
         "llama-v2": {
-          "n": 14,
+          "n": 15,
           "su": [
-            10,
+            11,
             4,
             0
           ],
           "ats": [
             6,
-            5,
-            0
-          ],
-          "atsN": 11,
-          "ou": [
-            8,
             6,
             0
           ],
-          "ouN": 14,
-          "fh": [
+          "atsN": 12,
+          "ou": [
             8,
+            7,
+            0
+          ],
+          "ouN": 15,
+          "fh": [
+            9,
             6,
             0
           ],
@@ -125451,8 +125589,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 2.5455,
-          "marginErrorSum": 147,
+          "brierSum": 2.668,
+          "marginErrorSum": 160,
           "passes": 0,
           "clv": [
             0,
@@ -125461,26 +125599,26 @@
           ]
         },
         "llama-v3": {
-          "n": 14,
+          "n": 15,
           "su": [
-            10,
+            11,
             4,
             0
           ],
           "ats": [
             6,
-            5,
+            6,
             0
           ],
-          "atsN": 11,
+          "atsN": 12,
           "ou": [
             9,
-            5,
+            6,
             0
           ],
-          "ouN": 14,
+          "ouN": 15,
           "fh": [
-            8,
+            9,
             6,
             0
           ],
@@ -125494,8 +125632,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 2.517,
-          "marginErrorSum": 148,
+          "brierSum": 2.6395,
+          "marginErrorSum": 162,
           "passes": 0,
           "clv": [
             0,
@@ -125504,26 +125642,26 @@
           ]
         },
         "llama-v5": {
-          "n": 14,
+          "n": 15,
           "su": [
-            9,
+            10,
             5,
             0
           ],
           "ats": [
-            5,
+            6,
             9,
             0
           ],
-          "atsN": 14,
+          "atsN": 15,
           "ou": [
             4,
-            10,
+            11,
             0
           ],
-          "ouN": 14,
+          "ouN": 15,
           "fh": [
-            9,
+            10,
             5,
             0
           ],
@@ -125537,36 +125675,36 @@
           ],
           "exact": 0,
           "teamHits": 1,
-          "brierSum": 2.5558,
-          "marginErrorSum": 156,
+          "brierSum": 2.6783,
+          "marginErrorSum": 167,
           "passes": 0,
           "clv": [
             4,
             7,
-            3
+            4
           ]
         },
         "llama": {
-          "n": 14,
+          "n": 15,
           "su": [
-            10,
+            11,
             4,
             0
           ],
           "ats": [
-            6,
+            7,
             5,
             0
           ],
-          "atsN": 11,
+          "atsN": 12,
           "ou": [
             8,
-            6,
+            7,
             0
           ],
-          "ouN": 14,
+          "ouN": 15,
           "fh": [
-            8,
+            9,
             6,
             0
           ],
@@ -125579,9 +125717,9 @@
             1
           ],
           "exact": 0,
-          "teamHits": 1,
-          "brierSum": 2.4257,
-          "marginErrorSum": 153,
+          "teamHits": 2,
+          "brierSum": 2.5281,
+          "marginErrorSum": 164,
           "passes": 0,
           "clv": [
             0,
@@ -125590,24 +125728,24 @@
           ]
         },
         "math-v2": {
-          "n": 14,
+          "n": 15,
           "su": [
-            10,
+            11,
             4,
             0
           ],
           "ats": [
             8,
+            7,
+            0
+          ],
+          "atsN": 15,
+          "ou": [
+            8,
             6,
             0
           ],
-          "atsN": 14,
-          "ou": [
-            8,
-            5,
-            0
-          ],
-          "ouN": 13,
+          "ouN": 14,
           "fh": [
             0,
             0,
@@ -125623,8 +125761,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 2.5455,
-          "marginErrorSum": 144.3,
+          "brierSum": 2.668,
+          "marginErrorSum": 158.10000000000002,
           "passes": 0,
           "clv": [
             0,
@@ -125633,24 +125771,24 @@
           ]
         },
         "math-v3": {
-          "n": 14,
+          "n": 15,
           "su": [
-            10,
+            11,
             4,
             0
           ],
           "ats": [
             8,
+            7,
+            0
+          ],
+          "atsN": 15,
+          "ou": [
+            8,
             6,
             0
           ],
-          "atsN": 14,
-          "ou": [
-            8,
-            5,
-            0
-          ],
-          "ouN": 13,
+          "ouN": 14,
           "fh": [
             0,
             0,
@@ -125666,8 +125804,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 2.5455,
-          "marginErrorSum": 144.3,
+          "brierSum": 2.668,
+          "marginErrorSum": 158.10000000000002,
           "passes": 0,
           "clv": [
             0,
@@ -125676,24 +125814,24 @@
           ]
         },
         "math-v4": {
-          "n": 14,
+          "n": 15,
           "su": [
-            10,
+            11,
             4,
             0
           ],
           "ats": [
             5,
-            4,
-            0
-          ],
-          "atsN": 9,
-          "ou": [
-            8,
             5,
             0
           ],
-          "ouN": 13,
+          "atsN": 10,
+          "ou": [
+            8,
+            6,
+            0
+          ],
+          "ouN": 14,
           "fh": [
             0,
             0,
@@ -125709,34 +125847,34 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 2.5455,
-          "marginErrorSum": 144.3,
+          "brierSum": 2.668,
+          "marginErrorSum": 158.10000000000002,
           "passes": 5,
           "clv": [
-            3,
+            4,
             6,
             0
           ]
         },
         "math-v5": {
-          "n": 14,
+          "n": 15,
           "su": [
-            10,
+            11,
             4,
             0
           ],
           "ats": [
             5,
-            4,
-            0
-          ],
-          "atsN": 9,
-          "ou": [
-            8,
             5,
             0
           ],
-          "ouN": 13,
+          "atsN": 10,
+          "ou": [
+            8,
+            6,
+            0
+          ],
+          "ouN": 14,
           "fh": [
             0,
             0,
@@ -125752,28 +125890,28 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 2.5455,
-          "marginErrorSum": 144.3,
+          "brierSum": 2.668,
+          "marginErrorSum": 158.10000000000002,
           "passes": 5,
           "clv": [
-            3,
+            4,
             6,
             0
           ]
         },
         "base-home": {
-          "n": 14,
+          "n": 15,
           "su": [
-            7,
+            8,
             7,
             0
           ],
           "ats": [
             6,
-            5,
+            6,
             0
           ],
-          "atsN": 11,
+          "atsN": 12,
           "ou": [
             0,
             0,
@@ -125795,8 +125933,8 @@
           ],
           "exact": 0,
           "teamHits": 2,
-          "brierSum": 3.5685999999999996,
-          "marginErrorSum": 157,
+          "brierSum": 3.7534999999999994,
+          "marginErrorSum": 172,
           "passes": 0,
           "clv": [
             0,
@@ -125805,9 +125943,9 @@
           ]
         },
         "base-favorite": {
-          "n": 14,
+          "n": 15,
           "su": [
-            9,
+            10,
             5,
             0
           ],
@@ -125838,8 +125976,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 3.2150000000000003,
-          "marginErrorSum": 151,
+          "brierSum": 3.3375000000000004,
+          "marginErrorSum": 166,
           "passes": 0,
           "clv": [
             0,
@@ -125848,26 +125986,26 @@
           ]
         },
         "llama-v4": {
-          "n": 13,
+          "n": 14,
           "su": [
-            8,
+            9,
             5,
             0
           ],
           "ats": [
-            5,
+            6,
             8,
             0
           ],
-          "atsN": 13,
+          "atsN": 14,
           "ou": [
             7,
-            6,
+            7,
             0
           ],
-          "ouN": 13,
+          "ouN": 14,
           "fh": [
-            9,
+            10,
             4,
             0
           ],
@@ -125881,13 +126019,13 @@
           ],
           "exact": 0,
           "teamHits": 1,
-          "brierSum": 2.3402,
-          "marginErrorSum": 148,
+          "brierSum": 2.4627,
+          "marginErrorSum": 161,
           "passes": 0,
           "clv": [
             4,
             6,
-            3
+            4
           ]
         }
       },
