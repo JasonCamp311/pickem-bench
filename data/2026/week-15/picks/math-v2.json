@@ -1,0 +1,175 @@
+{
+  "id": "math-v2",
+  "label": "Ratings only",
+  "provider": "code",
+  "model": "src/ratings.js",
+  "track": "v2",
+  "season": 2026,
+  "week": 15,
+  "pickedAt": "2026-12-16T15:00:21.281Z",
+  "promptSha256": "e63528aa8b6b778cedd72c2a5ce71dcd766b517a50d389d6a478a51ef2729558",
+  "picks": [
+    {
+      "game": "SF@LAC",
+      "away_score": 29,
+      "home_score": 18.5,
+      "winner": "SF",
+      "confidence": 0.83,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "SEA@PHI",
+      "away_score": 24.2,
+      "home_score": 15.3,
+      "winner": "SEA",
+      "confidence": 0.79,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "CHI@BUF",
+      "away_score": 24.9,
+      "home_score": 27.7,
+      "winner": "BUF",
+      "confidence": 0.6,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "ATL@WSH",
+      "away_score": 20.2,
+      "home_score": 24.3,
+      "winner": "WSH",
+      "confidence": 0.65,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "BAL@PIT",
+      "away_score": 19.1,
+      "home_score": 25.1,
+      "winner": "PIT",
+      "confidence": 0.71,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "CIN@CAR",
+      "away_score": 28.3,
+      "home_score": 26.1,
+      "winner": "CIN",
+      "confidence": 0.58,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "CLE@NYG",
+      "away_score": 20.1,
+      "home_score": 21.1,
+      "winner": "NYG",
+      "confidence": 0.53,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "IND@TEN",
+      "away_score": 25.6,
+      "home_score": 23.5,
+      "winner": "IND",
+      "confidence": 0.58,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "JAX@HOU",
+      "away_score": 23.7,
+      "home_score": 20.6,
+      "winner": "JAX",
+      "confidence": 0.61,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "MIA@GB",
+      "away_score": 17,
+      "home_score": 26.5,
+      "winner": "GB",
+      "confidence": 0.81,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "NO@TB",
+      "away_score": 20.1,
+      "home_score": 26,
+      "winner": "TB",
+      "confidence": 0.71,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "NYJ@ARI",
+      "away_score": 23.9,
+      "home_score": 23.7,
+      "winner": "NYJ",
+      "confidence": 0.51,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "DAL@LAR",
+      "away_score": 23.1,
+      "home_score": 29.8,
+      "winner": "LAR",
+      "confidence": 0.73,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "DEN@LV",
+      "away_score": 28.1,
+      "home_score": 21,
+      "winner": "DEN",
+      "confidence": 0.74,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "DET@MIN",
+      "away_score": 20.5,
+      "home_score": 21.5,
+      "winner": "MIN",
+      "confidence": 0.54,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    },
+    {
+      "game": "NE@KC",
+      "away_score": 18.9,
+      "home_score": 22.7,
+      "winner": "KC",
+      "confidence": 0.63,
+      "reason": "The score the ratings imply, with nothing added.",
+      "first_half": null,
+      "factors": []
+    }
+  ],
+  "lock": "SF@LAC",
+  "upset": null
+}

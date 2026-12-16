@@ -3,6 +3,38 @@
     "llama.json": {
       "sha256": "fd3ddede4bd05629b8a949f25a15dac48a1742578c61b2ac5849d1cd65328063",
       "lockedAt": "2026-12-15T15:00:21.294Z"
+    },
+    "math-v2.json": {
+      "sha256": "6e59d2ed3e6007f4088cacb51c7715139abc8b28237b76895635324c07b16c71",
+      "lockedAt": "2026-12-16T15:00:21.281Z"
+    },
+    "llama-v2.json": {
+      "sha256": "b57779e0a2e3551bc4e6e6b170133cb4c952aa5ba601be37870960dea9f30b43",
+      "lockedAt": "2026-12-16T15:00:31.133Z"
+    },
+    "math-v3.json": {
+      "sha256": "5ad4130cec3dc5fbc7c5598ec9433d2841febdcd05fd0a9527d959118eda90aa",
+      "lockedAt": "2026-12-16T15:00:41.930Z"
+    },
+    "llama-v3.json": {
+      "sha256": "b5737852a37e3d42f893d1191868c6a97a83c5fd5992fcdee16ced7b4f7c673c",
+      "lockedAt": "2026-12-16T15:01:02.266Z"
+    },
+    "math-v4.json": {
+      "sha256": "c524b709e8cc1f06576bb04e487820989374c8f7ab2697a7d91d77cb48459ea4",
+      "lockedAt": "2026-12-16T15:01:13.081Z"
+    },
+    "llama-v4.json": {
+      "sha256": "901fd999d4f116befb4ee5e98116d9c435a16a269f57aa7b7fbf5797c87bdf81",
+      "lockedAt": "2026-12-16T15:01:27.041Z"
+    },
+    "math-v5.json": {
+      "sha256": "4acd66dec71487d7402b36291460b3ecaf03149d847464e7d7b0d9952925e6cc",
+      "lockedAt": "2026-12-16T15:01:37.810Z"
+    },
+    "llama-v5.json": {
+      "sha256": "dea2d83e8d92b6396f19cb4f60f88b62009f8e318ef7807ba222394308f144d5",
+      "lockedAt": "2026-12-16T15:02:01.701Z"
     }
   }
 }
