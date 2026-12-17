@@ -4,147 +4,147 @@
   "games": {
     "SF@LAC": {
       "homeLine": 10.5,
-      "homeMoneyline": 441,
-      "awayMoneyline": -591,
+      "homeMoneyline": 452,
+      "awayMoneyline": -610,
       "total": 50.5,
       "details": "SF -10.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "SEA@PHI": {
       "homeLine": 11.5,
-      "homeMoneyline": 484,
-      "awayMoneyline": -670,
-      "total": 39.5,
+      "homeMoneyline": 475,
+      "awayMoneyline": -650,
+      "total": 38.5,
       "details": "SEA -11.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "CHI@BUF": {
       "homeLine": -3,
-      "homeMoneyline": -160,
-      "awayMoneyline": 135,
+      "homeMoneyline": -154,
+      "awayMoneyline": 131,
       "total": 56.5,
       "details": "BUF -3",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "MIA@GB": {
       "homeLine": -13.5,
-      "homeMoneyline": -890,
-      "awayMoneyline": 600,
+      "homeMoneyline": -860,
+      "awayMoneyline": 593,
       "total": 42.5,
       "details": "GB -13.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "IND@TEN": {
-      "homeLine": -1.5,
-      "homeMoneyline": -113,
-      "awayMoneyline": -104,
+      "homeLine": 1.5,
+      "homeMoneyline": -104,
+      "awayMoneyline": -113,
       "total": 48.5,
-      "details": "TEN -1.5",
+      "details": "IND -1.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "CLE@NYG": {
       "homeLine": -3,
-      "homeMoneyline": -150,
-      "awayMoneyline": 127,
+      "homeMoneyline": -149,
+      "awayMoneyline": 126,
       "total": 41.5,
       "details": "NYG -3",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "BAL@PIT": {
       "homeLine": -2.5,
       "homeMoneyline": -136,
-      "awayMoneyline": 116,
-      "total": 38.5,
+      "awayMoneyline": 115,
+      "total": 39.5,
       "details": "PIT -2.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "NO@TB": {
       "homeLine": -6.5,
-      "homeMoneyline": -301,
-      "awayMoneyline": 245,
+      "homeMoneyline": -324,
+      "awayMoneyline": 262,
       "total": 42.5,
       "details": "TB -6.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "ATL@WSH": {
       "homeLine": -5.5,
-      "homeMoneyline": -247,
-      "awayMoneyline": 204,
+      "homeMoneyline": -243,
+      "awayMoneyline": 201,
       "total": 41.5,
       "details": "WSH -5.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "CIN@CAR": {
       "homeLine": 3.5,
-      "homeMoneyline": 166,
-      "awayMoneyline": -198,
+      "homeMoneyline": 162,
+      "awayMoneyline": -194,
       "total": 55.5,
       "details": "CIN -3.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "JAX@HOU": {
-      "homeLine": -3.5,
-      "homeMoneyline": -173,
-      "awayMoneyline": 145,
+      "homeLine": -3,
+      "homeMoneyline": -152,
+      "awayMoneyline": 128,
       "total": 42.5,
-      "details": "HOU -3.5",
+      "details": "HOU -3",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "NYJ@ARI": {
-      "homeLine": 4.5,
-      "homeMoneyline": 188,
-      "awayMoneyline": -226,
+      "homeLine": 5.5,
+      "homeMoneyline": 192,
+      "awayMoneyline": -231,
       "total": 43.5,
-      "details": "NYJ -4.5",
+      "details": "NYJ -5.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T13:00:06.309Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "DEN@LV": {
-      "homeLine": 6.5,
-      "homeMoneyline": 230,
-      "awayMoneyline": -280,
+      "homeLine": 7,
+      "homeMoneyline": 261,
+      "awayMoneyline": -323,
       "total": 45.5,
-      "details": "DEN -6.5",
+      "details": "DEN -7",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "DAL@LAR": {
       "homeLine": -3.5,
       "homeMoneyline": -189,
-      "awayMoneyline": 159,
+      "awayMoneyline": 158,
       "total": 51.5,
       "details": "LAR -3.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "DET@MIN": {
       "homeLine": -4.5,
-      "homeMoneyline": -215,
-      "awayMoneyline": 179,
-      "total": 45.5,
+      "homeMoneyline": -222,
+      "awayMoneyline": 185,
+      "total": 44.5,
       "details": "MIN -4.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T13:00:06.309Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     },
     "NE@KC": {
       "homeLine": -10.5,
-      "homeMoneyline": -630,
-      "awayMoneyline": 460,
-      "total": 38.5,
+      "homeMoneyline": -620,
+      "awayMoneyline": 459,
+      "total": 37.5,
       "details": "KC -10.5",
       "provider": "DraftKings",
-      "fetchedAt": "2026-12-16T15:02:12.805Z"
+      "fetchedAt": "2026-12-17T13:01:14.008Z"
     }
   }
 }
