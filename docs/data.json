@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-18T13:00:57.051Z",
+  "generatedAt": "2026-12-19T13:00:59.337Z",
   "contestants": [
     {
       "id": "gpt",
@@ -126687,9 +126687,9 @@
           "homeHalf": null,
           "line": {
             "homeLine": 11.5,
-            "total": 38.5,
-            "homeMoneyline": 473,
-            "awayMoneyline": -650,
+            "total": 39.5,
+            "homeMoneyline": 527,
+            "awayMoneyline": -740,
             "details": "SEA -11.5",
             "provider": "DraftKings",
             "closing": false
@@ -127019,9 +127019,9 @@
           "homeHalf": null,
           "line": {
             "homeLine": -3,
-            "total": 56.5,
-            "homeMoneyline": -160,
-            "awayMoneyline": 135,
+            "total": 55.5,
+            "homeMoneyline": -172,
+            "awayMoneyline": 145,
             "details": "BUF -3",
             "provider": "DraftKings",
             "closing": false
@@ -127352,8 +127352,8 @@
           "line": {
             "homeLine": -5.5,
             "total": 41.5,
-            "homeMoneyline": -251,
-            "awayMoneyline": 207,
+            "homeMoneyline": -256,
+            "awayMoneyline": 211,
             "details": "WSH -5.5",
             "provider": "DraftKings",
             "closing": false
@@ -127684,8 +127684,8 @@
           "line": {
             "homeLine": -2.5,
             "total": 39.5,
-            "homeMoneyline": -137,
-            "awayMoneyline": 116,
+            "homeMoneyline": -140,
+            "awayMoneyline": 118,
             "details": "PIT -2.5",
             "provider": "DraftKings",
             "closing": false
@@ -128016,8 +128016,8 @@
           "line": {
             "homeLine": 3.5,
             "total": 55.5,
-            "homeMoneyline": 158,
-            "awayMoneyline": -189,
+            "homeMoneyline": 156,
+            "awayMoneyline": -186,
             "details": "CIN -3.5",
             "provider": "DraftKings",
             "closing": false
@@ -128348,8 +128348,8 @@
           "line": {
             "homeLine": -3,
             "total": 41.5,
-            "homeMoneyline": -151,
-            "awayMoneyline": 128,
+            "homeMoneyline": -150,
+            "awayMoneyline": 127,
             "details": "NYG -3",
             "provider": "DraftKings",
             "closing": false
@@ -128680,8 +128680,8 @@
           "line": {
             "homeLine": 1.5,
             "total": 48.5,
-            "homeMoneyline": -101,
-            "awayMoneyline": -116,
+            "homeMoneyline": 100,
+            "awayMoneyline": -118,
             "details": "IND -1.5",
             "provider": "DraftKings",
             "closing": false
@@ -129010,11 +129010,11 @@
           "awayHalf": null,
           "homeHalf": null,
           "line": {
-            "homeLine": -3,
-            "total": 41.5,
-            "homeMoneyline": -168,
-            "awayMoneyline": 141,
-            "details": "HOU -3",
+            "homeLine": -3.5,
+            "total": 40.5,
+            "homeMoneyline": -205,
+            "awayMoneyline": 171,
+            "details": "HOU -3.5",
             "provider": "DraftKings",
             "closing": false
           },
@@ -129342,11 +129342,11 @@
           "awayHalf": null,
           "homeHalf": null,
           "line": {
-            "homeLine": -13.5,
+            "homeLine": -14,
             "total": 42.5,
-            "homeMoneyline": -880,
-            "awayMoneyline": 600,
-            "details": "GB -13.5",
+            "homeMoneyline": -980,
+            "awayMoneyline": 650,
+            "details": "GB -14",
             "provider": "DraftKings",
             "closing": false
           },
@@ -129676,8 +129676,8 @@
           "line": {
             "homeLine": -6.5,
             "total": 42.5,
-            "homeMoneyline": -328,
-            "awayMoneyline": 265,
+            "homeMoneyline": -302,
+            "awayMoneyline": 245,
             "details": "TB -6.5",
             "provider": "DraftKings",
             "closing": false
@@ -130008,8 +130008,8 @@
           "line": {
             "homeLine": 5.5,
             "total": 43.5,
-            "homeMoneyline": 194,
-            "awayMoneyline": -233,
+            "homeMoneyline": 203,
+            "awayMoneyline": -246,
             "details": "NYJ -5.5",
             "provider": "DraftKings",
             "closing": false
@@ -130340,8 +130340,8 @@
           "line": {
             "homeLine": -3.5,
             "total": 51.5,
-            "homeMoneyline": -211,
-            "awayMoneyline": 176,
+            "homeMoneyline": -206,
+            "awayMoneyline": 172,
             "details": "LAR -3.5",
             "provider": "DraftKings",
             "closing": false
@@ -130672,8 +130672,8 @@
           "line": {
             "homeLine": 7,
             "total": 45.5,
-            "homeMoneyline": 247,
-            "awayMoneyline": -304,
+            "homeMoneyline": 249,
+            "awayMoneyline": -306,
             "details": "DEN -7",
             "provider": "DraftKings",
             "closing": false
@@ -131004,8 +131004,8 @@
           "line": {
             "homeLine": -4.5,
             "total": 44.5,
-            "homeMoneyline": -205,
-            "awayMoneyline": 171,
+            "homeMoneyline": -206,
+            "awayMoneyline": 172,
             "details": "MIN -4.5",
             "provider": "DraftKings",
             "closing": false
@@ -131336,8 +131336,8 @@
           "line": {
             "homeLine": -10.5,
             "total": 37.5,
-            "homeMoneyline": -598,
-            "awayMoneyline": 445,
+            "homeMoneyline": -594,
+            "awayMoneyline": 443,
             "details": "KC -10.5",
             "provider": "DraftKings",
             "closing": false
