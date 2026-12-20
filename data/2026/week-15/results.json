@@ -1,40 +1,8 @@
 {
   "season": 2026,
   "week": 15,
-  "gradedAt": "2026-12-18T13:00:56.904Z",
+  "gradedAt": "2026-12-20T13:01:00.399Z",
   "games": {
-    "SF@LAC": {
-      "status": "final",
-      "awayScore": 31,
-      "homeScore": 21,
-      "awayHalf": 21,
-      "homeHalf": 7,
-      "line": {
-        "homeLine": 9.5,
-        "homeMoneyline": 416,
-        "awayMoneyline": -552,
-        "total": 50.5,
-        "details": "SF -9.5",
-        "provider": "DraftKings",
-        "source": "closing"
-      }
-    },
-    "SEA@PHI": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
-    },
-    "CHI@BUF": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
-    },
     "MIA@GB": {
       "status": "scheduled",
       "awayScore": null,
@@ -130,6 +98,54 @@
       "awayHalf": null,
       "homeHalf": null,
       "line": null
+    },
+    "SF@LAC": {
+      "status": "final",
+      "awayScore": 31,
+      "homeScore": 21,
+      "awayHalf": 21,
+      "homeHalf": 7,
+      "line": {
+        "homeLine": 9.5,
+        "homeMoneyline": 416,
+        "awayMoneyline": -552,
+        "total": 50.5,
+        "details": "SF -9.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
+    },
+    "SEA@PHI": {
+      "status": "final",
+      "awayScore": 25,
+      "homeScore": 17,
+      "awayHalf": 6,
+      "homeHalf": 10,
+      "line": {
+        "homeLine": 11.5,
+        "homeMoneyline": 494,
+        "awayMoneyline": -680,
+        "total": 40.5,
+        "details": "SEA -11.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
+    },
+    "CHI@BUF": {
+      "status": "final",
+      "awayScore": 28,
+      "homeScore": 34,
+      "awayHalf": 14,
+      "homeHalf": 9,
+      "line": {
+        "homeLine": -3.5,
+        "homeMoneyline": -182,
+        "awayMoneyline": 153,
+        "total": 55.5,
+        "details": "BUF -3.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
     },
     "NE@KC": {
       "status": "scheduled",
