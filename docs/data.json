@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-20T13:01:00.534Z",
+  "generatedAt": "2026-12-21T13:00:22.849Z",
   "contestants": [
     {
       "id": "gpt",
@@ -620,28 +620,28 @@
       "marginErrorSum": 1312
     },
     "llama-v2": {
-      "n": 147,
+      "n": 159,
       "su": [
-        99,
-        47,
-        1
+        105,
+        52,
+        2
       ],
       "ats": [
-        69,
-        66,
+        75,
+        72,
         1
       ],
-      "atsN": 136,
+      "atsN": 148,
       "ou": [
-        68,
-        79,
+        73,
+        86,
         0
       ],
-      "ouN": 147,
+      "ouN": 159,
       "fh": [
-        88,
-        51,
-        8
+        94,
+        56,
+        9
       ],
       "passes": 0,
       "clv": [
@@ -655,32 +655,32 @@
       ],
       "upset": [
         1,
-        9
+        10
       ],
       "exact": 0,
-      "teamHits": 9,
-      "brierSum": 29.889100000000003,
-      "marginErrorSum": 1417
+      "teamHits": 10,
+      "brierSum": 32.6098,
+      "marginErrorSum": 1531
     },
     "llama": {
-      "n": 147,
+      "n": 159,
       "su": [
-        98,
-        48,
-        1
+        103,
+        54,
+        2
       ],
       "ats": [
-        67,
-        70,
+        73,
+        76,
         1
       ],
-      "atsN": 138,
+      "atsN": 150,
       "ou": [
-        57,
-        90,
+        61,
+        98,
         0
       ],
-      "ouN": 147,
+      "ouN": 159,
       "fh": [
         82,
         40,
@@ -693,17 +693,17 @@
         0
       ],
       "lock": [
-        8,
+        9,
         1
       ],
       "upset": [
         1,
-        8
+        9
       ],
-      "exact": 0,
-      "teamHits": 17,
-      "brierSum": 32.2483,
-      "marginErrorSum": 1513
+      "exact": 1,
+      "teamHits": 21,
+      "brierSum": 34.96340000000001,
+      "marginErrorSum": 1637
     },
     "local-v2": {
       "n": 57,
@@ -792,24 +792,24 @@
       "marginErrorSum": 612
     },
     "math-v2": {
-      "n": 147,
+      "n": 159,
       "su": [
-        98,
-        48,
-        1
+        104,
+        53,
+        2
       ],
       "ats": [
-        70,
-        73,
+        76,
+        79,
         1
       ],
-      "atsN": 144,
+      "atsN": 156,
       "ou": [
-        64,
-        81,
+        70,
+        87,
         0
       ],
-      "ouN": 145,
+      "ouN": 157,
       "fh": [
         0,
         0,
@@ -831,8 +831,8 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 29.808600000000002,
-      "marginErrorSum": 1390.3999999999996
+      "brierSum": 32.5334,
+      "marginErrorSum": 1507.2999999999997
     },
     "consensus": {
       "n": 129,
@@ -921,18 +921,18 @@
       "marginErrorSum": 1086.1
     },
     "base-home": {
-      "n": 147,
+      "n": 159,
       "su": [
-        74,
-        72,
-        1
+        79,
+        78,
+        2
       ],
       "ats": [
-        56,
-        77,
+        64,
+        81,
         0
       ],
-      "atsN": 133,
+      "atsN": 145,
       "ou": [
         0,
         0,
@@ -959,16 +959,16 @@
         0
       ],
       "exact": 0,
-      "teamHits": 18,
-      "brierSum": 37.0803,
-      "marginErrorSum": 1664
+      "teamHits": 19,
+      "brierSum": 39.95910000000001,
+      "marginErrorSum": 1781
     },
     "base-favorite": {
-      "n": 147,
+      "n": 159,
       "su": [
-        104,
-        42,
-        1
+        110,
+        47,
+        2
       ],
       "ats": [
         0,
@@ -1003,8 +1003,8 @@
       ],
       "exact": 0,
       "teamHits": 10,
-      "brierSum": 30.5075,
-      "marginErrorSum": 1482
+      "brierSum": 33.3775,
+      "marginErrorSum": 1597
     },
     "claude-v4": {
       "n": 56,
@@ -1179,47 +1179,47 @@
       "marginErrorSum": 702
     },
     "llama-v4": {
-      "n": 103,
+      "n": 115,
       "su": [
-        75,
-        28,
-        0
-      ],
-      "ats": [
-        57,
-        39,
+        81,
+        33,
         1
       ],
-      "atsN": 97,
+      "ats": [
+        62,
+        46,
+        1
+      ],
+      "atsN": 109,
       "ou": [
-        47,
-        56,
+        53,
+        62,
         0
       ],
-      "ouN": 103,
+      "ouN": 115,
       "fh": [
-        65,
-        34,
-        4
+        71,
+        39,
+        5
       ],
       "passes": 6,
       "clv": [
         27,
-        33,
-        37
+        42,
+        40
       ],
       "lock": [
         8,
         0
       ],
       "upset": [
-        1,
+        2,
         6
       ],
       "exact": 0,
-      "teamHits": 9,
-      "brierSum": 19.1138,
-      "marginErrorSum": 953
+      "teamHits": 11,
+      "brierSum": 21.8386,
+      "marginErrorSum": 1068
     },
     "local-v4": {
       "n": 14,
@@ -1265,34 +1265,34 @@
       "marginErrorSum": 150
     },
     "math-v4": {
-      "n": 104,
+      "n": 116,
       "su": [
-        74,
-        30,
-        0
-      ],
-      "ats": [
-        31,
-        38,
+        80,
+        35,
         1
       ],
-      "atsN": 70,
+      "ats": [
+        36,
+        43,
+        1
+      ],
+      "atsN": 80,
       "ou": [
-        46,
-        56,
+        52,
+        62,
         0
       ],
-      "ouN": 102,
+      "ouN": 114,
       "fh": [
         0,
         0,
         0
       ],
-      "passes": 34,
+      "passes": 36,
       "clv": [
+        33,
         31,
-        24,
-        15
+        16
       ],
       "lock": [
         8,
@@ -1304,8 +1304,8 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 19.43,
-      "marginErrorSum": 987.1999999999999
+      "brierSum": 22.154799999999998,
+      "marginErrorSum": 1104.1
     },
     "consensus-v4": {
       "n": 72,
@@ -1695,34 +1695,77 @@
       "marginErrorSum": 553
     },
     "llama-v3": {
-      "n": 90,
+      "n": 102,
       "su": [
-        65,
-        25,
-        0
-      ],
-      "ats": [
-        40,
-        43,
+        71,
+        30,
         1
       ],
-      "atsN": 84,
-      "ou": [
-        41,
+      "ats": [
+        46,
         49,
+        1
+      ],
+      "atsN": 96,
+      "ou": [
+        47,
+        55,
         0
       ],
-      "ouN": 90,
+      "ouN": 102,
       "fh": [
-        56,
-        30,
-        4
+        62,
+        35,
+        5
       ],
       "passes": 0,
       "clv": [
         0,
         0,
         0
+      ],
+      "lock": [
+        7,
+        0
+      ],
+      "upset": [
+        0,
+        7
+      ],
+      "exact": 1,
+      "teamHits": 7,
+      "brierSum": 19.4082,
+      "marginErrorSum": 970
+    },
+    "llama-v5": {
+      "n": 101,
+      "su": [
+        70,
+        30,
+        1
+      ],
+      "ats": [
+        56,
+        41,
+        1
+      ],
+      "atsN": 98,
+      "ou": [
+        44,
+        57,
+        0
+      ],
+      "ouN": 101,
+      "fh": [
+        63,
+        33,
+        5
+      ],
+      "passes": 3,
+      "clv": [
+        23,
+        34,
+        41
       ],
       "lock": [
         7,
@@ -1733,72 +1776,29 @@
         6
       ],
       "exact": 0,
-      "teamHits": 4,
-      "brierSum": 16.683400000000002,
-      "marginErrorSum": 854
-    },
-    "llama-v5": {
-      "n": 89,
-      "su": [
-        64,
-        25,
-        0
-      ],
-      "ats": [
-        51,
-        34,
-        1
-      ],
-      "atsN": 86,
-      "ou": [
-        39,
-        50,
-        0
-      ],
-      "ouN": 89,
-      "fh": [
-        57,
-        28,
-        4
-      ],
-      "passes": 3,
-      "clv": [
-        23,
-        25,
-        38
-      ],
-      "lock": [
-        7,
-        0
-      ],
-      "upset": [
-        0,
-        5
-      ],
-      "exact": 0,
-      "teamHits": 7,
-      "brierSum": 16.4028,
-      "marginErrorSum": 816
+      "teamHits": 10,
+      "brierSum": 19.127599999999997,
+      "marginErrorSum": 932
     },
     "math-v3": {
-      "n": 90,
+      "n": 102,
       "su": [
-        64,
-        26,
-        0
-      ],
-      "ats": [
-        42,
-        44,
+        70,
+        31,
         1
       ],
-      "atsN": 87,
+      "ats": [
+        48,
+        50,
+        1
+      ],
+      "atsN": 99,
       "ou": [
-        39,
-        49,
+        45,
+        55,
         0
       ],
-      "ouN": 88,
+      "ouN": 100,
       "fh": [
         0,
         0,
@@ -1820,38 +1820,38 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 16.8382,
-      "marginErrorSum": 835.9
+      "brierSum": 19.563,
+      "marginErrorSum": 952.8
     },
     "math-v5": {
-      "n": 90,
+      "n": 102,
       "su": [
-        64,
-        26,
-        0
-      ],
-      "ats": [
-        26,
-        35,
+        70,
+        31,
         1
       ],
-      "atsN": 62,
+      "ats": [
+        31,
+        40,
+        1
+      ],
+      "atsN": 72,
       "ou": [
-        39,
-        49,
+        45,
+        55,
         0
       ],
-      "ouN": 88,
+      "ouN": 100,
       "fh": [
         0,
         0,
         0
       ],
-      "passes": 28,
+      "passes": 30,
       "clv": [
-        30,
-        19,
-        13
+        32,
+        26,
+        14
       ],
       "lock": [
         7,
@@ -1863,8 +1863,8 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 16.8382,
-      "marginErrorSum": 835.9
+      "brierSum": 19.563,
+      "marginErrorSum": 952.8
     },
     "consensus-v3": {
       "n": 58,
@@ -127620,19 +127620,19 @@
           "home": "WSH",
           "kickoff": "2026-12-20T18:00:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 22,
+          "homeScore": 21,
+          "awayHalf": 0,
+          "homeHalf": 7,
           "line": {
             "homeLine": -5.5,
             "total": 43.5,
-            "homeMoneyline": -251,
-            "awayMoneyline": 208,
+            "homeMoneyline": -307,
+            "awayMoneyline": 249,
             "details": "WSH -5.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -127697,7 +127697,19 @@
                 "WSH improving",
                 "ATL QB out"
               ],
-              "first_half": "WSH"
+              "first_half": "WSH",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 4,
+                "fh": "W"
+              }
             },
             "llama-v3": {
               "away_score": 20,
@@ -127710,7 +127722,19 @@
                 "ATL's QB injury",
                 "WSH's recent performance"
               ],
-              "first_half": "WSH"
+              "first_half": "WSH",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 5,
+                "fh": "W"
+              }
             },
             "llama-v4": {
               "away_score": 21,
@@ -127724,7 +127748,21 @@
                 "ATL poor form"
               ],
               "first_half": "WSH",
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 4,
+                "fh": "W"
+              }
             },
             "llama-v5": {
               "away_score": 22,
@@ -127741,6 +127779,20 @@
               "debate": {
                 "home": "WSH is 6-6-1 and ATL is 3-10.",
                 "away": "ATL is 3-10 with a -4.3 rating, while WSH is 6-6-1 with a -1.7 rating."
+              },
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.42250000000000004,
+                "marginError": 6,
+                "fh": "W"
               }
             },
             "llama": {
@@ -127754,7 +127806,19 @@
                 "ATL poor offense",
                 "WSH recent win"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 5,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 20.2,
@@ -127763,7 +127827,19 @@
               "confidence": 0.65,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 5.100000000000001,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 20.2,
@@ -127772,7 +127848,19 @@
               "confidence": 0.65,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 5.100000000000001,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 20.2,
@@ -127782,7 +127870,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 5.100000000000001,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 20.2,
@@ -127792,19 +127894,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 5.100000000000001,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "WSH"
+              "winner": "WSH",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.32489999999999997,
+                "marginError": 4
+              }
             },
             "base-favorite": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.65,
-              "winner": "WSH"
+              "winner": "WSH",
+              "grade": {
+                "su": "L",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 4
+              }
             }
           },
           "v2": {
@@ -127952,19 +128090,19 @@
           "home": "PIT",
           "kickoff": "2026-12-20T18:00:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 13,
+          "homeScore": 13,
+          "awayHalf": 7,
+          "homeHalf": 10,
           "line": {
             "homeLine": -2.5,
             "total": 39.5,
-            "homeMoneyline": -141,
-            "awayMoneyline": 119,
+            "homeMoneyline": -138,
+            "awayMoneyline": 117,
             "details": "PIT -2.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -128029,7 +128167,19 @@
                 "PIT top defense",
                 "BAL QB injury"
               ],
-              "first_half": "PIT"
+              "first_half": "PIT",
+              "grade": {
+                "su": "T",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.03999999999999998,
+                "marginError": 5,
+                "fh": "W"
+              }
             },
             "llama-v3": {
               "away_score": 19,
@@ -128042,7 +128192,19 @@
                 "BAL's QB injury",
                 "PIT's home advantage"
               ],
-              "first_half": "PIT"
+              "first_half": "PIT",
+              "grade": {
+                "su": "T",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.044099999999999986,
+                "marginError": 6,
+                "fh": "W"
+              }
             },
             "llama-v4": {
               "away_score": 20,
@@ -128056,7 +128218,21 @@
                 "PIT home edge"
               ],
               "first_half": "PIT",
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "T",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.044099999999999986,
+                "marginError": 5,
+                "fh": "W"
+              }
             },
             "llama-v5": {
               "away_score": 21,
@@ -128073,6 +128249,20 @@
               "debate": {
                 "home": "PIT's defense is rated +2.5, 13th of 32.",
                 "away": "PIT is 8-5 with a +1.7 rating, while BAL is 4-9 with a -2.7 rating."
+              },
+              "grade": {
+                "su": "T",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.044099999999999986,
+                "marginError": 7,
+                "fh": "W"
               }
             },
             "llama": {
@@ -128086,7 +128276,19 @@
                 "BAL poor recent form",
                 "PIT strong at home"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "T",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.0025000000000000044,
+                "marginError": 3,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 19.1,
@@ -128095,7 +128297,19 @@
               "confidence": 0.71,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "T",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.044099999999999986,
+                "marginError": 6,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 19.1,
@@ -128104,7 +128318,19 @@
               "confidence": 0.71,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "T",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.044099999999999986,
+                "marginError": 6,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 19.1,
@@ -128114,7 +128340,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "T",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.044099999999999986,
+                "marginError": 6,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 19.1,
@@ -128124,19 +128364,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "T",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.044099999999999986,
+                "marginError": 6,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "PIT"
+              "winner": "PIT",
+              "grade": {
+                "su": "T",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.004899999999999993,
+                "marginError": 3
+              }
             },
             "base-favorite": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.65,
-              "winner": "PIT"
+              "winner": "PIT",
+              "grade": {
+                "su": "T",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.022500000000000006,
+                "marginError": 3
+              }
             }
           },
           "v2": {
@@ -128284,19 +128560,19 @@
           "home": "CAR",
           "kickoff": "2026-12-20T18:00:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 20,
+          "homeScore": 45,
+          "awayHalf": 13,
+          "homeHalf": 31,
           "line": {
-            "homeLine": 3,
-            "total": 55.5,
-            "homeMoneyline": 147,
-            "awayMoneyline": -174,
-            "details": "CIN -3",
+            "homeLine": 3.5,
+            "total": 56.5,
+            "homeMoneyline": 158,
+            "awayMoneyline": -189,
+            "details": "CIN -3.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -128361,7 +128637,19 @@
                 "CIN strong offense",
                 "CAR key injuries"
               ],
-              "first_half": "CIN"
+              "first_half": "CIN",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 28,
+                "fh": "L"
+              }
             },
             "llama-v3": {
               "away_score": 28,
@@ -128374,7 +128662,19 @@
                 "CAR's injuries",
                 "CIN's recent performance"
               ],
-              "first_half": "CIN"
+              "first_half": "CIN",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 27,
+                "fh": "L"
+              }
             },
             "llama-v4": {
               "away_score": 28,
@@ -128388,7 +128688,21 @@
                 "CIN recent form"
               ],
               "first_half": "CIN",
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 27,
+                "fh": "L"
+              }
             },
             "llama-v5": {
               "away_score": 30,
@@ -128405,6 +128719,20 @@
               "debate": {
                 "home": "CIN is 9-4 and CAR is 7-6.",
                 "away": "CIN is 9-4 with a +3.2 rating, while CAR is 7-6 with a -0.5 rating."
+              },
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 31,
+                "fh": "L"
               }
             },
             "llama": {
@@ -128418,7 +128746,19 @@
                 "CAR defensive issues",
                 "CIN recent form"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 28,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 28.3,
@@ -128427,7 +128767,19 @@
               "confidence": 0.58,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 27.2,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 28.3,
@@ -128436,7 +128788,19 @@
               "confidence": 0.58,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 27.2,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 28.3,
@@ -128446,7 +128810,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 27.2,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 28.3,
@@ -128456,19 +128834,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 27.2,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "CAR"
+              "winner": "CAR",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.18490000000000004,
+                "marginError": 22
+              }
             },
             "base-favorite": {
               "away_score": 23,
               "home_score": 20,
               "confidence": 0.65,
-              "winner": "CIN"
+              "winner": "CIN",
+              "grade": {
+                "su": "L",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 28
+              }
             }
           },
           "v2": {
@@ -128616,19 +129030,19 @@
           "home": "NYG",
           "kickoff": "2026-12-20T18:00:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 13,
+          "homeScore": 21,
+          "awayHalf": 10,
+          "homeHalf": 0,
           "line": {
-            "homeLine": -3,
+            "homeLine": -2.5,
             "total": 41.5,
-            "homeMoneyline": -149,
-            "awayMoneyline": 126,
-            "details": "NYG -3",
+            "homeMoneyline": -139,
+            "awayMoneyline": 117,
+            "details": "NYG -2.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -128693,7 +129107,19 @@
                 "NYG improving",
                 "CLE QB out"
               ],
-              "first_half": "NYG"
+              "first_half": "NYG",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.22089999999999999,
+                "marginError": 7,
+                "fh": "L"
+              }
             },
             "llama-v3": {
               "away_score": 20,
@@ -128706,7 +129132,19 @@
                 "CLE's QB injury",
                 "NYG's recent performance"
               ],
-              "first_half": "NYG"
+              "first_half": "NYG",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.22089999999999999,
+                "marginError": 7,
+                "fh": "L"
+              }
             },
             "llama-v4": {
               "away_score": 20,
@@ -128720,7 +129158,21 @@
                 "NYG recent form"
               ],
               "first_half": "NYG",
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": -0.5,
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.22089999999999999,
+                "marginError": 7,
+                "fh": "L"
+              }
             },
             "llama-v5": {
               "away_score": 23,
@@ -128737,6 +129189,20 @@
               "debate": {
                 "home": "CLE's defense is rated +1.7, 18th of 32.",
                 "away": "CLE is 8-5 with a -0.8 rating, while NYG is 7-5-1 with a -1.4 rating."
+              },
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": -0.5,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.22089999999999999,
+                "marginError": 7,
+                "fh": "L"
               }
             },
             "llama": {
@@ -128750,7 +129216,19 @@
                 "NYG inconsistent offense",
                 "CLE strong defense"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.36,
+                "marginError": 11,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 20.1,
@@ -128759,7 +129237,19 @@
               "confidence": 0.53,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.22089999999999999,
+                "marginError": 7,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 20.1,
@@ -128768,7 +129258,19 @@
               "confidence": 0.53,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.22089999999999999,
+                "marginError": 7,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 20.1,
@@ -128778,7 +129280,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0.5,
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.22089999999999999,
+                "marginError": 7,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 20.1,
@@ -128788,19 +129304,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0.5,
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.22089999999999999,
+                "marginError": 7,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "NYG"
+              "winner": "NYG",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.18490000000000004,
+                "marginError": 5
+              }
             },
             "base-favorite": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.65,
-              "winner": "NYG"
+              "winner": "NYG",
+              "grade": {
+                "su": "W",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 5
+              }
             }
           },
           "v2": {
@@ -128948,19 +129500,19 @@
           "home": "TEN",
           "kickoff": "2026-12-20T18:00:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 14,
+          "homeScore": 20,
+          "awayHalf": 7,
+          "homeHalf": 20,
           "line": {
-            "homeLine": 1.5,
-            "total": 46.5,
-            "homeMoneyline": -110,
-            "awayMoneyline": -107,
-            "details": "IND -1.5",
+            "homeLine": -2.5,
+            "total": 48.5,
+            "homeMoneyline": -137,
+            "awayMoneyline": 116,
+            "details": "TEN -2.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -129025,7 +129577,19 @@
                 "IND better offense",
                 "TEN worst defense"
               ],
-              "first_half": "IND"
+              "first_half": "IND",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 9,
+                "fh": "L"
+              }
             },
             "llama-v3": {
               "away_score": 26,
@@ -129038,7 +129602,19 @@
                 "TEN's poor offense",
                 "IND's away game"
               ],
-              "first_half": "IND"
+              "first_half": "IND",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 9,
+                "fh": "L"
+              }
             },
             "llama-v4": {
               "away_score": 26,
@@ -129052,7 +129628,21 @@
                 "IND recent wins"
               ],
               "first_half": "IND",
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": -1,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 9,
+                "fh": "L"
+              }
             },
             "llama-v5": {
               "away_score": 28,
@@ -129069,6 +129659,20 @@
               "debate": {
                 "home": "IND is 4-9 but TEN is 2-11.",
                 "away": "IND is 4-9 with a -3.1 rating, while TEN is 2-11 with a -6.8 rating."
+              },
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": -1,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 9,
+                "fh": "L"
               }
             },
             "llama": {
@@ -129082,7 +129686,19 @@
                 "TEN poor offense",
                 "IND strong defense"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.32489999999999997,
+                "marginError": 10,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 25.6,
@@ -129091,7 +129707,19 @@
               "confidence": 0.58,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 8.100000000000001,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 25.6,
@@ -129100,7 +129728,19 @@
               "confidence": 0.58,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 8.100000000000001,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 25.6,
@@ -129110,7 +129750,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": -1,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 8.100000000000001,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 25.6,
@@ -129120,19 +129774,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": -1,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.3364,
+                "marginError": 8.100000000000001,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "TEN"
+              "winner": "TEN",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.18490000000000004,
+                "marginError": 3
+              }
             },
             "base-favorite": {
-              "away_score": 23,
-              "home_score": 20,
+              "away_score": 20,
+              "home_score": 23,
               "confidence": 0.65,
-              "winner": "IND"
+              "winner": "TEN",
+              "grade": {
+                "su": "W",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 3
+              }
             }
           },
           "v2": {
@@ -129280,19 +129970,19 @@
           "home": "HOU",
           "kickoff": "2026-12-20T18:00:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 16,
+          "homeScore": 10,
+          "awayHalf": 13,
+          "homeHalf": 3,
           "line": {
             "homeLine": -3.5,
             "total": 40.5,
-            "homeMoneyline": -200,
-            "awayMoneyline": 167,
+            "homeMoneyline": -188,
+            "awayMoneyline": 158,
             "details": "HOU -3.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -129357,7 +130047,19 @@
                 "JAX top offense",
                 "HOU key injuries"
               ],
-              "first_half": "JAX"
+              "first_half": "JAX",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.1521,
+                "marginError": 3,
+                "fh": "W"
+              }
             },
             "llama-v3": {
               "away_score": 24,
@@ -129370,7 +130072,19 @@
                 "HOU's home advantage",
                 "JAX's recent performance"
               ],
-              "first_half": "JAX"
+              "first_half": "JAX",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.1521,
+                "marginError": 3,
+                "fh": "W"
+              }
             },
             "llama-v4": {
               "away_score": 24,
@@ -129384,7 +130098,21 @@
                 "JAX recent form"
               ],
               "first_half": "JAX",
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.1521,
+                "marginError": 3,
+                "fh": "W"
+              }
             },
             "llama-v5": {
               "away_score": 26,
@@ -129401,6 +130129,20 @@
               "debate": {
                 "home": "JAX is 9-4 and HOU is 5-8.",
                 "away": "JAX is 9-4 with a +5.9 rating, while HOU is 5-8 with a +1.3 rating."
+              },
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.1521,
+                "marginError": 0,
+                "fh": "W"
               }
             },
             "llama": {
@@ -129414,7 +130156,19 @@
                 "HOU defensive issues",
                 "JAX recent form"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.07840000000000001,
+                "marginError": 3,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 23.7,
@@ -129423,7 +130177,19 @@
               "confidence": 0.61,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.1521,
+                "marginError": 2.900000000000002,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 23.7,
@@ -129432,7 +130198,19 @@
               "confidence": 0.61,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.1521,
+                "marginError": 2.900000000000002,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 23.7,
@@ -129442,7 +130220,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.1521,
+                "marginError": 2.900000000000002,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 23.7,
@@ -129452,19 +130244,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "L",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.1521,
+                "marginError": 2.900000000000002,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "HOU"
+              "winner": "HOU",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.32489999999999997,
+                "marginError": 9
+              }
             },
             "base-favorite": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.65,
-              "winner": "HOU"
+              "winner": "HOU",
+              "grade": {
+                "su": "L",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 9
+              }
             }
           },
           "v2": {
@@ -129612,19 +130440,19 @@
           "home": "GB",
           "kickoff": "2026-12-20T18:00:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 7,
+          "homeScore": 28,
+          "awayHalf": 7,
+          "homeHalf": 14,
           "line": {
             "homeLine": -13.5,
-            "total": 43.5,
-            "homeMoneyline": -970,
-            "awayMoneyline": 640,
+            "total": 45.5,
+            "homeMoneyline": -1080,
+            "awayMoneyline": 700,
             "details": "GB -13.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -129689,7 +130517,19 @@
                 "GB solid offense",
                 "MIA worst offense"
               ],
-              "first_half": "GB"
+              "first_half": "GB",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.03609999999999998,
+                "marginError": 12,
+                "fh": "W"
+              }
             },
             "llama-v3": {
               "away_score": 17,
@@ -129702,7 +130542,19 @@
                 "MIA's poor offense",
                 "GB's recent performance"
               ],
-              "first_half": "GB"
+              "first_half": "GB",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.03609999999999998,
+                "marginError": 11,
+                "fh": "W"
+              }
             },
             "llama-v4": {
               "away_score": 18,
@@ -129716,7 +130568,21 @@
                 "GB solid injury report"
               ],
               "first_half": "GB",
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.03609999999999998,
+                "marginError": 12,
+                "fh": "W"
+              }
             },
             "llama-v5": {
               "away_score": 15,
@@ -129733,6 +130599,20 @@
               "debate": {
                 "home": "GB is 7-6 and MIA is 1-12.",
                 "away": "GB is 7-6 with a +1.2 rating, while MIA is 1-12 with a -6.8 rating."
+              },
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.03609999999999998,
+                "marginError": 7,
+                "fh": "W"
               }
             },
             "llama": {
@@ -129746,7 +130626,19 @@
                 "MIA poor offense",
                 "GB strong defense"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.22089999999999999,
+                "marginError": 18,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 17,
@@ -129755,7 +130647,19 @@
               "confidence": 0.81,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.03609999999999998,
+                "marginError": 11.5,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 17,
@@ -129764,7 +130668,19 @@
               "confidence": 0.81,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.03609999999999998,
+                "marginError": 11.5,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 17,
@@ -129774,7 +130690,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.03609999999999998,
+                "marginError": 11.5,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 17,
@@ -129784,19 +130714,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.03609999999999998,
+                "marginError": 11.5,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "GB"
+              "winner": "GB",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.18490000000000004,
+                "marginError": 18
+              }
             },
             "base-favorite": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.65,
-              "winner": "GB"
+              "winner": "GB",
+              "grade": {
+                "su": "W",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 18
+              }
             }
           },
           "v2": {
@@ -129944,19 +130910,19 @@
           "home": "TB",
           "kickoff": "2026-12-20T18:00:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 32,
+          "homeScore": 20,
+          "awayHalf": 3,
+          "homeHalf": 10,
           "line": {
             "homeLine": -6.5,
             "total": 43.5,
-            "homeMoneyline": -326,
-            "awayMoneyline": 263,
+            "homeMoneyline": -306,
+            "awayMoneyline": 249,
             "details": "TB -6.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -130021,7 +130987,19 @@
                 "TB improving",
                 "NO many injuries"
               ],
-              "first_half": "TB"
+              "first_half": "TB",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.5041,
+                "marginError": 17,
+                "fh": "W"
+              }
             },
             "llama-v3": {
               "away_score": 20,
@@ -130034,7 +131012,19 @@
                 "NO's QB injury",
                 "TB's recent performance"
               ],
-              "first_half": "TB"
+              "first_half": "TB",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.5041,
+                "marginError": 18,
+                "fh": "W"
+              }
             },
             "llama-v4": {
               "away_score": 21,
@@ -130048,7 +131038,21 @@
                 "TB recent form"
               ],
               "first_half": "TB",
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.5041,
+                "marginError": 17,
+                "fh": "W"
+              }
             },
             "llama-v5": {
               "away_score": 21,
@@ -130065,6 +131069,20 @@
               "debate": {
                 "home": "TB is 5-8 but NO is 3-10.",
                 "away": "TB is 5-8 with a -0.6 rating, while NO is 3-10 with a -5.1 rating."
+              },
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.5041,
+                "marginError": 19,
+                "fh": "W"
               }
             },
             "llama": {
@@ -130078,7 +131096,19 @@
                 "NO poor offense",
                 "TB strong defense"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.27040000000000003,
+                "marginError": 15,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 20.1,
@@ -130087,7 +131117,19 @@
               "confidence": 0.71,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.5041,
+                "marginError": 17.9,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 20.1,
@@ -130096,7 +131138,19 @@
               "confidence": 0.71,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.5041,
+                "marginError": 17.9,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 20.1,
@@ -130106,7 +131160,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "pass"
+              "spread": "pass",
+              "grade": {
+                "su": "L",
+                "ats": null,
+                "atsSide": null,
+                "pass": true,
+                "clv": null,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.5041,
+                "marginError": 17.9,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 20.1,
@@ -130116,19 +131184,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "pass"
+              "spread": "pass",
+              "grade": {
+                "su": "L",
+                "ats": null,
+                "atsSide": null,
+                "pass": true,
+                "clv": null,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.5041,
+                "marginError": 17.9,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "TB"
+              "winner": "TB",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.32489999999999997,
+                "marginError": 15
+              }
             },
             "base-favorite": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.65,
-              "winner": "TB"
+              "winner": "TB",
+              "grade": {
+                "su": "L",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 15
+              }
             }
           },
           "v2": {
@@ -130276,19 +131380,19 @@
           "home": "ARI",
           "kickoff": "2026-12-20T21:05:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 35,
+          "homeScore": 14,
+          "awayHalf": 17,
+          "homeHalf": 0,
           "line": {
             "homeLine": 4.5,
-            "total": 43.5,
-            "homeMoneyline": 205,
-            "awayMoneyline": -249,
+            "total": 42.5,
+            "homeMoneyline": 182,
+            "awayMoneyline": -218,
             "details": "NYJ -4.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -130353,7 +131457,19 @@
                 "NYJ better defense",
                 "ARI many injuries"
               ],
-              "first_half": "NYJ"
+              "first_half": "NYJ",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.24009999999999998,
+                "marginError": 18,
+                "fh": "W"
+              }
             },
             "llama-v3": {
               "away_score": 24,
@@ -130366,7 +131482,19 @@
                 "ARI's poor defense",
                 "Injuries on both teams"
               ],
-              "first_half": "NYJ"
+              "first_half": "NYJ",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.24009999999999998,
+                "marginError": 20,
+                "fh": "W"
+              }
             },
             "llama-v4": {
               "away_score": 24,
@@ -130380,7 +131508,21 @@
                 "NYJ recent wins"
               ],
               "first_half": "NYJ",
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.24009999999999998,
+                "marginError": 20,
+                "fh": "W"
+              }
             },
             "llama-v5": {
               "away_score": 26,
@@ -130397,6 +131539,20 @@
               "debate": {
                 "home": "NYJ is 4-9 and ARI is 4-9.",
                 "away": "NYJ is 4-9 with a -4.4 rating, while ARI is 4-9 with a -6.1 rating."
+              },
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.24009999999999998,
+                "marginError": 18,
+                "fh": "W"
               }
             },
             "llama": {
@@ -130410,7 +131566,19 @@
                 "ARI poor offense",
                 "NYJ strong defense"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.24009999999999998,
+                "marginError": 18,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 23.9,
@@ -130419,7 +131587,19 @@
               "confidence": 0.51,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.24009999999999998,
+                "marginError": 20.8,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 23.9,
@@ -130428,7 +131608,19 @@
               "confidence": 0.51,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.24009999999999998,
+                "marginError": 20.8,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 23.9,
@@ -130438,7 +131630,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.24009999999999998,
+                "marginError": 20.8,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 23.9,
@@ -130448,19 +131654,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.24009999999999998,
+                "marginError": 20.8,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "ARI"
+              "winner": "ARI",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "home",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.32489999999999997,
+                "marginError": 24
+              }
             },
             "base-favorite": {
               "away_score": 23,
               "home_score": 20,
               "confidence": 0.65,
-              "winner": "NYJ"
+              "winner": "NYJ",
+              "grade": {
+                "su": "W",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 18
+              }
             }
           },
           "v2": {
@@ -130608,19 +131850,19 @@
           "home": "LAR",
           "kickoff": "2026-12-20T21:25:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 23,
+          "homeScore": 30,
+          "awayHalf": 13,
+          "homeHalf": 7,
           "line": {
             "homeLine": -3.5,
-            "total": 51.5,
-            "homeMoneyline": -216,
-            "awayMoneyline": 180,
+            "total": 52.5,
+            "homeMoneyline": -217,
+            "awayMoneyline": 181,
             "details": "LAR -3.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -130685,7 +131927,19 @@
                 "LAR top defense",
                 "DAL key injuries"
               ],
-              "first_half": "LAR"
+              "first_half": "LAR",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.0729,
+                "marginError": 1,
+                "fh": "L"
+              }
             },
             "llama-v3": {
               "away_score": 23,
@@ -130698,7 +131952,19 @@
                 "DAL's injuries",
                 "LAR's recent performance"
               ],
-              "first_half": "LAR"
+              "first_half": "LAR",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": true,
+                "teamHits": 2,
+                "brier": 0.0729,
+                "marginError": 0,
+                "fh": "L"
+              }
             },
             "llama-v4": {
               "away_score": 24,
@@ -130712,7 +131978,21 @@
                 "LAR recent form"
               ],
               "first_half": "LAR",
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.0729,
+                "marginError": 1,
+                "fh": "L"
+              }
             },
             "llama-v5": {
               "away_score": 24,
@@ -130729,6 +132009,20 @@
               "debate": {
                 "home": "LAR's defense is rated +3.1, 10th of 32.",
                 "away": "LAR is 7-6 with a +3.4 rating, while DAL is 5-8 with a -1.8 rating."
+              },
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.0729,
+                "marginError": 0,
+                "fh": "L"
               }
             },
             "llama": {
@@ -130742,7 +132036,19 @@
                 "LAR defensive issues",
                 "DAL recent form"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.34809999999999997,
+                "marginError": 10,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 23.1,
@@ -130751,7 +132057,19 @@
               "confidence": 0.73,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.0729,
+                "marginError": 0.3000000000000007,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 23.1,
@@ -130760,7 +132078,19 @@
               "confidence": 0.73,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.0729,
+                "marginError": 0.3000000000000007,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 23.1,
@@ -130770,7 +132100,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.0729,
+                "marginError": 0.3000000000000007,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 23.1,
@@ -130780,19 +132124,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.0729,
+                "marginError": 0.3000000000000007,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "LAR"
+              "winner": "LAR",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.18490000000000004,
+                "marginError": 4
+              }
             },
             "base-favorite": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.65,
-              "winner": "LAR"
+              "winner": "LAR",
+              "grade": {
+                "su": "W",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 4
+              }
             }
           },
           "v2": {
@@ -130940,19 +132320,19 @@
           "home": "LV",
           "kickoff": "2026-12-20T21:25:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 31,
+          "homeScore": 30,
+          "awayHalf": 17,
+          "homeHalf": 20,
           "line": {
             "homeLine": 6.5,
-            "total": 45.5,
-            "homeMoneyline": 239,
-            "awayMoneyline": -293,
+            "total": 46.5,
+            "homeMoneyline": 238,
+            "awayMoneyline": -292,
             "details": "DEN -6.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -131017,7 +132397,19 @@
                 "DEN top offense",
                 "LV many injuries"
               ],
-              "first_half": "DEN"
+              "first_half": "DEN",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.06760000000000001,
+                "marginError": 6,
+                "fh": "L"
+              }
             },
             "llama-v3": {
               "away_score": 28,
@@ -131030,7 +132422,19 @@
                 "LV's poor defense",
                 "DEN's recent performance"
               ],
-              "first_half": "DEN"
+              "first_half": "DEN",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.06760000000000001,
+                "marginError": 6,
+                "fh": "L"
+              }
             },
             "llama-v4": {
               "away_score": 29,
@@ -131044,7 +132448,21 @@
                 "DEN solid injury report"
               ],
               "first_half": "DEN",
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.06760000000000001,
+                "marginError": 6,
+                "fh": "L"
+              }
             },
             "llama-v5": {
               "away_score": 31,
@@ -131061,6 +132479,20 @@
               "debate": {
                 "home": "DEN is 10-3 and LV is 5-8.",
                 "away": "DEN is 10-3 with a +3.7 rating, while LV is 5-8 with a -4.8 rating."
+              },
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 0,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.06760000000000001,
+                "marginError": 8,
+                "fh": "L"
               }
             },
             "llama": {
@@ -131074,7 +132506,19 @@
                 "LV poor offense",
                 "DEN recent form"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.04839999999999999,
+                "marginError": 3,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 28.1,
@@ -131083,7 +132527,19 @@
               "confidence": 0.74,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.06760000000000001,
+                "marginError": 6.100000000000001,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 28.1,
@@ -131092,7 +132548,19 @@
               "confidence": 0.74,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "L",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.06760000000000001,
+                "marginError": 6.100000000000001,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 28.1,
@@ -131102,7 +132570,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "pass"
+              "spread": "pass",
+              "grade": {
+                "su": "W",
+                "ats": null,
+                "atsSide": null,
+                "pass": true,
+                "clv": null,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.06760000000000001,
+                "marginError": 6.100000000000001,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 28.1,
@@ -131112,19 +132594,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "pass"
+              "spread": "pass",
+              "grade": {
+                "su": "W",
+                "ats": null,
+                "atsSide": null,
+                "pass": true,
+                "clv": null,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.06760000000000001,
+                "marginError": 6.100000000000001,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "LV"
+              "winner": "LV",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "home",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.32489999999999997,
+                "marginError": 4
+              }
             },
             "base-favorite": {
               "away_score": 23,
               "home_score": 20,
               "confidence": 0.65,
-              "winner": "DEN"
+              "winner": "DEN",
+              "grade": {
+                "su": "W",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.12249999999999998,
+                "marginError": 2
+              }
             }
           },
           "v2": {
@@ -131272,19 +132790,19 @@
           "home": "MIN",
           "kickoff": "2026-12-21T01:20:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 27,
+          "homeScore": 24,
+          "awayHalf": 10,
+          "homeHalf": 10,
           "line": {
-            "homeLine": -4.5,
-            "total": 44.5,
-            "homeMoneyline": -201,
-            "awayMoneyline": 168,
-            "details": "MIN -4.5",
+            "homeLine": -3.5,
+            "total": 47.5,
+            "homeMoneyline": -174,
+            "awayMoneyline": 146,
+            "details": "MIN -3.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -131349,7 +132867,19 @@
                 "MIN strong defense",
                 "DET injury concerns"
               ],
-              "first_half": "MIN"
+              "first_half": "MIN",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.2916,
+                "marginError": 4,
+                "fh": "P"
+              }
             },
             "llama-v3": {
               "away_score": 21,
@@ -131362,7 +132892,19 @@
                 "DET's injuries",
                 "MIN's recent performance"
               ],
-              "first_half": "MIN"
+              "first_half": "MIN",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.2916,
+                "marginError": 4,
+                "fh": "P"
+              }
             },
             "llama-v4": {
               "away_score": 21,
@@ -131376,7 +132918,21 @@
                 "MIN strong defense"
               ],
               "first_half": "MIN",
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": -1,
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.2916,
+                "marginError": 4,
+                "fh": "P"
+              }
             },
             "llama-v5": {
               "away_score": 23,
@@ -131393,6 +132949,20 @@
               "debate": {
                 "home": "MIN is 10-3 and has a +3.9 rating, 8th of 32.",
                 "away": "DET is 10-3 with a +4.3 rating, while MIN is 10-3 with a +3.9 rating."
+              },
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": -1,
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 1,
+                "brier": 0.2916,
+                "marginError": 4,
+                "fh": "P"
               }
             },
             "llama": {
@@ -131406,7 +132976,19 @@
                 "MIN defensive issues",
                 "DET recent form"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "W",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": true,
+                "teamHits": 2,
+                "brier": 0.0625,
+                "marginError": 0,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 20.5,
@@ -131415,7 +132997,19 @@
               "confidence": 0.54,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.2916,
+                "marginError": 4,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 20.5,
@@ -131424,7 +133018,19 @@
               "confidence": 0.54,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.2916,
+                "marginError": 4,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 20.5,
@@ -131434,7 +133040,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 1,
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.2916,
+                "marginError": 4,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 20.5,
@@ -131444,19 +133064,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": 1,
+                "ou": "L",
+                "ouSide": "under",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.2916,
+                "marginError": 4,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "MIN"
+              "winner": "MIN",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.32489999999999997,
+                "marginError": 6
+              }
             },
             "base-favorite": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.65,
-              "winner": "MIN"
+              "winner": "MIN",
+              "grade": {
+                "su": "L",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 6
+              }
             }
           },
           "v2": {
@@ -131612,8 +133268,8 @@
           "line": {
             "homeLine": -10.5,
             "total": 37.5,
-            "homeMoneyline": -598,
-            "awayMoneyline": 445,
+            "homeMoneyline": -610,
+            "awayMoneyline": 449,
             "details": "KC -10.5",
             "provider": "DraftKings",
             "closing": false
@@ -131933,28 +133589,28 @@
       ],
       "totals": {
         "llama-v2": {
-          "n": 3,
+          "n": 15,
           "su": [
-            3,
-            0,
-            0
+            9,
+            5,
+            1
           ],
           "ats": [
-            2,
-            1,
+            8,
+            7,
             0
           ],
-          "atsN": 3,
+          "atsN": 15,
           "ou": [
-            1,
-            2,
+            6,
+            9,
             0
           ],
-          "ouN": 3,
+          "ouN": 15,
           "fh": [
-            1,
-            2,
-            0
+            7,
+            7,
+            1
           ],
           "lock": [
             1,
@@ -131962,12 +133618,12 @@
           ],
           "upset": [
             0,
-            0
+            1
           ],
           "exact": 0,
-          "teamHits": 1,
-          "brierSum": 0.22250000000000003,
-          "marginErrorSum": 9,
+          "teamHits": 2,
+          "brierSum": 2.9432000000000005,
+          "marginErrorSum": 123,
           "passes": 0,
           "clv": [
             0,
@@ -131976,28 +133632,28 @@
           ]
         },
         "llama-v3": {
-          "n": 3,
+          "n": 15,
           "su": [
-            3,
-            0,
-            0
+            9,
+            5,
+            1
           ],
           "ats": [
-            2,
-            1,
+            8,
+            7,
             0
           ],
-          "atsN": 3,
+          "atsN": 15,
           "ou": [
-            0,
-            3,
+            6,
+            9,
             0
           ],
-          "ouN": 3,
+          "ouN": 15,
           "fh": [
-            1,
-            2,
-            0
+            7,
+            7,
+            1
           ],
           "lock": [
             1,
@@ -132005,12 +133661,12 @@
           ],
           "upset": [
             0,
-            0
+            1
           ],
-          "exact": 0,
-          "teamHits": 0,
-          "brierSum": 0.23300000000000004,
-          "marginErrorSum": 4,
+          "exact": 1,
+          "teamHits": 3,
+          "brierSum": 2.9578,
+          "marginErrorSum": 120,
           "passes": 0,
           "clv": [
             0,
@@ -132019,71 +133675,71 @@
           ]
         },
         "llama-v4": {
-          "n": 3,
+          "n": 15,
           "su": [
-            3,
-            0,
-            0
+            9,
+            5,
+            1
           ],
           "ats": [
-            2,
-            1,
+            7,
+            8,
             0
           ],
-          "atsN": 3,
+          "atsN": 15,
           "ou": [
-            1,
-            2,
+            7,
+            8,
             0
           ],
-          "ouN": 3,
+          "ouN": 15,
           "fh": [
-            1,
-            2,
-            0
+            7,
+            7,
+            1
           ],
           "lock": [
             1,
             0
           ],
           "upset": [
-            0,
+            1,
             0
           ],
           "exact": 0,
-          "teamHits": 2,
-          "brierSum": 0.23300000000000004,
-          "marginErrorSum": 6,
+          "teamHits": 4,
+          "brierSum": 2.9578,
+          "marginErrorSum": 121,
           "passes": 0,
           "clv": [
             1,
-            1,
-            1
+            10,
+            4
           ]
         },
         "llama-v5": {
-          "n": 3,
+          "n": 15,
           "su": [
-            3,
-            0,
-            0
+            9,
+            5,
+            1
           ],
           "ats": [
-            2,
-            1,
+            7,
+            8,
             0
           ],
-          "atsN": 3,
+          "atsN": 15,
           "ou": [
-            3,
-            0,
+            8,
+            7,
             0
           ],
-          "ouN": 3,
+          "ouN": 15,
           "fh": [
-            1,
-            2,
-            0
+            7,
+            7,
+            1
           ],
           "lock": [
             1,
@@ -132091,55 +133747,55 @@
           ],
           "upset": [
             0,
-            0
+            1
           ],
           "exact": 0,
-          "teamHits": 2,
-          "brierSum": 0.23300000000000004,
-          "marginErrorSum": 5,
+          "teamHits": 5,
+          "brierSum": 2.9578,
+          "marginErrorSum": 121,
           "passes": 0,
           "clv": [
             1,
-            1,
-            1
+            10,
+            4
           ]
         },
         "llama": {
-          "n": 3,
+          "n": 15,
           "su": [
-            3,
-            0,
-            0
+            8,
+            6,
+            1
           ],
           "ats": [
-            3,
-            0,
+            9,
+            6,
             0
           ],
-          "atsN": 3,
+          "atsN": 15,
           "ou": [
-            1,
-            2,
+            5,
+            10,
             0
           ],
-          "ouN": 3,
+          "ouN": 15,
           "fh": [
             1,
             0,
             0
           ],
           "lock": [
-            0,
+            1,
             0
           ],
           "upset": [
             0,
-            0
+            1
           ],
-          "exact": 0,
-          "teamHits": 1,
-          "brierSum": 0.27569999999999995,
-          "marginErrorSum": 8,
+          "exact": 1,
+          "teamHits": 5,
+          "brierSum": 2.9908,
+          "marginErrorSum": 132,
           "passes": 0,
           "clv": [
             0,
@@ -132148,24 +133804,24 @@
           ]
         },
         "math-v2": {
-          "n": 3,
+          "n": 15,
           "su": [
-            3,
-            0,
-            0
+            9,
+            5,
+            1
           ],
           "ats": [
-            2,
-            1,
+            8,
+            7,
             0
           ],
-          "atsN": 3,
+          "atsN": 15,
           "ou": [
-            0,
-            3,
+            6,
+            9,
             0
           ],
-          "ouN": 3,
+          "ouN": 15,
           "fh": [
             0,
             0,
@@ -132181,8 +133837,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 0.23300000000000004,
-          "marginErrorSum": 4.599999999999998,
+          "brierSum": 2.9578,
+          "marginErrorSum": 121.5,
           "passes": 0,
           "clv": [
             0,
@@ -132191,24 +133847,24 @@
           ]
         },
         "math-v3": {
-          "n": 3,
+          "n": 15,
           "su": [
-            3,
-            0,
-            0
+            9,
+            5,
+            1
           ],
           "ats": [
-            2,
-            1,
+            8,
+            7,
             0
           ],
-          "atsN": 3,
+          "atsN": 15,
           "ou": [
-            0,
-            3,
+            6,
+            9,
             0
           ],
-          "ouN": 3,
+          "ouN": 15,
           "fh": [
             0,
             0,
@@ -132224,8 +133880,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 0.23300000000000004,
-          "marginErrorSum": 4.599999999999998,
+          "brierSum": 2.9578,
+          "marginErrorSum": 121.5,
           "passes": 0,
           "clv": [
             0,
@@ -132234,24 +133890,24 @@
           ]
         },
         "math-v4": {
-          "n": 3,
+          "n": 15,
           "su": [
-            3,
-            0,
-            0
+            9,
+            5,
+            1
           ],
           "ats": [
-            1,
-            0,
+            6,
+            5,
             0
           ],
-          "atsN": 1,
+          "atsN": 11,
           "ou": [
-            0,
-            3,
+            6,
+            9,
             0
           ],
-          "ouN": 3,
+          "ouN": 15,
           "fh": [
             0,
             0,
@@ -132267,34 +133923,34 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 0.23300000000000004,
-          "marginErrorSum": 4.599999999999998,
-          "passes": 2,
+          "brierSum": 2.9578,
+          "marginErrorSum": 121.5,
+          "passes": 4,
           "clv": [
-            0,
-            1,
-            0
+            2,
+            8,
+            1
           ]
         },
         "math-v5": {
-          "n": 3,
+          "n": 15,
           "su": [
-            3,
-            0,
-            0
+            9,
+            5,
+            1
           ],
           "ats": [
-            1,
-            0,
+            6,
+            5,
             0
           ],
-          "atsN": 1,
+          "atsN": 11,
           "ou": [
-            0,
-            3,
+            6,
+            9,
             0
           ],
-          "ouN": 3,
+          "ouN": 15,
           "fh": [
             0,
             0,
@@ -132310,28 +133966,28 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 0.23300000000000004,
-          "marginErrorSum": 4.599999999999998,
-          "passes": 2,
+          "brierSum": 2.9578,
+          "marginErrorSum": 121.5,
+          "passes": 4,
           "clv": [
-            0,
-            1,
-            0
+            2,
+            8,
+            1
           ]
         },
         "base-home": {
-          "n": 3,
+          "n": 15,
           "su": [
-            1,
-            2,
-            0
+            6,
+            8,
+            1
           ],
           "ats": [
-            1,
-            2,
+            9,
+            6,
             0
           ],
-          "atsN": 3,
+          "atsN": 15,
           "ou": [
             0,
             0,
@@ -132352,9 +134008,9 @@
             0
           ],
           "exact": 0,
-          "teamHits": 0,
-          "brierSum": 0.8347,
-          "marginErrorSum": 27,
+          "teamHits": 1,
+          "brierSum": 3.7135,
+          "marginErrorSum": 144,
           "passes": 0,
           "clv": [
             0,
@@ -132363,11 +134019,11 @@
           ]
         },
         "base-favorite": {
-          "n": 3,
+          "n": 15,
           "su": [
-            3,
-            0,
-            0
+            9,
+            5,
+            1
           ],
           "ats": [
             0,
@@ -132396,8 +134052,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 0.36749999999999994,
-          "marginErrorSum": 15,
+          "brierSum": 3.2375000000000003,
+          "marginErrorSum": 130,
           "passes": 0,
           "clv": [
             0,
@@ -132422,7 +134078,7 @@
           "upset": {
             "game": "CIN@CAR",
             "winner": "CIN",
-            "result": null
+            "result": "L"
           }
         },
         "llama-v3": {
@@ -132440,7 +134096,7 @@
           "upset": {
             "game": "CIN@CAR",
             "winner": "CIN",
-            "result": null
+            "result": "L"
           }
         },
         "llama-v4": {
@@ -132458,7 +134114,7 @@
           "upset": {
             "game": "JAX@HOU",
             "winner": "JAX",
-            "result": null
+            "result": "W"
           }
         },
         "llama-v5": {
@@ -132476,7 +134132,7 @@
           "upset": {
             "game": "NYJ@ARI",
             "winner": "NYJ",
-            "result": null
+            "result": "L"
           }
         },
         "llama": {
@@ -132489,12 +134145,12 @@
           "lock": {
             "game": "DEN@LV",
             "winner": "DEN",
-            "result": null
+            "result": "W"
           },
           "upset": {
             "game": "CIN@CAR",
             "winner": "CIN",
-            "result": null
+            "result": "L"
           }
         },
         "math-v2": {
