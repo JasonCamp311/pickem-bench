@@ -1,0 +1,248 @@
+{
+  "id": "llama",
+  "label": "Llama 4 Maverick",
+  "provider": "openrouter",
+  "model": "meta-llama/llama-4-maverick",
+  "track": "v1",
+  "modelReported": "meta-llama/llama-4-maverick",
+  "season": 2026,
+  "week": 16,
+  "pickedAt": "2026-12-22T15:00:42.099Z",
+  "promptSha256": "2313858e76cc45ba2d1b26002481404d8728d29bb2e2d27eb0b0209bf4dd0d84",
+  "attempts": 1,
+  "usage": {
+    "prompt_tokens": 7055,
+    "completion_tokens": 863,
+    "total_tokens": 7918,
+    "cost": 0.00333225,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00333225,
+      "upstream_inference_prompt_cost": 0.00246925,
+      "upstream_inference_completions_cost": 0.000863
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lock": "BUF@DEN",
+  "upset": "CAR@PIT",
+  "picks": [
+    {
+      "game": "HOU@PHI",
+      "away_score": 24,
+      "home_score": 17,
+      "winner": "HOU",
+      "confidence": 0.58,
+      "reason": "Texans have a slight edge at home",
+      "first_half": "HOU",
+      "factors": [
+        "Texans' recent form",
+        "Eagles' struggles away"
+      ]
+    },
+    {
+      "game": "GB@CHI",
+      "away_score": 20,
+      "home_score": 27,
+      "winner": "CHI",
+      "confidence": 0.65,
+      "reason": "Bears are strong at home",
+      "first_half": "CHI",
+      "factors": [
+        "Bears' home record",
+        "Packers' inconsistent offense"
+      ]
+    },
+    {
+      "game": "BUF@DEN",
+      "away_score": 31,
+      "home_score": 24,
+      "winner": "BUF",
+      "confidence": 0.85,
+      "reason": "Bills are on a winning streak",
+      "first_half": "BUF",
+      "factors": [
+        "Bills' strong offense",
+        "Broncos' defensive issues"
+      ]
+    },
+    {
+      "game": "LAR@SEA",
+      "away_score": 20,
+      "home_score": 24,
+      "winner": "SEA",
+      "confidence": 0.62,
+      "reason": "Seahawks are strong at home",
+      "first_half": "SEA",
+      "factors": [
+        "Seahawks' home record",
+        "Rams' inconsistent defense"
+      ]
+    },
+    {
+      "game": "CIN@IND",
+      "away_score": 30,
+      "home_score": 23,
+      "winner": "CIN",
+      "confidence": 0.72,
+      "reason": "Bengals have a strong offense",
+      "first_half": "CIN",
+      "factors": [
+        "Bengals' scoring ability",
+        "Colts' defensive struggles"
+      ]
+    },
+    {
+      "game": "WSH@MIN",
+      "away_score": 20,
+      "home_score": 24,
+      "winner": "MIN",
+      "confidence": 0.55,
+      "reason": "Vikings are strong at home",
+      "first_half": "MIN",
+      "factors": [
+        "Vikings' home record",
+        "Commanders' inconsistent offense"
+      ]
+    },
+    {
+      "game": "ARI@NO",
+      "away_score": 17,
+      "home_score": 20,
+      "winner": "NO",
+      "confidence": 0.52,
+      "reason": "Saints have a slight edge at home",
+      "first_half": "NO",
+      "factors": [
+        "Saints' home record",
+        "Cardinals' struggles away"
+      ]
+    },
+    {
+      "game": "CAR@PIT",
+      "away_score": 24,
+      "home_score": 21,
+      "winner": "CAR",
+      "confidence": 0.6,
+      "reason": "Panthers have a strong offense",
+      "first_half": "CAR",
+      "factors": [
+        "Panthers' scoring ability",
+        "Steelers' defensive issues"
+      ]
+    },
+    {
+      "game": "CLE@BAL",
+      "away_score": 20,
+      "home_score": 17,
+      "winner": "CLE",
+      "confidence": 0.58,
+      "reason": "Browns have a slight edge",
+      "first_half": "CLE",
+      "factors": [
+        "Browns' recent form",
+        "Ravens' inconsistent defense"
+      ]
+    },
+    {
+      "game": "LAC@MIA",
+      "away_score": 24,
+      "home_score": 17,
+      "winner": "LAC",
+      "confidence": 0.68,
+      "reason": "Chargers have a strong offense",
+      "first_half": "LAC",
+      "factors": [
+        "Chargers' scoring ability",
+        "Dolphins' defensive struggles"
+      ]
+    },
+    {
+      "game": "NE@NYJ",
+      "away_score": 24,
+      "home_score": 20,
+      "winner": "NE",
+      "confidence": 0.62,
+      "reason": "Patriots have a slight edge",
+      "first_half": "NE",
+      "factors": [
+        "Patriots' recent form",
+        "Jets' inconsistent defense"
+      ]
+    },
+    {
+      "game": "TB@ATL",
+      "away_score": 20,
+      "home_score": 23,
+      "winner": "ATL",
+      "confidence": 0.55,
+      "reason": "Falcons have a slight edge at home",
+      "first_half": "ATL",
+      "factors": [
+        "Falcons' home record",
+        "Buccaneers' struggles away"
+      ]
+    },
+    {
+      "game": "TEN@LV",
+      "away_score": 17,
+      "home_score": 24,
+      "winner": "LV",
+      "confidence": 0.5,
+      "reason": "Raiders have a slight edge at home",
+      "first_half": "LV",
+      "factors": [
+        "Raiders' home record",
+        "Titans' inconsistent offense"
+      ]
+    },
+    {
+      "game": "SF@KC",
+      "away_score": 31,
+      "home_score": 24,
+      "winner": "SF",
+      "confidence": 0.8,
+      "reason": "49ers are on a winning streak",
+      "first_half": "SF",
+      "factors": [
+        "49ers' strong offense",
+        "Chiefs' defensive issues"
+      ]
+    },
+    {
+      "game": "JAX@DAL",
+      "away_score": 27,
+      "home_score": 24,
+      "winner": "JAX",
+      "confidence": 0.7,
+      "reason": "Jaguars have a strong offense",
+      "first_half": "JAX",
+      "factors": [
+        "Jaguars' scoring ability",
+        "Cowboys' defensive struggles"
+      ]
+    },
+    {
+      "game": "NYG@DET",
+      "away_score": 20,
+      "home_score": 31,
+      "winner": "DET",
+      "confidence": 0.65,
+      "reason": "Lions are strong at home",
+      "first_half": "DET",
+      "factors": [
+        "Lions' home record",
+        "Giants' inconsistent offense"
+      ]
+    }
+  ]
+}
