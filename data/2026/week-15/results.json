@@ -1,16 +1,8 @@
 {
   "season": 2026,
   "week": 15,
-  "gradedAt": "2026-12-21T13:00:22.265Z",
+  "gradedAt": "2026-12-22T13:00:11.563Z",
   "games": {
-    "NE@KC": {
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null,
-      "awayHalf": null,
-      "homeHalf": null,
-      "line": null
-    },
     "SF@LAC": {
       "status": "final",
       "awayScore": 31,
@@ -247,6 +239,22 @@
         "awayMoneyline": 146,
         "total": 47.5,
         "details": "MIN -3.5",
+        "provider": "DraftKings",
+        "source": "closing"
+      }
+    },
+    "NE@KC": {
+      "status": "final",
+      "awayScore": 23,
+      "homeScore": 20,
+      "awayHalf": 13,
+      "homeHalf": 14,
+      "line": {
+        "homeLine": -11.5,
+        "homeMoneyline": -680,
+        "awayMoneyline": 495,
+        "total": 37.5,
+        "details": "KC -11.5",
         "provider": "DraftKings",
         "source": "closing"
       }

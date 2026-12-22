@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generatedAt": "2026-12-21T13:00:22.849Z",
+  "generatedAt": "2026-12-22T13:00:11.724Z",
   "contestants": [
     {
       "id": "gpt",
@@ -620,26 +620,26 @@
       "marginErrorSum": 1312
     },
     "llama-v2": {
-      "n": 159,
+      "n": 160,
       "su": [
         105,
-        52,
+        53,
         2
       ],
       "ats": [
-        75,
+        76,
         72,
         1
       ],
-      "atsN": 148,
+      "atsN": 149,
       "ou": [
-        73,
+        74,
         86,
         0
       ],
-      "ouN": 159,
+      "ouN": 160,
       "fh": [
-        94,
+        95,
         56,
         9
       ],
@@ -659,28 +659,28 @@
       ],
       "exact": 0,
       "teamHits": 10,
-      "brierSum": 32.6098,
-      "marginErrorSum": 1531
+      "brierSum": 33.0067,
+      "marginErrorSum": 1538
     },
     "llama": {
-      "n": 159,
+      "n": 160,
       "su": [
         103,
-        54,
+        55,
         2
       ],
       "ats": [
-        73,
+        74,
         76,
         1
       ],
-      "atsN": 150,
+      "atsN": 151,
       "ou": [
-        61,
+        62,
         98,
         0
       ],
-      "ouN": 159,
+      "ouN": 160,
       "fh": [
         82,
         40,
@@ -702,8 +702,8 @@
       ],
       "exact": 1,
       "teamHits": 21,
-      "brierSum": 34.96340000000001,
-      "marginErrorSum": 1637
+      "brierSum": 35.277,
+      "marginErrorSum": 1644
     },
     "local-v2": {
       "n": 57,
@@ -792,24 +792,24 @@
       "marginErrorSum": 612
     },
     "math-v2": {
-      "n": 159,
+      "n": 160,
       "su": [
         104,
-        53,
+        54,
         2
       ],
       "ats": [
-        76,
+        77,
         79,
         1
       ],
-      "atsN": 156,
+      "atsN": 157,
       "ou": [
-        70,
+        71,
         87,
         0
       ],
-      "ouN": 157,
+      "ouN": 158,
       "fh": [
         0,
         0,
@@ -831,8 +831,8 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 32.5334,
-      "marginErrorSum": 1507.2999999999997
+      "brierSum": 32.9303,
+      "marginErrorSum": 1514.0999999999997
     },
     "consensus": {
       "n": 129,
@@ -921,18 +921,18 @@
       "marginErrorSum": 1086.1
     },
     "base-home": {
-      "n": 159,
+      "n": 160,
       "su": [
         79,
-        78,
+        79,
         2
       ],
       "ats": [
-        64,
+        65,
         81,
         0
       ],
-      "atsN": 145,
+      "atsN": 146,
       "ou": [
         0,
         0,
@@ -960,14 +960,14 @@
       ],
       "exact": 0,
       "teamHits": 19,
-      "brierSum": 39.95910000000001,
-      "marginErrorSum": 1781
+      "brierSum": 40.284000000000006,
+      "marginErrorSum": 1787
     },
     "base-favorite": {
-      "n": 159,
+      "n": 160,
       "su": [
         110,
-        47,
+        48,
         2
       ],
       "ats": [
@@ -1003,8 +1003,8 @@
       ],
       "exact": 0,
       "teamHits": 10,
-      "brierSum": 33.3775,
-      "marginErrorSum": 1597
+      "brierSum": 33.8,
+      "marginErrorSum": 1603
     },
     "claude-v4": {
       "n": 56,
@@ -1179,32 +1179,32 @@
       "marginErrorSum": 702
     },
     "llama-v4": {
-      "n": 115,
+      "n": 116,
       "su": [
         81,
-        33,
+        34,
         1
       ],
       "ats": [
         62,
-        46,
+        47,
         1
       ],
-      "atsN": 109,
+      "atsN": 110,
       "ou": [
-        53,
+        54,
         62,
         0
       ],
-      "ouN": 115,
+      "ouN": 116,
       "fh": [
-        71,
+        72,
         39,
         5
       ],
       "passes": 6,
       "clv": [
-        27,
+        28,
         42,
         40
       ],
@@ -1218,8 +1218,8 @@
       ],
       "exact": 0,
       "teamHits": 11,
-      "brierSum": 21.8386,
-      "marginErrorSum": 1068
+      "brierSum": 22.235500000000002,
+      "marginErrorSum": 1075
     },
     "local-v4": {
       "n": 14,
@@ -1265,24 +1265,24 @@
       "marginErrorSum": 150
     },
     "math-v4": {
-      "n": 116,
+      "n": 117,
       "su": [
         80,
-        35,
+        36,
         1
       ],
       "ats": [
-        36,
+        37,
         43,
         1
       ],
-      "atsN": 80,
+      "atsN": 81,
       "ou": [
-        52,
+        53,
         62,
         0
       ],
-      "ouN": 114,
+      "ouN": 115,
       "fh": [
         0,
         0,
@@ -1292,7 +1292,7 @@
       "clv": [
         33,
         31,
-        16
+        17
       ],
       "lock": [
         8,
@@ -1304,8 +1304,8 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 22.154799999999998,
-      "marginErrorSum": 1104.1
+      "brierSum": 22.5517,
+      "marginErrorSum": 1110.8999999999999
     },
     "consensus-v4": {
       "n": 72,
@@ -1695,26 +1695,26 @@
       "marginErrorSum": 553
     },
     "llama-v3": {
-      "n": 102,
+      "n": 103,
       "su": [
         71,
-        30,
+        31,
         1
       ],
       "ats": [
-        46,
+        47,
         49,
         1
       ],
-      "atsN": 96,
+      "atsN": 97,
       "ou": [
-        47,
+        48,
         55,
         0
       ],
-      "ouN": 102,
+      "ouN": 103,
       "fh": [
-        62,
+        63,
         35,
         5
       ],
@@ -1734,36 +1734,36 @@
       ],
       "exact": 1,
       "teamHits": 7,
-      "brierSum": 19.4082,
-      "marginErrorSum": 970
+      "brierSum": 19.805100000000003,
+      "marginErrorSum": 977
     },
     "llama-v5": {
-      "n": 101,
+      "n": 102,
       "su": [
         70,
-        30,
+        31,
         1
       ],
       "ats": [
         56,
-        41,
+        42,
         1
       ],
-      "atsN": 98,
+      "atsN": 99,
       "ou": [
-        44,
+        45,
         57,
         0
       ],
-      "ouN": 101,
+      "ouN": 102,
       "fh": [
-        63,
+        64,
         33,
         5
       ],
       "passes": 3,
       "clv": [
-        23,
+        24,
         34,
         41
       ],
@@ -1777,28 +1777,28 @@
       ],
       "exact": 0,
       "teamHits": 10,
-      "brierSum": 19.127599999999997,
-      "marginErrorSum": 932
+      "brierSum": 19.5245,
+      "marginErrorSum": 942
     },
     "math-v3": {
-      "n": 102,
+      "n": 103,
       "su": [
         70,
-        31,
+        32,
         1
       ],
       "ats": [
-        48,
+        49,
         50,
         1
       ],
-      "atsN": 99,
+      "atsN": 100,
       "ou": [
-        45,
+        46,
         55,
         0
       ],
-      "ouN": 100,
+      "ouN": 101,
       "fh": [
         0,
         0,
@@ -1820,28 +1820,28 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 19.563,
-      "marginErrorSum": 952.8
+      "brierSum": 19.9599,
+      "marginErrorSum": 959.5999999999999
     },
     "math-v5": {
-      "n": 102,
+      "n": 103,
       "su": [
         70,
-        31,
+        32,
         1
       ],
       "ats": [
-        31,
+        32,
         40,
         1
       ],
-      "atsN": 72,
+      "atsN": 73,
       "ou": [
-        45,
+        46,
         55,
         0
       ],
-      "ouN": 100,
+      "ouN": 101,
       "fh": [
         0,
         0,
@@ -1851,7 +1851,7 @@
       "clv": [
         32,
         26,
-        14
+        15
       ],
       "lock": [
         7,
@@ -1863,8 +1863,8 @@
       ],
       "exact": 0,
       "teamHits": 0,
-      "brierSum": 19.563,
-      "marginErrorSum": 952.8
+      "brierSum": 19.9599,
+      "marginErrorSum": 959.5999999999999
     },
     "consensus-v3": {
       "n": 58,
@@ -133260,19 +133260,19 @@
           "home": "KC",
           "kickoff": "2026-12-22T01:15:00.000Z",
           "neutral": false,
-          "status": "scheduled",
-          "awayScore": null,
-          "homeScore": null,
-          "awayHalf": null,
-          "homeHalf": null,
+          "status": "final",
+          "awayScore": 23,
+          "homeScore": 20,
+          "awayHalf": 13,
+          "homeHalf": 14,
           "line": {
-            "homeLine": -10.5,
+            "homeLine": -11.5,
             "total": 37.5,
-            "homeMoneyline": -610,
-            "awayMoneyline": 449,
-            "details": "KC -10.5",
+            "homeMoneyline": -680,
+            "awayMoneyline": 495,
+            "details": "KC -11.5",
             "provider": "DraftKings",
-            "closing": false
+            "closing": true
           },
           "teams": {
             "away": {
@@ -133337,7 +133337,19 @@
                 "KC top defense",
                 "NE key injuries"
               ],
-              "first_half": "KC"
+              "first_half": "KC",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.39690000000000003,
+                "marginError": 7,
+                "fh": "W"
+              }
             },
             "llama-v3": {
               "away_score": 19,
@@ -133350,7 +133362,19 @@
                 "NE's injuries",
                 "KC's recent performance"
               ],
-              "first_half": "KC"
+              "first_half": "KC",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.39690000000000003,
+                "marginError": 7,
+                "fh": "W"
+              }
             },
             "llama-v4": {
               "away_score": 19,
@@ -133364,7 +133388,21 @@
                 "KC recent form"
               ],
               "first_half": "KC",
-              "spread": "home"
+              "spread": "home",
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 1,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.39690000000000003,
+                "marginError": 7,
+                "fh": "W"
+              }
             },
             "llama-v5": {
               "away_score": 19,
@@ -133381,6 +133419,20 @@
               "debate": {
                 "home": "KC is 9-4 and has a +4.1 rating, 7th of 32.",
                 "away": "KC is 9-4 with a +4.1 rating, while NE is 7-6 with a +1.9 rating."
+              },
+              "grade": {
+                "su": "L",
+                "ats": "L",
+                "atsSide": "home",
+                "pass": false,
+                "clv": 1,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.39690000000000003,
+                "marginError": 10,
+                "fh": "W"
               }
             },
             "llama": {
@@ -133394,7 +133446,19 @@
                 "NE poor recent form",
                 "KC home advantage"
               ],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.31360000000000005,
+                "marginError": 7,
+                "fh": null
+              }
             },
             "math-v2": {
               "away_score": 18.9,
@@ -133403,7 +133467,19 @@
               "confidence": 0.63,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.39690000000000003,
+                "marginError": 6.800000000000001,
+                "fh": null
+              }
             },
             "math-v3": {
               "away_score": 18.9,
@@ -133412,7 +133488,19 @@
               "confidence": 0.63,
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
-              "first_half": null
+              "first_half": null,
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.39690000000000003,
+                "marginError": 6.800000000000001,
+                "fh": null
+              }
             },
             "math-v4": {
               "away_score": 18.9,
@@ -133422,7 +133510,21 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": -1,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.39690000000000003,
+                "marginError": 6.800000000000001,
+                "fh": null
+              }
             },
             "math-v5": {
               "away_score": 18.9,
@@ -133432,19 +133534,55 @@
               "reason": "The score the ratings imply, with nothing added.",
               "factors": [],
               "first_half": null,
-              "spread": "away"
+              "spread": "away",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "pass": false,
+                "clv": -1,
+                "ou": "W",
+                "ouSide": "over",
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.39690000000000003,
+                "marginError": 6.800000000000001,
+                "fh": null
+              }
             },
             "base-home": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.57,
-              "winner": "KC"
+              "winner": "KC",
+              "grade": {
+                "su": "L",
+                "ats": "W",
+                "atsSide": "away",
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.32489999999999997,
+                "marginError": 6
+              }
             },
             "base-favorite": {
               "away_score": 20,
               "home_score": 23,
               "confidence": 0.65,
-              "winner": "KC"
+              "winner": "KC",
+              "grade": {
+                "su": "L",
+                "ats": null,
+                "atsSide": null,
+                "ou": null,
+                "ouSide": null,
+                "exact": false,
+                "teamHits": 0,
+                "brier": 0.42250000000000004,
+                "marginError": 6
+              }
             }
           },
           "v2": {
@@ -133589,26 +133727,26 @@
       ],
       "totals": {
         "llama-v2": {
-          "n": 15,
+          "n": 16,
           "su": [
             9,
-            5,
+            6,
             1
           ],
           "ats": [
-            8,
+            9,
             7,
             0
           ],
-          "atsN": 15,
+          "atsN": 16,
           "ou": [
-            6,
+            7,
             9,
             0
           ],
-          "ouN": 15,
+          "ouN": 16,
           "fh": [
-            7,
+            8,
             7,
             1
           ],
@@ -133622,8 +133760,8 @@
           ],
           "exact": 0,
           "teamHits": 2,
-          "brierSum": 2.9432000000000005,
-          "marginErrorSum": 123,
+          "brierSum": 3.3401000000000005,
+          "marginErrorSum": 130,
           "passes": 0,
           "clv": [
             0,
@@ -133632,26 +133770,26 @@
           ]
         },
         "llama-v3": {
-          "n": 15,
+          "n": 16,
           "su": [
             9,
-            5,
+            6,
             1
           ],
           "ats": [
-            8,
+            9,
             7,
             0
           ],
-          "atsN": 15,
+          "atsN": 16,
           "ou": [
-            6,
+            7,
             9,
             0
           ],
-          "ouN": 15,
+          "ouN": 16,
           "fh": [
-            7,
+            8,
             7,
             1
           ],
@@ -133665,8 +133803,8 @@
           ],
           "exact": 1,
           "teamHits": 3,
-          "brierSum": 2.9578,
-          "marginErrorSum": 120,
+          "brierSum": 3.3547000000000002,
+          "marginErrorSum": 127,
           "passes": 0,
           "clv": [
             0,
@@ -133675,26 +133813,26 @@
           ]
         },
         "llama-v4": {
-          "n": 15,
+          "n": 16,
           "su": [
             9,
-            5,
+            6,
             1
           ],
           "ats": [
             7,
-            8,
+            9,
             0
           ],
-          "atsN": 15,
+          "atsN": 16,
           "ou": [
-            7,
+            8,
             8,
             0
           ],
-          "ouN": 15,
+          "ouN": 16,
           "fh": [
-            7,
+            8,
             7,
             1
           ],
@@ -133708,36 +133846,36 @@
           ],
           "exact": 0,
           "teamHits": 4,
-          "brierSum": 2.9578,
-          "marginErrorSum": 121,
+          "brierSum": 3.3547000000000002,
+          "marginErrorSum": 128,
           "passes": 0,
           "clv": [
-            1,
+            2,
             10,
             4
           ]
         },
         "llama-v5": {
-          "n": 15,
+          "n": 16,
           "su": [
             9,
-            5,
+            6,
             1
           ],
           "ats": [
             7,
-            8,
+            9,
             0
           ],
-          "atsN": 15,
+          "atsN": 16,
           "ou": [
-            8,
+            9,
             7,
             0
           ],
-          "ouN": 15,
+          "ouN": 16,
           "fh": [
-            7,
+            8,
             7,
             1
           ],
@@ -133751,34 +133889,34 @@
           ],
           "exact": 0,
           "teamHits": 5,
-          "brierSum": 2.9578,
-          "marginErrorSum": 121,
+          "brierSum": 3.3547000000000002,
+          "marginErrorSum": 131,
           "passes": 0,
           "clv": [
-            1,
+            2,
             10,
             4
           ]
         },
         "llama": {
-          "n": 15,
+          "n": 16,
           "su": [
             8,
-            6,
+            7,
             1
           ],
           "ats": [
-            9,
+            10,
             6,
             0
           ],
-          "atsN": 15,
+          "atsN": 16,
           "ou": [
-            5,
+            6,
             10,
             0
           ],
-          "ouN": 15,
+          "ouN": 16,
           "fh": [
             1,
             0,
@@ -133794,8 +133932,8 @@
           ],
           "exact": 1,
           "teamHits": 5,
-          "brierSum": 2.9908,
-          "marginErrorSum": 132,
+          "brierSum": 3.3044000000000002,
+          "marginErrorSum": 139,
           "passes": 0,
           "clv": [
             0,
@@ -133804,24 +133942,24 @@
           ]
         },
         "math-v2": {
-          "n": 15,
+          "n": 16,
           "su": [
             9,
-            5,
+            6,
             1
           ],
           "ats": [
-            8,
+            9,
             7,
             0
           ],
-          "atsN": 15,
+          "atsN": 16,
           "ou": [
-            6,
+            7,
             9,
             0
           ],
-          "ouN": 15,
+          "ouN": 16,
           "fh": [
             0,
             0,
@@ -133837,8 +133975,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 2.9578,
-          "marginErrorSum": 121.5,
+          "brierSum": 3.3547000000000002,
+          "marginErrorSum": 128.3,
           "passes": 0,
           "clv": [
             0,
@@ -133847,24 +133985,24 @@
           ]
         },
         "math-v3": {
-          "n": 15,
+          "n": 16,
           "su": [
             9,
-            5,
+            6,
             1
           ],
           "ats": [
-            8,
+            9,
             7,
             0
           ],
-          "atsN": 15,
+          "atsN": 16,
           "ou": [
-            6,
+            7,
             9,
             0
           ],
-          "ouN": 15,
+          "ouN": 16,
           "fh": [
             0,
             0,
@@ -133880,8 +134018,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 2.9578,
-          "marginErrorSum": 121.5,
+          "brierSum": 3.3547000000000002,
+          "marginErrorSum": 128.3,
           "passes": 0,
           "clv": [
             0,
@@ -133890,24 +134028,24 @@
           ]
         },
         "math-v4": {
-          "n": 15,
+          "n": 16,
           "su": [
             9,
-            5,
+            6,
             1
           ],
           "ats": [
-            6,
+            7,
             5,
             0
           ],
-          "atsN": 11,
+          "atsN": 12,
           "ou": [
-            6,
+            7,
             9,
             0
           ],
-          "ouN": 15,
+          "ouN": 16,
           "fh": [
             0,
             0,
@@ -133923,34 +134061,34 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 2.9578,
-          "marginErrorSum": 121.5,
+          "brierSum": 3.3547000000000002,
+          "marginErrorSum": 128.3,
           "passes": 4,
           "clv": [
             2,
             8,
-            1
+            2
           ]
         },
         "math-v5": {
-          "n": 15,
+          "n": 16,
           "su": [
             9,
-            5,
+            6,
             1
           ],
           "ats": [
-            6,
+            7,
             5,
             0
           ],
-          "atsN": 11,
+          "atsN": 12,
           "ou": [
-            6,
+            7,
             9,
             0
           ],
-          "ouN": 15,
+          "ouN": 16,
           "fh": [
             0,
             0,
@@ -133966,28 +134104,28 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 2.9578,
-          "marginErrorSum": 121.5,
+          "brierSum": 3.3547000000000002,
+          "marginErrorSum": 128.3,
           "passes": 4,
           "clv": [
             2,
             8,
-            1
+            2
           ]
         },
         "base-home": {
-          "n": 15,
+          "n": 16,
           "su": [
             6,
-            8,
+            9,
             1
           ],
           "ats": [
-            9,
+            10,
             6,
             0
           ],
-          "atsN": 15,
+          "atsN": 16,
           "ou": [
             0,
             0,
@@ -134009,8 +134147,8 @@
           ],
           "exact": 0,
           "teamHits": 1,
-          "brierSum": 3.7135,
-          "marginErrorSum": 144,
+          "brierSum": 4.038399999999999,
+          "marginErrorSum": 150,
           "passes": 0,
           "clv": [
             0,
@@ -134019,10 +134157,10 @@
           ]
         },
         "base-favorite": {
-          "n": 15,
+          "n": 16,
           "su": [
             9,
-            5,
+            6,
             1
           ],
           "ats": [
@@ -134052,8 +134190,8 @@
           ],
           "exact": 0,
           "teamHits": 0,
-          "brierSum": 3.2375000000000003,
-          "marginErrorSum": 130,
+          "brierSum": 3.66,
+          "marginErrorSum": 136,
           "passes": 0,
           "clv": [
             0,
