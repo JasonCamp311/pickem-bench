@@ -1,0 +1,264 @@
+{
+  "id": "llama-v2",
+  "label": "Llama 4 Maverick",
+  "provider": "openrouter",
+  "model": "meta-llama/llama-4-maverick",
+  "track": "v2",
+  "modelReported": "meta-llama/llama-4-maverick",
+  "season": 2026,
+  "week": 16,
+  "pickedAt": "2026-12-23T15:00:38.827Z",
+  "promptSha256": "20514761758cf4b8ebe61cfd1137568f01d3f4ac5054922ab888d7e31e70b66d",
+  "attempts": 2,
+  "usage": {
+    "prompt_tokens": 10787,
+    "completion_tokens": 800,
+    "total_tokens": 11587,
+    "cost": 0.00264009,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 10752,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00264009,
+      "upstream_inference_prompt_cost": 0.00184009,
+      "upstream_inference_completions_cost": 0.0008
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lock": "JAX@DAL",
+  "upset": "HOU@PHI",
+  "picks": [
+    {
+      "game": "HOU@PHI",
+      "away_score": 24,
+      "home_score": 20,
+      "winner": "HOU",
+      "confidence": 0.65,
+      "reason": "HOU's offense is better than PHI's",
+      "first_half": "HOU",
+      "factors": [
+        "HOU offense",
+        "PHI injuries",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "GB@CHI",
+      "away_score": 22,
+      "home_score": 27,
+      "winner": "CHI",
+      "confidence": 0.68,
+      "reason": "CHI's strong offense and defense",
+      "first_half": "CHI",
+      "factors": [
+        "CHI offense",
+        "CHI defense",
+        "GB injuries"
+      ]
+    },
+    {
+      "game": "BUF@DEN",
+      "away_score": 27,
+      "home_score": 24,
+      "winner": "BUF",
+      "confidence": 0.57,
+      "reason": "BUF's strong offense",
+      "first_half": "BUF",
+      "factors": [
+        "BUF offense",
+        "DEN defense",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "LAR@SEA",
+      "away_score": 18,
+      "home_score": 22,
+      "winner": "SEA",
+      "confidence": 0.63,
+      "reason": "SEA's strong defense",
+      "first_half": "SEA",
+      "factors": [
+        "SEA defense",
+        "LAR injuries",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "CIN@IND",
+      "away_score": 28,
+      "home_score": 24,
+      "winner": "CIN",
+      "confidence": 0.65,
+      "reason": "CIN's offense is better",
+      "first_half": "CIN",
+      "factors": [
+        "CIN offense",
+        "IND injuries",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "WSH@MIN",
+      "away_score": 16,
+      "home_score": 23,
+      "winner": "MIN",
+      "confidence": 0.74,
+      "reason": "MIN's strong defense",
+      "first_half": "MIN",
+      "factors": [
+        "MIN defense",
+        "WSH offense",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "ARI@NO",
+      "away_score": 23,
+      "home_score": 27,
+      "winner": "NO",
+      "confidence": 0.67,
+      "reason": "NO's home advantage",
+      "first_half": "NO",
+      "factors": [
+        "NO home",
+        "ARI injuries",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "CAR@PIT",
+      "away_score": 23,
+      "home_score": 25,
+      "winner": "PIT",
+      "confidence": 0.58,
+      "reason": "PIT's defense is better",
+      "first_half": "PIT",
+      "factors": [
+        "PIT defense",
+        "CAR offense",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "CLE@BAL",
+      "away_score": 20,
+      "home_score": 22,
+      "winner": "BAL",
+      "confidence": 0.51,
+      "reason": "BAL's slight edge at home",
+      "first_half": "BAL",
+      "factors": [
+        "BAL home",
+        "CLE injuries",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "LAC@MIA",
+      "away_score": 22,
+      "home_score": 20,
+      "winner": "LAC",
+      "confidence": 0.54,
+      "reason": "LAC's slight edge",
+      "first_half": "LAC",
+      "factors": [
+        "LAC offense",
+        "MIA injuries",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "NE@NYJ",
+      "away_score": 25,
+      "home_score": 21,
+      "winner": "NE",
+      "confidence": 0.65,
+      "reason": "NE's offense is better",
+      "first_half": "NE",
+      "factors": [
+        "NE offense",
+        "NYJ injuries",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "TB@ATL",
+      "away_score": 23,
+      "home_score": 21,
+      "winner": "TB",
+      "confidence": 0.53,
+      "reason": "TB's slight edge",
+      "first_half": "TB",
+      "factors": [
+        "TB offense",
+        "ATL injuries",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "TEN@LV",
+      "away_score": 25,
+      "home_score": 28,
+      "winner": "LV",
+      "confidence": 0.6,
+      "reason": "LV's home advantage",
+      "first_half": "LV",
+      "factors": [
+        "LV home",
+        "TEN injuries",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "SF@KC",
+      "away_score": 25,
+      "home_score": 22,
+      "winner": "SF",
+      "confidence": 0.59,
+      "reason": "SF's strong offense",
+      "first_half": "SF",
+      "factors": [
+        "SF offense",
+        "KC defense",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "JAX@DAL",
+      "away_score": 31,
+      "home_score": 25,
+      "winner": "JAX",
+      "confidence": 0.73,
+      "reason": "JAX's strong offense and defense",
+      "first_half": "JAX",
+      "factors": [
+        "JAX offense",
+        "DAL injuries",
+        "MODEL"
+      ]
+    },
+    {
+      "game": "NYG@DET",
+      "away_score": 22,
+      "home_score": 29,
+      "winner": "DET",
+      "confidence": 0.74,
+      "reason": "DET's strong offense",
+      "first_half": "DET",
+      "factors": [
+        "DET offense",
+        "NYG injuries",
+        "MODEL"
+      ]
+    }
+  ]
+}

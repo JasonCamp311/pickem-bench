@@ -1,0 +1,264 @@
+{
+  "id": "llama-v3",
+  "label": "Llama 4 Maverick",
+  "provider": "openrouter",
+  "model": "meta-llama/llama-4-maverick",
+  "track": "v3",
+  "modelReported": "meta-llama/llama-4-maverick",
+  "season": 2026,
+  "week": 16,
+  "pickedAt": "2026-12-23T15:01:08.817Z",
+  "promptSha256": "ebca3d072103a963c958c3535f8fb2b48904ad11490d9dc38a12831d6f2ec189",
+  "attempts": 2,
+  "usage": {
+    "prompt_tokens": 11266,
+    "completion_tokens": 898,
+    "total_tokens": 12164,
+    "cost": 0.0028251,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 11200,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0028251,
+      "upstream_inference_prompt_cost": 0.0019271,
+      "upstream_inference_completions_cost": 0.000898
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "lock": "JAX@DAL",
+  "upset": "HOU@PHI",
+  "picks": [
+    {
+      "game": "HOU@PHI",
+      "away_score": 20,
+      "home_score": 16,
+      "winner": "HOU",
+      "confidence": 0.65,
+      "reason": "Injury report shows several HOU starters questionable",
+      "first_half": "HOU",
+      "factors": [
+        "HOU injury report",
+        "PHI offense struggles",
+        "HOU defense solid"
+      ]
+    },
+    {
+      "game": "GB@CHI",
+      "away_score": 21,
+      "home_score": 27,
+      "winner": "CHI",
+      "confidence": 0.68,
+      "reason": "CHI strong at home, GB injury concerns",
+      "first_half": "CHI",
+      "factors": [
+        "CHI home advantage",
+        "GB injuries",
+        "CHI recent form"
+      ]
+    },
+    {
+      "game": "BUF@DEN",
+      "away_score": 26,
+      "home_score": 24,
+      "winner": "BUF",
+      "confidence": 0.57,
+      "reason": "BUF strong offense, DEN injury concerns",
+      "first_half": "BUF",
+      "factors": [
+        "BUF offense power",
+        "DEN injuries",
+        "BUF recent form"
+      ]
+    },
+    {
+      "game": "LAR@SEA",
+      "away_score": 18,
+      "home_score": 21,
+      "winner": "SEA",
+      "confidence": 0.63,
+      "reason": "SEA strong defense, LAR injury concerns",
+      "first_half": "SEA",
+      "factors": [
+        "SEA defense strength",
+        "LAR injuries",
+        "SEA home advantage"
+      ]
+    },
+    {
+      "game": "CIN@IND",
+      "away_score": 27,
+      "home_score": 23,
+      "winner": "CIN",
+      "confidence": 0.65,
+      "reason": "CIN strong offense, IND injury concerns",
+      "first_half": "CIN",
+      "factors": [
+        "CIN offense power",
+        "IND injuries",
+        "CIN recent form"
+      ]
+    },
+    {
+      "game": "WSH@MIN",
+      "away_score": 15,
+      "home_score": 22,
+      "winner": "MIN",
+      "confidence": 0.74,
+      "reason": "MIN strong defense, WSH struggles",
+      "first_half": "MIN",
+      "factors": [
+        "MIN defense strength",
+        "WSH offense struggles",
+        "MIN home advantage"
+      ]
+    },
+    {
+      "game": "ARI@NO",
+      "away_score": 22,
+      "home_score": 27,
+      "winner": "NO",
+      "confidence": 0.67,
+      "reason": "NO home advantage, ARI injury concerns",
+      "first_half": "NO",
+      "factors": [
+        "NO home advantage",
+        "ARI injuries",
+        "NO recent form"
+      ]
+    },
+    {
+      "game": "CAR@PIT",
+      "away_score": 22,
+      "home_score": 25,
+      "winner": "PIT",
+      "confidence": 0.58,
+      "reason": "PIT home advantage, CAR injury concerns",
+      "first_half": "PIT",
+      "factors": [
+        "PIT home advantage",
+        "CAR injuries",
+        "PIT recent form"
+      ]
+    },
+    {
+      "game": "CLE@BAL",
+      "away_score": 20,
+      "home_score": 21,
+      "winner": "BAL",
+      "confidence": 0.51,
+      "reason": "BAL slight edge due to CLE's injuries",
+      "first_half": "BAL",
+      "factors": [
+        "BAL home advantage",
+        "CLE injuries",
+        "BAL recent form"
+      ]
+    },
+    {
+      "game": "LAC@MIA",
+      "away_score": 21,
+      "home_score": 20,
+      "winner": "LAC",
+      "confidence": 0.54,
+      "reason": "LAC slight edge due to MIA's poor form",
+      "first_half": "LAC",
+      "factors": [
+        "MIA poor form",
+        "LAC recent form",
+        "MIA injuries"
+      ]
+    },
+    {
+      "game": "NE@NYJ",
+      "away_score": 24,
+      "home_score": 20,
+      "winner": "NE",
+      "confidence": 0.65,
+      "reason": "NE strong offense, NYJ injury concerns",
+      "first_half": "NE",
+      "factors": [
+        "NE offense power",
+        "NYJ injuries",
+        "NE recent form"
+      ]
+    },
+    {
+      "game": "TB@ATL",
+      "away_score": 23,
+      "home_score": 22,
+      "winner": "TB",
+      "confidence": 0.53,
+      "reason": "TB slight edge due to ATL's poor form",
+      "first_half": "TB",
+      "factors": [
+        "ATL poor form",
+        "TB recent form",
+        "ATL injuries"
+      ]
+    },
+    {
+      "game": "TEN@LV",
+      "away_score": 24,
+      "home_score": 27,
+      "winner": "LV",
+      "confidence": 0.6,
+      "reason": "LV home advantage, TEN struggles",
+      "first_half": "LV",
+      "factors": [
+        "LV home advantage",
+        "TEN poor form",
+        "LV recent form"
+      ]
+    },
+    {
+      "game": "SF@KC",
+      "away_score": 24,
+      "home_score": 22,
+      "winner": "SF",
+      "confidence": 0.59,
+      "reason": "SF strong offense, KC injury concerns",
+      "first_half": "SF",
+      "factors": [
+        "SF offense power",
+        "KC injuries",
+        "SF recent form"
+      ]
+    },
+    {
+      "game": "JAX@DAL",
+      "away_score": 31,
+      "home_score": 24,
+      "winner": "JAX",
+      "confidence": 0.73,
+      "reason": "JAX strong offense, DAL struggles",
+      "first_half": "JAX",
+      "factors": [
+        "JAX offense power",
+        "DAL poor form",
+        "JAX recent form"
+      ]
+    },
+    {
+      "game": "NYG@DET",
+      "away_score": 22,
+      "home_score": 29,
+      "winner": "DET",
+      "confidence": 0.74,
+      "reason": "DET strong offense, NYG struggles",
+      "first_half": "DET",
+      "factors": [
+        "DET offense power",
+        "NYG poor form",
+        "DET home advantage"
+      ]
+    }
+  ]
+}
